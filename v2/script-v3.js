@@ -18,6 +18,41 @@ siteNav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
 });
 
+// Atur proyek tambahan setelah JavaScript siap; tanpa JavaScript semua karya tetap terlihat.
+const projectMoreButton = document.querySelector("[data-project-more]");
+const extraProjects = document.querySelectorAll("[data-project-extra]");
+
+if (projectMoreButton && extraProjects.length) {
+  let expanded = false;
+  const label = projectMoreButton.querySelector("[data-more-label]");
+  const arrow = projectMoreButton.querySelector(".project-more-arrow");
+
+  function updateProjectVisibility() {
+    // Sembunyikan atau tampilkan kelompok proyek tambahan.
+    extraProjects.forEach((project) => {
+      project.hidden = !expanded;
+    });
+
+    projectMoreButton.setAttribute("aria-expanded", String(expanded));
+    projectMoreButton.setAttribute(
+      "aria-label",
+      expanded ? "Sembunyikan proyek tambahan" : "Tampilkan proyek lainnya"
+    );
+
+    if (label) label.textContent = expanded ? "Less" : "More";
+    if (arrow) arrow.textContent = expanded ? "↑" : "↓";
+  }
+
+  // Tombol baru muncul jika JavaScript tersedia dan siap menangani interaksi.
+  projectMoreButton.hidden = false;
+  updateProjectVisibility();
+
+  projectMoreButton.addEventListener("click", () => {
+    expanded = !expanded;
+    updateProjectVisibility();
+  });
+}
+
 // Tombol Escape menutup menu agar navigasi tetap nyaman digunakan dengan keyboard.
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeMenu();
