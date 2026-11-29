@@ -19,8 +19,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261129-xianxia-2">
-  <script src="script.js?v=20261129-xianxia-2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261129-rpg-3">
+  <script src="script.js?v=20261129-rpg-3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipNav">Lewati navigasi</a>
@@ -38,11 +38,11 @@
     <nav class="main-nav" id="main-nav" aria-label="Navigasi utama" data-i18n-aria="mainNavigation">
       <a href="#work" data-i18n-html="navWork">Quest Log <span>01</span></a>
       <a href="#systems" data-i18n-html="navSystems">Peta Dunia <span>02</span></a>
-      <a href="#about" data-i18n-html="navProfile">Profil <span>03</span></a>
+      <a href="#about" data-i18n-html="navProfile">Karakter <span>03</span></a>
       <a href="#experience" data-i18n-html="navExperience">Perjalanan <span>04</span></a>
       <a href="#toolkit" data-i18n-html="navToolkit">Inventory <span>05</span></a>
-      <a href="#notes" data-i18n-html="navResearch">Riset <span>06</span></a>
-      <a class="nav-contact" href="#contact" data-i18n-html="navContact">Kontak <span>07 ↗</span></a>
+      <a href="#notes" data-i18n-html="navResearch">Codex <span>06</span></a>
+      <a class="nav-contact" href="#contact" data-i18n-html="navContact">Guild Hall <span>07 ↗</span></a>
     </nav>
 
     <button class="command-trigger" type="button" data-open-command aria-label="Buka pencarian cepat" data-i18n-aria="quickSearch">
@@ -116,9 +116,9 @@
       </div>
       <div class="section-heading-row">
         <div>
-          <h2 id="work-title" data-i18n-html="workTitle">Hal yang pernah<br><em>saya bangun.</em></h2>
+          <h2 id="work-title" data-i18n-html="workTitle">Catatan <em>perjalanan.</em></h2>
         </div>
-        <p data-i18n="workIntro">Mulai dari aplikasi web, sistem desktop, sampai eksplorasi ide. Setiap proyek punya tujuan dan proses belajarnya sendiri.</p>
+        <p data-i18n="workIntro">Setiap entri mencatat masalah yang dijelajahi, teknologi yang digunakan, dan pelajaran dari proses pembuatannya.</p>
       </div>
 
       <div class="project-toolbar">
@@ -332,8 +332,8 @@
         <span class="section-side-note" data-i18n="systemSideNote">Pilih proyek, telusuri alurnya</span>
       </div>
       <div class="section-heading-row">
-        <div><h2 id="systems-title" data-i18n-html="systemsTitle">Lihat bagaimana<br><em>sebuah sistem bergerak.</em></h2></div>
-        <p data-i18n="systemsIntro">Setiap proyek memiliki alur dan hubungan antarbagian. Pilih salah satu studi kasus, lalu buka setiap tahap untuk melihat gambaran prosesnya.</p>
+        <div><h2 id="systems-title" data-i18n-html="systemsTitle">Peta <em>perjalanan.</em></h2></div>
+        <p data-i18n="systemsIntro">Pilih wilayah proyek untuk menelusuri alur, aktor, dan hubungan antarbagian. Setiap jalur adalah ringkasan konseptual dari sistem yang pernah dibangun atau dieksplorasi.</p>
       </div>
       <div class="world-map-banner" aria-hidden="true"><div class="map-compass">✥<small>N</small></div><div><span>FIELD ATLAS / 01</span><b>Known routes &amp; connected systems</b></div><div class="map-coordinates">PROJECT ROUTES · 001—008</div></div>
       <div class="flow-explorer">
@@ -374,7 +374,7 @@
       <div class="about-layout">
         <div class="about-heading">
           <span class="overline" data-i18n="hello">HALO, SENANG BERTEMU.</span>
-          <h2 id="about-title" data-i18n-html="aboutTitle">Sistem, data,<br><em>dan software.</em></h2>
+          <h2 id="about-title" data-i18n-html="aboutTitle">Profil <em>penjelajah.</em></h2>
           <div class="character-crest" aria-hidden="true"><div class="crest-orbit crest-orbit-one"></div><div class="crest-orbit crest-orbit-two"></div><strong>S</strong><span>WAYFARER / 001</span></div>
           <div class="about-seal" aria-hidden="true"><span>CURIOUS<br>BY NATURE</span><b>✳</b></div>
         </div>
@@ -444,7 +444,7 @@
       <div class="operations-layout">
         <div>
           <span class="experience-period" data-i18n="experiencePeriod">MEI 2024 — SEKARANG</span>
-          <h2 id="operations-title" data-i18n-html="experienceTitle">Belajar dari proses<br><em>di dunia nyata.</em></h2>
+          <h2 id="operations-title" data-i18n-html="experienceTitle">Perjalanan <em>di dunia nyata.</em></h2>
           <p class="operations-intro" data-i18n="experienceIntro">Pengalaman profesional di PT Dangau Selaras memperkenalkan saya pada alur operasional, dokumentasi, pengelolaan data, dan koordinasi antarbagian. Bagian ini melengkapi perjalanan akademik saya di bidang Sistem dan Teknologi Informasi.</p>
           <div class="experience-role">
             <b data-i18n="experienceRole">Accounting</b>
@@ -468,7 +468,7 @@
         <span class="section-side-note" data-i18n="toolkitSideNote">Yang pernah saya gunakan</span>
       </div>
       <div class="section-heading-row">
-        <h2 id="toolkit-title" data-i18n-html="toolkitTitle">Toolkit <em>yang terus tumbuh.</em></h2>
+        <h2 id="toolkit-title" data-i18n-html="toolkitTitle">Inventory <em>perlengkapan.</em></h2>
         <p data-i18n="toolkitIntro">Teknologi dan tools dari proyek akademik, pekerjaan, dan eksplorasi personal. Tingkat pengalaman tiap alat tidak sama.</p>
       </div>
       <div class="inventory-case" aria-hidden="true"><span>PERSONAL INVENTORY</span><b>✧</b><small>TOOLS GATHERED THROUGH STUDY, WORK &amp; PRACTICE</small></div>
@@ -545,7 +545,7 @@
       <div class="guild-emblem" aria-hidden="true"><span>✦</span><i></i><small>GUILD / 001</small></div>
       <div class="contact-content">
         <span class="overline" data-i18n="contactGreeting">SAMPAI JUMPA DI INTERNET.</span>
-        <h2 id="contact-title" data-i18n-html="contactTitle">Punya ide?<br><em>Mari terhubung.</em></h2>
+        <h2 id="contact-title" data-i18n-html="contactTitle">Punya ide?<br><em>Temukan guild hall.</em></h2>
         <p data-i18n="contactCopy">Saya senang bertukar pikiran tentang teknologi, proyek, pembelajaran, dan hal-hal yang sedang dibangun.</p>
         <a class="contact-email" href="mailto:samuelptk2006@gmail.com">samuelptk2006@gmail.com <span>↗</span></a>
       </div>
