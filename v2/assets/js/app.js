@@ -14,7 +14,7 @@ const translations = {
     "filter.all": "All", "filter.personal": "Personal", "filter.academic": "Academic", "filter.research": "Research",
     "state.paused": "BUSINESS REVIEW", "state.progress": "IN DEVELOPMENT", "state.demo": "DEMO AVAILABLE", "state.academic": "ACADEMIC PROJECT", "state.published": "PUBLISHED", "state.school": "SCHOOL PROJECT", "state.assignment": "ASSIGNMENT",
     "type.personal": "Personal project", "type.personalResearch": "Personal experiment", "type.game": "Personal project · game development", "type.team4": "Team project · semester 4", "type.team3": "Team project · semester 3",
-    "type.course2": "Course project · semester 2", "type.collaborative": "Collaborative research · semester 4", "type.school": "School project", "type.design1": "Design assignment · semester 1", "type.practice2": "Academic practice · semester 2", "type.digital": "Digital creation · semester 3",
+    "type.course2": "Course project · semester 2", "type.collaborative": "Collaborative research · semester 4", "type.school": "School project · high school", "type.design1": "Design assignment · semester 1", "type.practice2": "Academic practice · semester 2", "type.digital": "Digital creation · semester 3",
     "project.shiye": "A Laravel-based digital store and top-up service. Feature development is paused while business viability is evaluated through supplier prices, selling prices, payment fees, margins, and product availability.",
     "project.private": "Private repository · no public demo available.",
     "project.bukti": "A local experiment that examines transfer-receipt images and surfaces signals for human review. It supports the review process rather than automatically declaring a receipt fake.",
