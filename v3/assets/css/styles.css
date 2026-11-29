@@ -464,3 +464,13 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
   .publication-actions { display: grid; grid-template-columns: 1fr; }
   .publication-actions .button { width: 100%; }
 }
+
+
+/* Hybrid portfolio: navigation to the complete project archive. */
+.project-archive-action { display:flex; justify-content:center; margin-top:26px; }
+.project-archive-action .button { border-color:#627b70; color:var(--green); }
+.project-archive-action .button:hover { border-color:var(--green); background:rgba(144,201,160,.08); }
+.archive-back { display:inline-flex; gap:8px; align-items:center; margin:0 0 24px; color:var(--green); font-size:12px; font-weight:700; }
+.archive-back:hover { color:var(--amber); }
+.archive-page { padding-top:56px; }
+.archive-page .section-heading { margin-top:15px; }

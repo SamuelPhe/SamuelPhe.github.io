@@ -8,7 +8,7 @@ const translations = {
     "hero.cta": "View projects", "hero.note": "Academic background, work experience, and projects I have taken part in.", "hero.window": "PROFILE SUMMARY", "hero.console": "SUMMARY", "hero.online": "PROFILE",
     "hero.role": "Information Systems and Technology student", "hero.class": "ROLE", "hero.classValue": "STUDENT", "hero.location": "LOCATION", "hero.status": "EMPLOYMENT", "hero.statusValue": "ACCOUNTING STAFF",
     "stats.projects": "Portfolio entries", "stats.english": "English · Pearson 3 Skills", "stats.study": "Started at ITBSS in August 2024", "stats.caption": "ACADEMIC & PROFESSIONAL INFORMATION",
-    "quests.kicker": "PROJECTS & ACADEMIC WORK", "quests.title": "Projects & Academic Work", "quests.intro": "Personal projects, coursework, and collaborative publications that I have worked on or taken part in. Project titles are shown separately from their GitHub repository names.",
+    "quests.kicker": "SELECTED PROJECTS", "quests.title": "Selected Projects", "quests.intro": "A selection of personal and academic software projects. Open a case study to explore each project’s context, features, technologies, and limitations.", "quests.archive": "View all projects ↗", "link.detail": "Project details ↗", "archive.kicker": "PROJECT ARCHIVE", "archive.title": "Project Archive", "archive.intro": "A broader list of personal projects, coursework, and collaborative research. Use the filters to browse by category; selected projects include dedicated case-study pages.",
     "quests.filterLabel": "CATEGORY:", "quests.empty": "There are no projects in this category.", "quests.endnote": "END OF PROJECT LIST",
     "filter.all": "All", "filter.personal": "Personal", "filter.academic": "Academic", "filter.research": "Research",
     "state.paused": "BUSINESS REVIEW", "state.progress": "IN DEVELOPMENT", "state.demo": "DEMO AVAILABLE", "state.academic": "ACADEMIC PROJECT", "state.published": "PUBLISHED", "state.school": "SCHOOL PROJECT", "state.assignment": "ASSIGNMENT",
@@ -185,7 +185,9 @@ let activeFilter = "all";
 function updateProjectCount() {
   if (!projectCount) return;
   const visibleCount = projectCards.filter((card) => !card.hidden).length;
-  projectCount.textContent = String(visibleCount).padStart(2, "0") + (document.documentElement.lang === "en" ? " / 13 ENTRIES" : " / 13 ENTRI");
+  const totalCount = projectCards.length;
+  const unit = document.documentElement.lang === "en" ? "PROJECTS" : "PROYEK";
+  projectCount.textContent = `${String(visibleCount).padStart(2, "0")} / ${totalCount} ${unit}`;
 }
 
 filterButtons.forEach((button) => {

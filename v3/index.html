@@ -10,12 +10,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://samuelphe.github.io/v3/">
   <link rel="canonical" href="https://samuelphe.github.io/v3/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1">
-  <script src="app.js?v=1" defer></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=2">
+  <script src="assets/js/app.js?v=2" defer></script>
   <title>Samuel Phe — Profil &amp; Portofolio</title>
 </head>
 <body>
@@ -113,8 +113,8 @@
     <section class="section-shell section-block" id="quests" aria-labelledby="quests-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="section-kicker">01 / <span data-i18n="quests.kicker">PROYEK &amp; KEGIATAN AKADEMIK</span></p><h2 id="quests-title"><span data-i18n="quests.title">Proyek &amp; Kegiatan Akademik</span><span class="heading-cursor">_</span></h2></div>
-          <p class="section-intro" data-i18n="quests.intro">Proyek personal, tugas perkuliahan, dan publikasi kolaboratif yang pernah saya kerjakan atau ikuti. Nama proyek ditampilkan terpisah dari nama repository GitHub.</p>
+          <div><p class="section-kicker">01 / <span data-i18n="quests.kicker">PROYEK PILIHAN</span></p><h2 id="quests-title"><span data-i18n="quests.title">Proyek Pilihan</span><span class="heading-cursor">_</span></h2></div>
+          <p class="section-intro" data-i18n="quests.intro">Pilihan proyek personal dan akademik yang mewakili pengalaman pengembangan software saya. Halaman detail menjelaskan konteks, fitur, teknologi, kontribusi, dan batasan masing-masing proyek.</p>
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter proyek">
@@ -122,13 +122,12 @@
           <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">Semua</button>
           <button class="filter-button" type="button" data-filter="personal" aria-pressed="false" data-i18n="filter.personal">Personal</button>
           <button class="filter-button" type="button" data-filter="academic" aria-pressed="false" data-i18n="filter.academic">Akademik</button>
-          <button class="filter-button" type="button" data-filter="research" aria-pressed="false" data-i18n="filter.research">Riset</button>
-          <span class="filter-count" id="project-count" aria-live="polite">13 ENTRI</span>
+          <span class="filter-count" id="project-count" aria-live="polite">06 PROYEK</span>
         </div>
 
         <p class="portfolio-note" data-i18n="quests.disclaimer">Catatan: Proyek pemrograman akademik merupakan bagian dari proses pembelajaran. Dalam pengerjaan, saya menggunakan bantuan AI, tutorial, atau arahan dosen. Daftar ini menunjukkan pengalaman mengikuti dan mengerjakan proyek, bukan klaim penguasaan mandiri seluruh teknologi.</p>
         <div class="quest-grid" id="project-list" aria-live="polite">
-          <article class="quest-card quest-featured" data-category="personal">
+<article class="quest-card quest-featured" data-category="personal">
             <div class="quest-top"><span class="quest-index">PROJECT_001</span><span class="quest-state state-paused" data-i18n="state.paused">EVALUASI BISNIS</span></div>
             <div class="quest-icon icon-store" aria-hidden="true"><span>▦</span></div>
             <h3>ShiyeStore</h3>
@@ -137,8 +136,7 @@
             <ul class="tech-list"><li>PHP</li><li>Laravel</li><li>Vue 3</li><li>Inertia</li><li>MySQL</li></ul>
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>ShiyeStore</code> <span data-i18n="label.private">(privat)</span></p><p class="private-note" data-i18n="project.private">Demo publik belum tersedia.</p>
           </article>
-
-          <article class="quest-card" data-category="personal">
+<article class="quest-card" data-category="personal">
             <div class="quest-top"><span class="quest-index">PROJECT_002</span><span class="quest-state state-progress" data-i18n="state.progress">DALAM PENGEMBANGAN</span></div>
             <div class="quest-icon icon-scan" aria-hidden="true"><span>⌗</span></div>
             <h3>BuktiScope</h3>
@@ -146,10 +144,9 @@
             <p class="quest-description" data-i18n="project.bukti">Eksperimen lokal untuk memeriksa gambar bukti transfer dan menampilkan sinyal yang perlu ditinjau manusia. Fokusnya membantu proses pemeriksaan, bukan memberi vonis otomatis bahwa bukti transfer palsu.</p>
             <ul class="tech-list"><li>Python</li><li>OCR</li><li>Image Analysis</li><li>FastAPI</li></ul>
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>BuktiScope</code></p>
-            <div class="quest-links"><a href="https://github.com/SamuelPhe/BuktiScope" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a></div>
+            <div class="quest-links"><a href="https://github.com/SamuelPhe/BuktiScope" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="projects/buktiscope/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
-
-          <article class="quest-card" data-category="personal">
+<article class="quest-card" data-category="personal">
             <div class="quest-top"><span class="quest-index">PROJECT_003</span><span class="quest-state state-demo" data-i18n="state.demo">DEMO TERSEDIA</span></div>
             <div class="quest-icon icon-arcade" aria-hidden="true"><span>✦</span></div>
             <h3>Neon Arcade</h3>
@@ -157,10 +154,9 @@
             <p class="quest-description" data-i18n="project.neon">Arcade browser berisi tiga mini-game: endless runner, memory puzzle, dan reaction test. Dilengkapi skor personal, pencapaian, audio, serta dukungan offline melalui Progressive Web App.</p>
             <ul class="tech-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PWA</li></ul>
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>neon-arcade</code></p>
-            <div class="quest-links"><a href="https://samuelphe.github.io/neon-arcade/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Mainkan demo ↗</a><a href="https://github.com/SamuelPhe/neon-arcade" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a></div>
+            <div class="quest-links"><a href="https://samuelphe.github.io/neon-arcade/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Mainkan demo ↗</a><a href="https://github.com/SamuelPhe/neon-arcade" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="projects/neon-arcade/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
-
-          <article class="quest-card" data-category="academic">
+<article class="quest-card" data-category="academic">
             <div class="quest-top"><span class="quest-index">PROJECT_004</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
             <div class="quest-icon icon-krs" aria-hidden="true"><span>▤</span></div>
             <h3>Aplikasi Pengelolaan Kartu Rencana Studi (KRS)</h3>
@@ -168,10 +164,9 @@
             <p class="quest-description" data-i18n="project.krs">Aplikasi desktop untuk mendukung administrasi KRS mahasiswa, mulai dari pengajuan dan pemilihan jadwal hingga peninjauan dosen, finalisasi, serta pengarsipan KRS.</p>
             <ul class="tech-list"><li>Java</li><li>Java Swing</li><li>MySQL</li><li>JDBC</li></ul>
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>krs_pbo2_semester4</code></p>
-            <div class="quest-links"><a href="https://github.com/SamuelPhe/krs_pbo2_semester4" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a></div>
+            <div class="quest-links"><a href="https://github.com/SamuelPhe/krs_pbo2_semester4" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="projects/krs-system/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
-
-          <article class="quest-card" data-category="academic">
+<article class="quest-card" data-category="academic">
             <div class="quest-top"><span class="quest-index">PROJECT_005</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
             <div class="quest-icon icon-box" aria-hidden="true"><span>▧</span></div>
             <h3>Aplikasi Inventaris — Ventra</h3>
@@ -179,10 +174,9 @@
             <p class="quest-description" data-i18n="project.ventra">Proyek aplikasi untuk mendukung pencatatan dan pengelolaan data inventaris.</p>
             <ul class="tech-list"><li>Java 17</li><li>Java Swing</li><li>MySQL</li><li>Maven</li></ul>
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>ventra-inventaris-pbo-semester3</code></p>
-            <div class="quest-links"><a href="https://github.com/SamuelPhe/ventra-inventaris-pbo-semester3" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="https://drive.google.com/file/d/1hJVCl0d-s4Fq8u4f2pPboiSj7D-5tL5i/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="link.projectFile">Lihat file proyek ↗</a></div>
+            <div class="quest-links"><a href="https://github.com/SamuelPhe/ventra-inventaris-pbo-semester3" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="https://drive.google.com/file/d/1hJVCl0d-s4Fq8u4f2pPboiSj7D-5tL5i/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="link.projectFile">Lihat file proyek ↗</a><a href="projects/ventra/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
-
-          <article class="quest-card" data-category="academic">
+<article class="quest-card" data-category="academic">
             <div class="quest-top"><span class="quest-index">PROJECT_006</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
             <div class="quest-icon icon-calendar" aria-hidden="true"><span>▦</span></div>
             <h3>EduSched — Sistem Penjadwalan Ulangan</h3>
@@ -190,58 +184,11 @@
             <p class="quest-description" data-i18n="project.edusched">Aplikasi web untuk mengelola jadwal ulangan, berkas soal, riwayat aktivitas, dan laporan PDF dengan peran admin dan guru.</p>
             <ul class="tech-list"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>apsi-semester3</code></p>
-            <div class="quest-links"><a href="https://github.com/SamuelPhe/apsi-semester3" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="https://drive.google.com/file/d/12k5oAw-Hfx-GoEvq64MJ_nYcnfkRVBD5/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="link.projectFile">Lihat file proyek ↗</a></div>
-          </article>
-
-          <article class="quest-card" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_007</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
-            <div class="quest-icon icon-pos" aria-hidden="true"><span>▣</span></div>
-            <h3>Aplikasi POS (Point of Sale)</h3>
-            <p class="quest-type" data-i18n="type.course2">Proyek kuliah · semester 2</p>
-            <p class="quest-description" data-i18n="project.pos">Proyek aplikasi kasir sebagai bagian dari latihan pengembangan aplikasi berbasis web.</p>
-            <ul class="tech-list"><li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>POS-pwd-semester2</code></p>
-            <div class="quest-links"><a href="https://github.com/SamuelPhe/POS-pwd-semester2" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a></div>
-          </article>
-
-          <article class="quest-card" data-category="research">
-            <div class="quest-top"><span class="quest-index">PROJECT_008</span><span class="quest-state state-published" data-i18n="state.published">DIPUBLIKASIKAN</span></div>
-            <div class="quest-icon icon-research" aria-hidden="true"><span>⌘</span></div>
-            <h3>Sistem Pendukung Keputusan Pemilihan Metode Penyimpanan File Tugas Mahasiswa IT Menggunakan Metode TOPSIS</h3>
-            <p class="quest-type" data-i18n="type.collaborative">Penelitian kolaboratif</p>
-            <p class="quest-description" data-i18n="project.roc">Publikasi kolaboratif mengenai pemilihan layanan penyimpanan cloud bagi mahasiswa IT menggunakan metode Rank Order Centroid (ROC) dan TOPSIS.</p>
-            <ul class="tech-list"><li>Research</li><li>ROC</li><li>TOPSIS</li></ul>
-            <div class="quest-links"><a href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer" data-i18n="link.publication">Baca publikasi ↗</a></div>
-          </article>
-
-          <article class="quest-card quest-compact" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_009</span><span class="quest-state state-done" data-i18n="state.school">PROYEK SEKOLAH</span></div>
-            <h3>Karya Tulis Ilmiah</h3><p class="quest-type" data-i18n="type.school">Proyek sekolah</p>
-            <p class="quest-description" data-i18n="project.karyaTulis">Proyek kelompok mata pelajaran Bahasa Indonesia yang melibatkan koordinasi tim, pencatatan dan pengolahan data, serta penyusunan hasil penelitian.</p>
-          </article>
-          <article class="quest-card quest-compact" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_010</span><span class="quest-state state-done" data-i18n="state.assignment">TUGAS DESAIN</span></div>
-            <h3>Desain Kartu Tanda Mahasiswa</h3><p class="quest-type" data-i18n="type.design1">Tugas desain · semester 1</p>
-            <p class="quest-description" data-i18n="project.ktm">Tugas desain akademik untuk membuat rancangan kartu identitas mahasiswa.</p>
-          </article>
-          <article class="quest-card quest-compact" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_011</span><span class="quest-state state-done" data-i18n="state.assignment">TUGAS DESAIN</span></div>
-            <h3>Poster Bertema Cyber Security</h3><p class="quest-type" data-i18n="type.design1">Tugas desain · semester 1</p>
-            <p class="quest-description" data-i18n="project.cyberPoster">Tugas pembuatan poster dengan tema keamanan siber.</p>
-          </article>
-          <article class="quest-card quest-compact" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_012</span><span class="quest-state state-done" data-i18n="state.assignment">LATIHAN AKADEMIK</span></div>
-            <h3>Aplikasi CRUD Berbasis Web</h3><p class="quest-type" data-i18n="type.practice2">Latihan akademik · semester 2</p>
-            <p class="quest-description" data-i18n="project.crud">Latihan membuat aplikasi web dengan fungsi dasar Create, Read, Update, dan Delete.</p>
-          </article>
-          <article class="quest-card quest-compact" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_013</span><span class="quest-state state-done" data-i18n="state.assignment">KREASI DIGITAL</span></div>
-            <h3>Filter TikTok Bertema PMB ITBSS</h3><p class="quest-type" data-i18n="type.digital">Kreasi digital · semester 3</p>
-            <p class="quest-description" data-i18n="project.tiktok">Proyek pembuatan filter TikTok dengan tema Penerimaan Mahasiswa Baru ITBSS.</p>
+            <div class="quest-links"><a href="https://github.com/SamuelPhe/apsi-semester3" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="https://drive.google.com/file/d/12k5oAw-Hfx-GoEvq64MJ_nYcnfkRVBD5/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="link.projectFile">Lihat file proyek ↗</a><a href="projects/edusched/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
         </div>
         <p class="empty-state" id="empty-state" hidden data-i18n="quests.empty">Tidak ada proyek pada kategori ini.</p>
-        <div class="section-end-note"><span class="pixel-dot"></span><span data-i18n="quests.endnote">AKHIR DAFTAR PROYEK</span></div>
+        <div class="project-archive-action"><a class="button button-quiet" href="projects/" data-i18n="quests.archive">Lihat seluruh proyek ↗</a></div>
       </div>
     </section>
 
