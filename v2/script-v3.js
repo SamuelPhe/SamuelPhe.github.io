@@ -1,4 +1,4 @@
-// Keep the small-screen menu usable without adding a UI dependency.
+// Atur menu layar kecil tanpa menambahkan dependency UI.
 const siteHeader = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector("#site-nav");
@@ -18,11 +18,11 @@ siteNav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
 });
 
-// Escape closes the mobile menu, matching the expected keyboard behaviour.
+// Tombol Escape menutup menu agar navigasi tetap nyaman digunakan dengan keyboard.
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeMenu();
 });
 
-// Keep the footer year current without hard-coding it into the page.
+// Perbarui tahun di footer secara otomatis.
 const year = document.querySelector("#copyright-year");
 if (year) year.textContent = String(new Date().getFullYear());
