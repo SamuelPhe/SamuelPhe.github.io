@@ -67,6 +67,14 @@ const translations = {
 
 const languageButtons = Array.from(document.querySelectorAll("[data-language]"));
 const translatable = Array.from(document.querySelectorAll("[data-i18n]"));
+
+// Simpan semua teks awal sebelum ada terjemahan yang diterapkan.
+translatable.forEach((element) => {
+  if (element.dataset.originalText === undefined) {
+    element.dataset.originalText = element.textContent;
+  }
+});
+
 const menuToggle = document.querySelector(".menu-toggle");
 const siteHeader = document.querySelector(".site-header");
 const siteNav = document.querySelector("#site-nav");
@@ -93,12 +101,6 @@ function setLanguage(language) {
     }
   });
 
-  // Simpan teks awal dari HTML Indonesia agar tombol bahasa dapat kembali dengan akurat.
-  translatable.forEach((element) => {
-    if (element.dataset.originalText === undefined) {
-      element.dataset.originalText = element.textContent;
-    }
-  });
 
   document.documentElement.lang = selected;
   languageButtons.forEach((button) => {
