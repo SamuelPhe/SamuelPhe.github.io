@@ -3,106 +3,107 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111b2b">
+  <meta name="theme-color" content="#efeee8">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://samuelphe.github.io/v2/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="description" content="Portofolio Samuel Phe: perjalanan belajar, proyek software, sistem informasi, dan eksperimen teknologi.">
-  <meta property="og:title" content="Samuel Phe — The Wayfarer’s Archive">
-  <meta property="og:description" content="Menapaki jalan ilmu. Membangun kemungkinan.">
+  <meta property="og:title" content="Samuel Phe — Selected Work & Digital Notes">
+  <meta property="og:description" content="Belajar sistem. Membangun hal yang berguna.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://samuelphe.github.io/v2/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Samuel Phe — The Wayfarer’s Archive">
+  <meta name="twitter:title" content="Samuel Phe — Selected Work & Digital Notes">
   <meta name="twitter:description" content="Menapaki jalan ilmu. Membangun kemungkinan.">
-  <title>Samuel Phe — The Wayfarer’s Archive</title>
+  <title>Samuel Phe — Selected Work & Digital Notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261129-rpg-3">
-  <script src="script.js?v=20261129-rpg-3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=field-notes-20261129-1">
+  <script src="script.js?v=field-notes-20261129-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipNav">Lewati navigasi</a>
 
+    <!-- The desktop index rail becomes a compact menu on small screens. -->
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="Samuel Phe, kembali ke atas">
-      <span class="brand-mark">S<span>.</span></span>
-      <span class="brand-name">SAMUEL PHE<small>THE WAYFARER’S ARCHIVE / 2026</small></span>
+      <span class="brand-mark">SP<span>.</span></span>
+      <span class="brand-name">SAMUEL PHE<small>PERSONAL INDEX / 2026</small></span>
     </a>
-
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka navigasi" data-i18n-aria="openNavigation">
-      <span></span><span></span>
-    </button>
-
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka navigasi" data-i18n-aria="openNavigation"><span></span><span></span></button>
     <nav class="main-nav" id="main-nav" aria-label="Navigasi utama" data-i18n-aria="mainNavigation">
-      <a href="#work" data-i18n-html="navWork">Quest Log <span>01</span></a>
-      <a href="#systems" data-i18n-html="navSystems">Peta Dunia <span>02</span></a>
-      <a href="#about" data-i18n-html="navProfile">Karakter <span>03</span></a>
-      <a href="#experience" data-i18n-html="navExperience">Perjalanan <span>04</span></a>
-      <a href="#toolkit" data-i18n-html="navToolkit">Inventory <span>05</span></a>
-      <a href="#notes" data-i18n-html="navResearch">Codex <span>06</span></a>
-      <a class="nav-contact" href="#contact" data-i18n-html="navContact">Guild Hall <span>07 ↗</span></a>
+      <span class="nav-caption">INDEX / 07</span>
+      <a href="#work" data-i18n-html="navWork">KARYA <span>01</span></a>
+      <a href="#systems" data-i18n-html="navSystems">METODE <span>02</span></a>
+      <a href="#about" data-i18n-html="navProfile">PROFIL <span>03</span></a>
+      <a href="#experience" data-i18n-html="navExperience">PENGALAMAN <span>04</span></a>
+      <a href="#toolkit" data-i18n-html="navToolkit">TOOLS <span>05</span></a>
+      <a href="#notes" data-i18n-html="navResearch">RISET <span>06</span></a>
+      <a class="nav-contact" href="#contact" data-i18n-html="navContact">KONTAK <span>07 ↗</span></a>
     </nav>
-
-    <button class="command-trigger" type="button" data-open-command aria-label="Buka pencarian cepat" data-i18n-aria="quickSearch">
-      <span>⌕</span><kbd>CTRL K</kbd>
-    </button>
-    <div class="header-tools"><div class="language-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="chooseLanguage"><button type="button" id="language-id" class="language-option is-active" data-language="id" aria-pressed="true" onclick="window.setPortfolioLanguage('id')">ID</button><button type="button" id="language-en" class="language-option" data-language="en" aria-pressed="false" onclick="window.setPortfolioLanguage('en')">EN</button></div><a class="version-switch" href="/" aria-label="Kembali ke portofolio versi 1" data-i18n-aria="versionOne">V1 <span aria-hidden="true">↗</span></a></div>
+    <div class="rail-bottom">
+      <button class="command-trigger" type="button" data-open-command aria-label="Buka pencarian cepat" data-i18n-aria="quickSearch"><span>⌕</span><span>QUICK FIND</span><kbd>⌘ K</kbd></button>
+      <div class="header-tools">
+        <div class="language-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="chooseLanguage">
+          <button type="button" id="language-id" class="language-option is-active" data-language="id" aria-pressed="true" onclick="window.setPortfolioLanguage('id')">ID</button>
+          <button type="button" id="language-en" class="language-option" data-language="en" aria-pressed="false" onclick="window.setPortfolioLanguage('en')">EN</button>
+        </div>
+        <a class="version-switch" href="/" aria-label="Kembali ke portofolio versi 1" data-i18n-aria="versionOne">V1 ↗</a>
+      </div>
+      <span class="rail-location">PONTIANAK · INDONESIA</span>
+    </div>
   </header>
 
   <main id="main">
     <!-- Prologue: opening scene, introduction, and interactive character journal. -->
-    <section class="hero-section systems-hero" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
-      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-      <div class="hero-cross cross-one" aria-hidden="true">＋</div>
-      <div class="hero-cross cross-two" aria-hidden="true">✳</div>
-
-      <div class="hero-content">
-        <div class="prologue-mark"><span>PROLOGUE</span><i></i><span>THE WAYFARER’S JOURNAL · 001</span></div>
-        <div class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> THE WAYFARER’S ARCHIVE / SAMUEL PHE</div>
-        <h1 id="hero-title" data-i18n-html="heroTitle">Menapaki jalan ilmu.<br><em>Membangun kemungkinan.</em></h1>
-        <p class="hero-copy" data-i18n="heroCopy">Saya Samuel, mahasiswa Sistem dan Teknologi Informasi yang senang menjelajahi teknologi, memahami cara kerja sistem, dan mengubah ide menjadi proyek yang bisa dipelajari.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work" data-i18n-html="heroExplore">Jelajahi karya <span>↘</span></a>
-          <a class="text-link light-link" href="#systems" data-i18n-html="heroMap">Telusuri perjalanan <span>↓</span></a>
+        <!-- Editorial opening: a clear introduction and a compact, interactive focus note. -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>INDEPENDENT DIGITAL PRACTICE</span><span>PORTFOLIO / 2026</span></div>
+      <div class="hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> HELLO, I'M SAMUEL — STUDENT &amp; BUILDER IN PROGRESS</div>
+          <h1 id="hero-title" data-i18n-html="heroTitle">Rasa ingin tahu.<br><em>Jadi sesuatu yang berguna.</em></h1>
+          <p class="hero-copy" data-i18n="heroCopy">Saya Samuel, mahasiswa Sistem dan Teknologi Informasi yang senang memahami bagaimana software, data, dan proses bekerja bersama. Saya belajar dengan membangun, menguji, dan memperbaiki proyek.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work" data-i18n-html="heroExplore">Lihat proyek <span>↘</span></a>
+            <a class="text-link" href="#about" data-i18n-html="heroMap">Kenali saya <span>↓</span></a>
+          </div>
+          <div class="hero-bottomline">
+            <div><span class="micro-label" data-i18n="studyLabel">STUDI</span><strong data-i18n="studyValue">Sistem dan Teknologi Informasi</strong></div>
+            <div><span class="micro-label" data-i18n="exploreArea">AREA YANG SAYA JELAJAHI</span><strong data-i18n-html="exploreValue">Software <i>×</i> Systems <i>×</i> Data</strong></div>
+            <div><span class="micro-label" data-i18n="localTime">WAKTU LOKAL</span><strong id="local-time">--:-- WIB</strong></div>
+          </div>
         </div>
-
-        <div class="hero-bottomline">
-          <div><span class="micro-label" data-i18n="studyLabel">JALUR AKADEMIK</span><strong data-i18n="studyValue">Sistem dan Teknologi Informasi</strong></div>
-          <div><span class="micro-label" data-i18n="exploreArea">FOKUS EKSPLORASI</span><strong data-i18n-html="exploreValue">Software <i>×</i> Systems <i>×</i> Data</strong></div>
-          <div><span class="micro-label" data-i18n="localTime">WAKTU LOKAL</span><strong id="local-time">--:-- WIB</strong></div>
-        </div>
+        <aside class="hero-side" aria-label="Catatan fokus saat ini" data-i18n-aria="labConsole">
+          <div class="hero-art" aria-hidden="true">
+            <span class="art-coordinate">00°01' N / 109°20' E</span>
+            <div class="art-orbit"></div><div class="art-monogram">S<span>.</span></div>
+            <span class="art-caption">CURIOSITY<br>IN PRACTICE</span>
+          </div>
+          <div class="lab-console">
+            <div class="console-topbar"><span><i></i> CURRENT FOCUS</span><span>NOTE / 001</span></div>
+            <div class="console-body">
+              <div class="lab-mode-list" role="group" aria-label="Pilih area eksplorasi" data-i18n-aria="labModes">
+                <button type="button" class="lab-mode is-active" data-lab-mode="build" aria-pressed="true"><span>01</span> SOFTWARE</button>
+                <button type="button" class="lab-mode" data-lab-mode="systems" aria-pressed="false"><span>02</span> SYSTEMS</button>
+                <button type="button" class="lab-mode" data-lab-mode="research" aria-pressed="false"><span>03</span> RESEARCH</button>
+              </div>
+              <div class="lab-display" aria-live="polite">
+                <span class="console-label" id="lab-mode-kicker" data-i18n="currentFocus">AREA BELAJAR / 01</span>
+                <h2 id="lab-mode-title">Membangun software yang bermanfaat.</h2>
+                <p id="lab-mode-copy">Mengubah kebutuhan menjadi alur aplikasi web dan desktop yang dapat digunakan, diuji, dan diperbaiki.</p>
+                <div class="console-tags" id="lab-mode-tags"><span>WEB</span><span>DESKTOP</span><span>PROTOTYPE</span></div>
+              </div>
+              <div class="console-foot"><span data-i18n="statusLabel">STATUS</span><b><i></i> <span data-i18n="learningStatus">SEDANG BERTUMBUH</span></b></div>
+            </div>
+          </div>
+        </aside>
       </div>
-
-      <aside class="lab-console" aria-label="Panel eksplorasi interaktif" data-i18n-aria="labConsole">
-        <div class="console-topbar">
-          <span><i></i> ADVENTURE JOURNAL / SAMUEL</span>
-          <span>FIELD NOTES / 001</span>
-        </div>
-        <div class="console-body">
-          <div class="journal-owner"><div class="owner-sigil" aria-hidden="true">S</div><div><span>WAYFARER RECORD</span><strong>Samuel Phe</strong><small>Software · Systems · Research</small></div><b class="record-star">✦</b></div>
-          <div class="lab-mode-list" role="group" aria-label="Pilih area eksplorasi" data-i18n-aria="labModes">
-            <button type="button" class="lab-mode is-active" data-lab-mode="build" aria-pressed="true"><span>01</span> SOFTWARE</button>
-            <button type="button" class="lab-mode" data-lab-mode="systems" aria-pressed="false"><span>02</span> SYSTEMS</button>
-            <button type="button" class="lab-mode" data-lab-mode="research" aria-pressed="false"><span>03</span> RESEARCH</button>
-          </div>
-          <div class="lab-display" aria-live="polite">
-            <span class="console-label" id="lab-mode-kicker" data-i18n="currentFocus">JALUR BELAJAR / 01</span>
-            <h2 id="lab-mode-title">Membangun software yang bermanfaat.</h2>
-            <p id="lab-mode-copy">Mengubah kebutuhan menjadi alur aplikasi web dan desktop yang dapat digunakan, diuji, dan diperbaiki.</p>
-            <div class="console-tags" id="lab-mode-tags"><span>WEB</span><span>DESKTOP</span><span>PROTOTYPE</span></div>
-          </div>
-          <div class="console-foot"><span data-i18n="statusLabel">STATUS</span><b><i></i> <span data-i18n="learningStatus">SEDANG BERTUMBUH</span></b></div>
-        </div>
-      </aside>
-
-      <div class="hero-index" aria-hidden="true">THE JOURNEY<br>CONTINUES <span>✦</span></div>
+      <div class="hero-bottom-note"><span>BASED IN PONTIANAK, INDONESIA</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
     </section>
 
-    <section class="intro-strip" aria-label="Ringkasan" data-i18n-aria="summary">
+<section class="intro-strip" aria-label="Ringkasan" data-i18n-aria="summary">
       <p data-i18n-html="stripFirst">SETIAP PERJALANAN DIMULAI — <span>DARI RASA INGIN TAHU.</span></p>
       <div class="strip-mark">✳</div>
       <p data-i18n-html="stripSecond">BELAJAR / MEMBANGUN / BERTUMBUH <span>— TERUS BERJALAN.</span></p>
@@ -111,7 +112,7 @@
     <!-- Quest board: projects and their existing demo/repository actions. -->
     <section class="work-section section-pad" id="work" aria-labelledby="work-title">
       <div class="section-topline">
-        <span class="section-index">01 / QUEST BOARD</span>
+        <span class="section-index">01 — SELECTED WORK</span>
         <span class="section-side-note" data-i18n="workSideNote">Kumpulan eksperimen dan proyek pilihan</span>
       </div>
       <div class="section-heading-row">
@@ -238,7 +239,7 @@
 
         <article class="project-card reveal" data-category="desktop">
           <div class="project-visual visual-ventra" aria-hidden="true">
-            <div class="visual-label">05 / INVENTORY MANAGEMENT · SAMPLE UI</div>
+            <div class="visual-label">05 — TOOLS & PRACTICE MANAGEMENT · SAMPLE UI</div>
             <div class="inventory-board">
               <div class="inventory-head"><span>VENTRA / STOCKROOM</span><b>▦</b></div>
               <div class="inventory-total"><small>ILLUSTRATIVE COUNT</small><strong>1,248</strong><span>FICTIONAL SAMPLE DATA</span></div>
@@ -328,7 +329,7 @@
     <!-- World map: choose a project and inspect its conceptual workflow. -->
     <section class="system-map-section section-pad" id="systems" aria-labelledby="systems-title">
       <div class="section-topline">
-        <span class="section-index">02 / WORLD MAP</span>
+        <span class="section-index">02 — SYSTEM THINKING</span>
         <span class="section-side-note" data-i18n="systemSideNote">Pilih proyek, telusuri alurnya</span>
       </div>
       <div class="section-heading-row">
@@ -368,13 +369,14 @@
     <!-- Character record: profile, education, languages, and membership. -->
     <section class="about-section section-pad" id="about" aria-labelledby="about-title">
       <div class="section-topline">
-        <span class="section-index">03 / CHARACTER RECORD</span>
+        <span class="section-index">03 — ABOUT</span>
         <span class="section-side-note" data-i18n="profileSideNote">Latar belakang, pendidikan, dan bahasa</span>
       </div>
       <div class="about-layout">
         <div class="about-heading">
           <span class="overline" data-i18n="hello">HALO, SENANG BERTEMU.</span>
           <h2 id="about-title" data-i18n-html="aboutTitle">Profil <em>penjelajah.</em></h2>
+          <div class="about-statement" aria-hidden="true"><span>CURIOUS</span><strong>BY<br>DEFAULT<span>.</span></strong><i>LEARNING THROUGH PRACTICE / 001</i></div>
           <div class="character-crest" aria-hidden="true"><div class="crest-orbit crest-orbit-one"></div><div class="crest-orbit crest-orbit-two"></div><strong>S</strong><span>WAYFARER / 001</span></div>
           <div class="about-seal" aria-hidden="true"><span>CURIOUS<br>BY NATURE</span><b>✳</b></div>
         </div>
@@ -437,7 +439,7 @@
     <!-- Journey log: professional experience and its main responsibilities. -->
     <section class="operations-section section-pad" id="experience" aria-labelledby="operations-title">
       <div class="section-topline">
-        <span class="section-index">04 / JOURNEY LOG</span>
+        <span class="section-index">04 — PROFESSIONAL EXPERIENCE</span>
         <span class="section-side-note" data-i18n="experienceSideNote">PT Dangau Selaras · Kubu Raya</span>
       </div>
       <div class="journey-route" aria-hidden="true"><div class="route-node"><i>01</i><span>FINANCE</span></div><div class="route-node"><i>02</i><span>RECEIVABLES</span></div><div class="route-node"><i>03</i><span>PROCUREMENT</span></div><div class="route-node"><i>04</i><span>ADMINISTRATION</span></div></div>
@@ -464,7 +466,7 @@
     <!-- Inventory: tools grouped by the areas where they have been used. -->
     <section class="toolkit-section section-pad" id="toolkit" aria-labelledby="toolkit-title">
       <div class="section-topline">
-        <span class="section-index">05 / INVENTORY</span>
+        <span class="section-index">05 — TOOLS & PRACTICE</span>
         <span class="section-side-note" data-i18n="toolkitSideNote">Yang pernah saya gunakan</span>
       </div>
       <div class="section-heading-row">
@@ -515,7 +517,7 @@
     <!-- Codex: published research and academic knowledge. -->
     <section class="notes-section section-pad" id="notes" aria-labelledby="notes-title">
       <div class="section-topline">
-        <span class="section-index">06 / CODEX</span>
+        <span class="section-index">06 — RESEARCH & WRITING</span>
         <span class="section-side-note" data-i18n="researchSideNote">Satu catatan yang dipublikasikan</span>
       </div>
       <div class="codex-caption" aria-hidden="true"><span>ARCHIVED KNOWLEDGE</span><i>VOL. 01 · RESEARCH NOTES</i></div>
@@ -539,7 +541,7 @@
     <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
       <div class="contact-decoration" aria-hidden="true">✳</div>
       <div class="section-topline">
-        <span class="section-index">07 / GUILD HALL</span>
+        <span class="section-index">07 — CONTACT</span>
         <span class="section-side-note" data-i18n="contactSideNote">Terbuka untuk percakapan dan kolaborasi</span>
       </div>
       <div class="guild-emblem" aria-hidden="true"><span>✦</span><i></i><small>GUILD / 001</small></div>
