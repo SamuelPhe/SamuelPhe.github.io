@@ -8,12 +8,13 @@ const translations = {
     "hero.cta": "View projects", "hero.note": "Academic background, work experience, and projects I have taken part in.", "hero.window": "PROFILE SUMMARY", "hero.console": "SUMMARY", "hero.online": "PROFILE",
     "hero.role": "Information Systems and Technology student", "hero.class": "ROLE", "hero.classValue": "STUDENT", "hero.location": "LOCATION", "hero.status": "EMPLOYMENT", "hero.statusValue": "ACCOUNTING STAFF",
     "stats.projects": "Portfolio entries", "stats.english": "English · Pearson 3 Skills", "stats.study": "Started at ITBSS in August 2024", "stats.caption": "ACADEMIC & PROFESSIONAL INFORMATION",
-    "quests.kicker": "SELECTED PROJECTS", "quests.title": "Selected Projects", "quests.intro": "A selection of personal and academic software projects. Open a case study to explore each project’s context, features, technologies, and limitations.", "quests.archive": "View all projects ↗", "link.detail": "Project details ↗", "archive.kicker": "PROJECT ARCHIVE", "archive.title": "Project Archive", "archive.intro": "A broader list of personal projects, coursework, and collaborative research. Use the filters to browse by category; selected projects include dedicated case-study pages.",
+    "quests.kicker": "SELECTED PROJECTS", "quests.title": "Selected Projects", "quests.intro": "A selection of personal and academic software projects. Open a case study to explore each project’s context, features, technologies, and limitations.", "quests.archive": "View all projects ↗", "link.detail": "Project details ↗", "archive.kicker": "PROJECT ARCHIVE", "archive.title": "Project Archive", "archive.intro": "A broader list of personal projects, coursework, and collaborative research. Use the filters and sorting control to browse the catalogue; selected projects include dedicated case-study pages.",
+    "archive.sortLabel": "SORT BY:", "archive.sortChronological": "Chronological · oldest first", "archive.sortNewest": "Newest first", "archive.sortName": "Name A–Z",
     "quests.filterLabel": "CATEGORY:", "quests.empty": "There are no projects in this category.", "quests.endnote": "END OF PROJECT LIST",
     "filter.all": "All", "filter.personal": "Personal", "filter.academic": "Academic", "filter.research": "Research",
     "state.paused": "BUSINESS REVIEW", "state.progress": "IN DEVELOPMENT", "state.demo": "DEMO AVAILABLE", "state.academic": "ACADEMIC PROJECT", "state.published": "PUBLISHED", "state.school": "SCHOOL PROJECT", "state.assignment": "ASSIGNMENT",
     "type.personal": "Personal project", "type.personalResearch": "Personal experiment", "type.game": "Personal project · game development", "type.team4": "Team project · semester 4", "type.team3": "Team project · semester 3",
-    "type.course2": "Course project · semester 2", "type.collaborative": "Collaborative research", "type.school": "School project", "type.design1": "Design assignment · semester 1", "type.practice2": "Academic practice · semester 2", "type.digital": "Digital creation · semester 3",
+    "type.course2": "Course project · semester 2", "type.collaborative": "Collaborative research · semester 4", "type.school": "School project", "type.design1": "Design assignment · semester 1", "type.practice2": "Academic practice · semester 2", "type.digital": "Digital creation · semester 3",
     "project.shiye": "A Laravel-based digital store and top-up service. Feature development is paused while business viability is evaluated through supplier prices, selling prices, payment fees, margins, and product availability.",
     "project.private": "Private repository · no public demo available.",
     "project.bukti": "A local experiment that examines transfer-receipt images and surfaces signals for human review. It supports the review process rather than automatically declaring a receipt fake.",
@@ -45,11 +46,11 @@ const translations = {
     "character.sheet": "PROFILE SUMMARY", "character.role": "Information Systems and Technology student · ITBSS",
     "character.quote": "Studying Information Systems and Technology while working as an Accounting Staff.", "character.about": "PROFILE", "character.education": "EDUCATION",
     "about.copy": "I am studying in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). My coursework has introduced me to programming fundamentals, databases, systems analysis and design, UI/UX, computer networks, statistics, and research methods. I also work as an Accounting Staff at PT Dangau Selaras. I continue to develop my technical skills through coursework, guided practice, and projects; the entries here describe my experience and involvement in context.",
-    "about.profileNameLabel": "Primary name", "about.profileNameValue": "Samuel",
+    "about.profileNameLabel": "Name", "about.profileNameValue": "Samuel",
     "about.githubLabel": "GitHub username",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
-    "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.englishLabel": "English proficiency", "about.englishValue": "B1+ · Pearson 3 Skills",
-    "education.itbss": "Information Systems and Technology program · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
+    "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.languagesLabel": "Languages", "about.indonesianLanguage": "Indonesian · Native or bilingual proficiency", "about.englishLanguage": "English · B1+ (Pearson 3 Skills)",
+    "education.itbss": "Bachelor’s program (S1) · Expected degree: Sarjana Komputer (S.Kom.) · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
     "inventory.kicker": "TECHNOLOGIES & SKILLS", "inventory.title": "Technologies & Applications",
     "inventory.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",
     "inventory.web": "Programming & web development", "inventory.code": "Programming", "inventory.database": "Databases, systems analysis & networking",
@@ -184,7 +185,34 @@ const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
 const projectCards = Array.from(document.querySelectorAll("[data-category]"));
 const emptyState = document.querySelector("#empty-state");
 const projectCount = document.querySelector("#project-count");
+const projectSort = document.querySelector("#project-sort");
+const projectList = document.querySelector("#project-list");
+const originalProjectOrder = new Map(projectCards.map((card,index)=>[card,index]));
 let activeFilter = "all";
+
+// Chronological metadata is set on archive cards; homepage cards do not need sorting.
+function sortProjectCards() {
+  if (!projectSort || !projectList) return;
+  const mode = projectSort.value;
+  const sortedCards = [...projectCards].sort((a,b) => {
+    if (mode === "name") {
+      const aName = a.querySelector("h3")?.textContent.trim() || "";
+      const bName = b.querySelector("h3")?.textContent.trim() || "";
+      return aName.localeCompare(bName,"id",{sensitivity:"base"})
+        || originalProjectOrder.get(a)-originalProjectOrder.get(b);
+    }
+
+    const difference = Number(a.dataset.period || 0)-Number(b.dataset.period || 0);
+    return (mode === "newest" ? -difference : difference)
+      || originalProjectOrder.get(a)-originalProjectOrder.get(b);
+  });
+  projectList.append(...sortedCards);
+}
+
+if (projectSort) {
+  projectSort.addEventListener("change",sortProjectCards);
+  sortProjectCards();
+}
 
 function updateProjectCount() {
   if (!projectCount) return;
@@ -216,9 +244,11 @@ filterButtons.forEach((button) => {
   });
 });
 
-// Sorot tautan navigasi sesuai bagian yang sedang dibaca.
+// Sorot menu aktif dan identitas brand sesuai bagian halaman yang sedang dibaca.
 const navLinks = Array.from(document.querySelectorAll('.site-nav a[href^="#"]'));
-const observedSections = navLinks
+const brandLink = document.querySelector('.brand[href="#top"]');
+const trackedLinks = brandLink ? [...navLinks,brandLink] : navLinks;
+const observedSections = trackedLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
 
@@ -230,12 +260,12 @@ if ("IntersectionObserver" in window && observedSections.length) {
       else visibleSections.delete(entry.target);
     });
     const current = Array.from(visibleSections)
-      .sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)[0];
+      .sort((a,b) => a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];
     if (!current) return;
-    navLinks.forEach((link) => {
-      const active = link.getAttribute("href") === "#" + current.id;
-      link.classList.toggle("is-active", active);
-      if (active) link.setAttribute("aria-current", "location");
+    trackedLinks.forEach((link) => {
+      const active = link.getAttribute("href") === "#"+current.id;
+      link.classList.toggle("is-active",active);
+      if (active) link.setAttribute("aria-current","location");
       else link.removeAttribute("aria-current");
     });
   }, { rootMargin: "-25% 0px -65% 0px", threshold: 0 });

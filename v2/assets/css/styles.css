@@ -487,3 +487,67 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
   color: var(--amber);
   text-decoration: underline;
 }
+
+
+/* Highlight the portfolio identity while the top section is active. */
+.brand { transition: color .2s ease, transform .2s ease; }
+.brand.is-active .brand-mark {
+  outline: 1px solid var(--amber);
+  box-shadow: 4px 4px 0 var(--amber);
+  transform: translateY(-1px);
+}
+.brand.is-active .brand-name { color: var(--green); }
+.brand.is-active .brand-name small { color: var(--text); }
+
+/* Keep the two language entries readable in the profile data list. */
+.data-list .language-items span { display: block; }
+.data-list .language-items span + span { margin-top: 5px; }
+
+/* Project sorting control shares the archive filter bar. */
+.sort-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: auto;
+  color: var(--muted);
+}
+.sort-control > span { font: 7px var(--pixel); }
+.sort-control select {
+  max-width: 260px;
+  min-height: 31px;
+  padding: 6px 28px 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel);
+  color: var(--text);
+  font: 10px "Space Grotesk", sans-serif;
+  cursor: pointer;
+}
+.sort-control select:hover { border-color: var(--green); }
+.sort-control select:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+/* Certificate previews remain inside the card and load only when approached. */
+.certificate-preview {
+  margin: 14px 0 15px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-deep);
+}
+.certificate-preview iframe {
+  display: block;
+  width: 100%;
+  height: 215px;
+  border: 0;
+  background: var(--bg-deep);
+}
+
+@media (max-width: 650px) {
+  .sort-control { width: 100%; margin-left: 0; }
+  .sort-control select { flex: 1; max-width: none; min-width: 0; }
+}
+@media (max-width: 540px) {
+  .certificate-preview iframe { height: 190px; }
+}
