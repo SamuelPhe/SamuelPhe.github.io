@@ -61,7 +61,7 @@ const translations = {
     "contact.kicker": "CONTACT", "contact.title": "Contact",
     "contact.intro": "Please contact me by email or visit my professional profiles and GitHub repositories.",
     "contact.email": "Send an email", "contact.links": "EXTERNAL PROFILES", "contact.version1": "Portfolio V1",
-    "footer.note": "Academic and professional portfolio of Samuel Phe."
+    "footer.note": "Academic and professional portfolio of Samuel Phe.",
     "nav.certificates": "Certificates",
     "quests.disclaimer": "Note: Academic programming projects are part of my learning process. I used AI assistance, tutorials, or lecturer guidance while writing and modifying code. This list reflects project experience and participation, not independent mastery of every technology.",
     "experience.bankTitle": "Banking operations",
