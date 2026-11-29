@@ -474,3 +474,16 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 .archive-back:hover { color:var(--amber); }
 .archive-page { padding-top:56px; }
 .archive-page .section-heading { margin-top:15px; }
+
+
+/* Keep profile identifiers visually distinct from descriptive profile fields. */
+.data-list a.profile-link {
+  color: var(--green);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+.data-list a.profile-link:hover,
+.data-list a.profile-link:focus-visible {
+  color: var(--amber);
+  text-decoration: underline;
+}

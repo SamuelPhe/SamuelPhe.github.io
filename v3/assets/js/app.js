@@ -45,6 +45,9 @@ const translations = {
     "character.sheet": "PROFILE SUMMARY", "character.role": "Information Systems and Technology student · ITBSS",
     "character.quote": "Studying Information Systems and Technology while working as an Accounting Staff.", "character.about": "PROFILE", "character.education": "EDUCATION",
     "about.copy": "I am studying in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). My coursework has introduced me to programming fundamentals, databases, systems analysis and design, UI/UX, computer networks, statistics, and research methods. I also work as an Accounting Staff at PT Dangau Selaras. I continue to develop my technical skills through coursework, guided practice, and projects; the entries here describe my experience and involvement in context.",
+    "about.profileNameLabel": "Portfolio display name", "about.profileNameValue": "Samuel Phe",
+    "about.creditedNameLabel": "Name in publication/team credits", "about.creditedNameValue": "Samuel",
+    "about.githubLabel": "GitHub username",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
     "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.englishLabel": "English proficiency", "about.englishValue": "B1+ · Pearson 3 Skills",
     "education.itbss": "Information Systems and Technology program · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
@@ -187,7 +190,8 @@ let activeFilter = "all";
 function updateProjectCount() {
   if (!projectCount) return;
   const visibleCount = projectCards.filter((card) => !card.hidden).length;
-  const totalCount = projectCards.length;
+  // Homepage renders selected cards only; data-total keeps the full catalogue denominator.
+  const totalCount = Number(projectCount.dataset.total) || projectCards.length;
   const unit = document.documentElement.lang === "en" ? "PROJECTS" : "PROYEK";
   projectCount.textContent = `${String(visibleCount).padStart(2, "0")} / ${totalCount} ${unit}`;
 }

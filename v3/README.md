@@ -26,6 +26,14 @@ v3/
 └── README.md
 ```
 
+## Identitas nama
+
+- **Samuel Phe** — nama tampilan/profesional yang digunakan pada portofolio.
+- **Samuel** — nama yang tercantum pada publikasi dan kredit proyek tim; ejaan ini dipertahankan agar sesuai dengan sumber aslinya.
+- **@SamuelPhe** — username akun GitHub, bukan format nama tampilan.
+
+Portofolio menggunakan `Samuel Phe` sebagai nama identitas utama dan menampilkan `@SamuelPhe` khusus ketika merujuk ke akun GitHub.
+
 ## Pembagian halaman
 
 - `index.html` — ringkasan profil, pengalaman, pendidikan, teknologi, publikasi, sertifikat, dan proyek pilihan.
