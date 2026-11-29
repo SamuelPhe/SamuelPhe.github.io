@@ -235,24 +235,9 @@ if (copyrightYear) copyrightYear.textContent = String(new Date().getFullYear());
 
 // Personal Systems Lab: switch the focus shown in the hero console.
 const labModes = {
-  build: {
-    kicker: "CURRENT FOCUS / 01",
-    title: "Building useful software.",
-    copy: "Eksperimen aplikasi web dan desktop, dari memahami kebutuhan hingga mencoba membangun alur yang bisa dipelajari.",
-    tags: ["WEB", "DESKTOP", "PROTOTYPE"]
-  },
-  systems: {
-    kicker: "CURRENT FOCUS / 02",
-    title: "Understanding connected systems.",
-    copy: "Mempelajari hubungan antara pengguna, proses, data, dan aturan yang membuat sebuah sistem informasi bekerja.",
-    tags: ["INFORMATION SYSTEMS", "DATABASE", "WORKFLOW"]
-  },
-  research: {
-    kicker: "CURRENT FOCUS / 03",
-    title: "Learning through research.",
-    copy: "Mengembangkan cara berpikir terstruktur melalui pengolahan data, metode penelitian, dan kolaborasi akademik.",
-    tags: ["DATA", "ROC", "TOPSIS"]
-  }
+  build: { kicker: "JALUR / 01", title: "Membangun software yang bermanfaat.", copy: "Mengubah kebutuhan menjadi alur aplikasi web dan desktop yang dapat digunakan, diuji, dan diperbaiki.", tags: ["WEB", "DESKTOP", "PROTOTYPE"] },
+  systems: { kicker: "JALUR / 02", title: "Memahami cara sistem terhubung.", copy: "Mempelajari hubungan antara pengguna, proses, data, dan aturan yang membentuk sebuah sistem informasi.", tags: ["INFORMATION SYSTEMS", "DATABASE", "WORKFLOW"] },
+  research: { kicker: "JALUR / 03", title: "Belajar melalui penelitian.", copy: "Mengembangkan cara berpikir terstruktur melalui pengolahan data, metode penelitian, dan kolaborasi akademik.", tags: ["DATA", "ROC", "TOPSIS"] }
 };
 const labModeButtons = [...document.querySelectorAll("[data-lab-mode]")];
 const labModeKicker = document.getElementById("lab-mode-kicker");
@@ -541,30 +526,30 @@ const translations = {
     versionOne: "Kembali ke portofolio versi 1",
     openNavigation: "Buka navigasi",
     mainNavigation: "Navigasi utama",
-    navWork: 'Karya <span>01</span>',
-    navSystems: 'Sistem <span>02</span>',
+    navWork: 'Quest Log <span>01</span>',
+    navSystems: 'Peta Dunia <span>02</span>',
     navProfile: 'Profil <span>03</span>',
-    navExperience: 'Pengalaman <span>04</span>',
-    navToolkit: 'Toolkit <span>05</span>',
+    navExperience: 'Perjalanan <span>04</span>',
+    navToolkit: 'Inventory <span>05</span>',
     navResearch: 'Riset <span>06</span>',
     navContact: 'Kontak <span>07 ↗</span>',
-    heroTitle: 'Mengamati sistem.<br><em>Membangun kemungkinan.</em>',
-    heroCopy: "Saya Samuel, mahasiswa Sistem dan Teknologi Informasi di ITBSS. Saya senang memahami bagaimana sebuah sistem bekerja, mengeksplorasi teknologi, dan mengubah ide menjadi proyek yang bisa dipelajari.",
-    heroExplore: 'Jelajahi proyek <span>↘</span>',
-    heroMap: 'Lihat system map <span>↓</span>',
-    studyLabel: "STUDI",
+    heroTitle: 'Menapaki jalan ilmu.<br><em>Membangun kemungkinan.</em>',
+    heroCopy: "Saya Samuel, mahasiswa Sistem dan Teknologi Informasi yang senang menjelajahi teknologi, memahami cara kerja sistem, dan mengubah ide menjadi proyek yang bisa dipelajari. Ini adalah catatan perjalanan belajar dan karya yang sedang saya bangun.",
+    heroExplore: 'Jelajahi karya <span>↘</span>',
+    heroMap: 'Telusuri perjalanan <span>↓</span>',
+    studyLabel: "JALUR AKADEMIK",
     studyValue: "Sistem dan Teknologi Informasi",
-    exploreArea: "AREA EKSPLORASI",
-    exploreValue: 'Software <i>×</i> Data <i>×</i> Systems',
+    exploreArea: "FOKUS EKSPLORASI",
+    exploreValue: 'Software <i>×</i> Systems <i>×</i> Data',
     localTime: "WAKTU LOKAL",
-    labConsole: "Panel eksplorasi interaktif",
-    labModes: "Pilih area eksplorasi",
-    currentFocus: "CURRENT FOCUS / 01",
+    labConsole: "Panel jalur eksplorasi",
+    labModes: "Pilih jalur eksplorasi",
+    currentFocus: "JALUR BELAJAR / 01",
     statusLabel: "STATUS",
-    learningStatus: "SEDANG DALAM PROSES BELAJAR",
+    learningStatus: "SEDANG BERTUMBUH",
     summary: "Ringkasan",
-    stripFirst: 'AMATI MASALAH — <span>PAHAMI SISTEMNYA.</span>',
-    stripSecond: 'PETAKAN / BANGUN / SEMPURNAKAN <span>— ULANGI.</span>',
+    stripFirst: 'SETIAP PERJALANAN DIMULAI — <span>DARI RASA INGIN TAHU.</span>',
+    stripSecond: 'BELAJAR / MEMBANGUN / BERTUMBUH <span>— TERUS BERJALAN.</span>',
     workSideNote: "Kumpulan eksperimen dan proyek pilihan",
     workTitle: 'Hal yang pernah<br><em>saya bangun.</em>',
     workIntro: "Mulai dari aplikasi web, sistem desktop, sampai eksplorasi ide. Setiap proyek punya tujuan dan proses belajarnya sendiri.",
@@ -708,30 +693,30 @@ const translations = {
     versionOne: "Return to portfolio version 1",
     openNavigation: "Open navigation",
     mainNavigation: "Main navigation",
-    navWork: 'Work <span>01</span>',
-    navSystems: 'Systems <span>02</span>',
+    navWork: 'Quest Log <span>01</span>',
+    navSystems: 'World Map <span>02</span>',
     navProfile: 'Profile <span>03</span>',
-    navExperience: 'Experience <span>04</span>',
-    navToolkit: 'Toolkit <span>05</span>',
+    navExperience: 'Journey <span>04</span>',
+    navToolkit: 'Inventory <span>05</span>',
     navResearch: 'Research <span>06</span>',
     navContact: 'Contact <span>07 ↗</span>',
-    heroTitle: 'Observing systems.<br><em>Building possibilities.</em>',
-    heroCopy: "I'm Samuel, an Information Systems and Technology student at ITBSS. I enjoy understanding how systems work, exploring technology, and turning ideas into projects I can learn from.",
-    heroExplore: 'Explore projects <span>↘</span>',
-    heroMap: 'Explore the system map <span>↓</span>',
-    studyLabel: "STUDY",
+    heroTitle: 'A path of discovery.<br><em>Built one idea at a time.</em>',
+    heroCopy: "I'm Samuel, an Information Systems and Technology student exploring software, data, and the systems behind useful products. This is a record of what I'm learning and building.",
+    heroExplore: 'Explore my work <span>↘</span>',
+    heroMap: 'Follow the journey <span>↓</span>',
+    studyLabel: "ACADEMIC PATH",
     studyValue: "Information Systems and Technology",
-    exploreArea: "AREAS OF INTEREST",
+    exploreArea: "CURRENT FOCUS",
     exploreValue: 'Software <i>×</i> Data <i>×</i> Systems',
     localTime: "LOCAL TIME",
-    labConsole: "Interactive exploration panel",
-    labModes: "Choose an exploration area",
-    currentFocus: "CURRENT FOCUS / 01",
+    labConsole: "Exploration path panel",
+    labModes: "Choose a learning path",
+    currentFocus: "PATH OF LEARNING / 01",
     statusLabel: "STATUS",
-    learningStatus: "LEARNING IN PROGRESS",
+    learningStatus: "GROWING THROUGH PRACTICE",
     summary: "Overview",
-    stripFirst: 'OBSERVE THE PROBLEM — <span>UNDERSTAND THE SYSTEM.</span>',
-    stripSecond: 'MAP / BUILD / REFINE <span>— REPEAT.</span>',
+    stripFirst: 'EVERY JOURNEY BEGINS — <span>WITH CURIOSITY.</span>',
+    stripSecond: 'LEARN / BUILD / GROW <span>— KEEP GOING.</span>',
     workSideNote: "A selection of projects and experiments",
     workTitle: 'Things I have<br><em>built so far.</em>',
     workIntro: "From web applications and desktop systems to early-stage experiments. Each project has its own purpose and learning process.",
@@ -871,24 +856,9 @@ const translations = {
 };
 
 const labModesEnglish = {
-  build: {
-    kicker: "CURRENT FOCUS / 01",
-    title: "Building useful software.",
-    copy: "Web and desktop application experiments, from understanding a need to shaping a workflow that people can use.",
-    tags: ["WEB", "DESKTOP", "PROTOTYPES"]
-  },
-  systems: {
-    kicker: "CURRENT FOCUS / 02",
-    title: "Understanding connected systems.",
-    copy: "Exploring how users, processes, data, and rules connect to make an information system work.",
-    tags: ["INFORMATION SYSTEMS", "DATABASES", "WORKFLOWS"]
-  },
-  research: {
-    kicker: "CURRENT FOCUS / 03",
-    title: "Learning through research.",
-    copy: "Developing structured thinking through data, research methods, and academic collaboration.",
-    tags: ["DATA", "ROC", "TOPSIS"]
-  }
+  build: { kicker: "PATH / 01", title: "Building useful software.", copy: "Turning needs into web and desktop application flows that can be used, tested, and improved.", tags: ["WEB", "DESKTOP", "PROTOTYPES"] },
+  systems: { kicker: "PATH / 02", title: "Understanding connected systems.", copy: "Exploring how users, processes, data, and rules connect to shape an information system.", tags: ["INFORMATION SYSTEMS", "DATABASES", "WORKFLOWS"] },
+  research: { kicker: "PATH / 03", title: "Learning through research.", copy: "Building structured thinking through data, research methods, and academic collaboration.", tags: ["DATA", "ROC", "TOPSIS"] }
 };
 
 const projectNotesEnglish = {
