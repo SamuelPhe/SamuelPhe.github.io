@@ -7,7 +7,7 @@ const translations = {
     "hero.intro": "I am Samuel Phe, a student in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). I work as an Accounting Staff at PT Dangau Selaras (Dangau Hotel Kubu Raya). My interests include software development, information systems, and data processing.",
     "hero.cta": "View projects", "hero.note": "Academic background, work experience, and projects I have taken part in.", "hero.window": "PROFILE SUMMARY", "hero.console": "SUMMARY", "hero.online": "PROFILE",
     "hero.role": "Information Systems and Technology student", "hero.class": "ROLE", "hero.classValue": "STUDENT", "hero.location": "LOCATION", "hero.status": "EMPLOYMENT", "hero.statusValue": "ACCOUNTING STAFF",
-    "stats.projects": "Projects & coursework", "stats.english": "English · Pearson 3 Skills", "stats.study": "Started at ITBSS", "stats.caption": "ACADEMIC & PROFESSIONAL INFORMATION",
+    "stats.projects": "Portfolio entries", "stats.english": "English · Pearson 3 Skills", "stats.study": "Started at ITBSS in August 2024", "stats.caption": "ACADEMIC & PROFESSIONAL INFORMATION",
     "quests.kicker": "PROJECTS & ACADEMIC WORK", "quests.title": "Projects & Academic Work", "quests.intro": "Personal projects, coursework, and collaborative publications that I have worked on or taken part in. Project titles are shown separately from their GitHub repository names.",
     "quests.filterLabel": "CATEGORY:", "quests.empty": "There are no projects in this category.", "quests.endnote": "END OF PROJECT LIST",
     "filter.all": "All", "filter.personal": "Personal", "filter.academic": "Academic", "filter.research": "Research",
@@ -185,7 +185,7 @@ let activeFilter = "all";
 function updateProjectCount() {
   if (!projectCount) return;
   const visibleCount = projectCards.filter((card) => !card.hidden).length;
-  projectCount.textContent = String(visibleCount).padStart(2, "0") + (document.documentElement.lang === "en" ? " / 13 ENTRIES" : " / 13 KARYA");
+  projectCount.textContent = String(visibleCount).padStart(2, "0") + (document.documentElement.lang === "en" ? " / 13 ENTRIES" : " / 13 ENTRI");
 }
 
 filterButtons.forEach((button) => {
