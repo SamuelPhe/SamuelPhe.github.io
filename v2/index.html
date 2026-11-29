@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles-v3.css?v=20261129-1">
-  <link rel="stylesheet" href="theme-cultivation.css?v=20261129-2">
-  <script src="script-v3.js?v=20261129-2" defer></script>
+  <link rel="stylesheet" href="theme-cultivation.css?v=20261129-3">
+  <script src="script-v3.js?v=20261129-3" defer></script>
   <title>SAMUEL — Portfolio</title>
 </head>
 <body>
@@ -28,20 +28,25 @@
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="SAMUEL, kembali ke atas">
         <span class="brand-mark">S.</span>
-        <span class="brand-copy">SAMUEL<small>PORTFOLIO · 2026</small></span>
+        <span class="brand-copy">SAMUEL<small data-i18n="brand.caption"></small>1752</span>
       </a>
+
+      <div class="language-switch" role="group" aria-label="Pilih bahasa">
+        <button type="button" data-language-switch="id" aria-pressed="true">ID</button>
+        <button type="button" data-language-switch="en" aria-pressed="false">EN</button>
+      </div>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Buka navigasi">
         <span class="sr-only">Menu</span><span></span><span></span>
       </button>
 
-      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
-        <a href="#work">Karya</a>
-        <a href="#experience">Pengalaman</a>
-        <a href="#about">Tentang</a>
-        <a href="#toolkit">Tools</a>
-        <a href="#research">Publikasi</a>
-        <a class="nav-contact" href="#contact">Kontak ↗</a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama" data-i18n-aria="nav.label">
+        <a href="#work" data-i18n="nav.work"></a>2397
+        <a href="#experience" data-i18n="nav.experience"></a>2451
+        <a href="#about" data-i18n="nav.about"></a>2517
+        <a href="#toolkit" data-i18n="nav.toolkit"></a>2573
+        <a href="#research" data-i18n="nav.research"></a>2633
+        <a class="nav-contact" href="#contact" data-i18n="nav.contact"></a>2695
       </nav>
 
       <a class="header-link" href="/" aria-label="Lihat portofolio versi 1">V1 ↗</a>
@@ -54,18 +59,18 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <p class="eyebrow">MAHASISWA SISTEM DAN TEKNOLOGI INFORMASI · PONTIANAK</p>
-            <h1>Membangun software.<br><span>Memahami sistem.</span></h1>
-            <p class="hero-intro">Saya Samuel, mahasiswa Sistem dan Teknologi Informasi di ITBSS. Saya senang memahami bagaimana software, data, dan proses bekerja bersama. Saya belajar dengan membangun, menguji, dan memperbaiki proyek.</p>
+            <p class="eyebrow" data-i18n="hero.eyebrow"></p>3100
+            <h1><span class="hero-heading-first" data-i18n="hero.headingFirst">Membangun software.</span><br><span data-i18n="hero.headingSecond">Memahami sistem.</span></h1>
+            <p class="hero-intro" data-i18n="hero.intro"></p>3340
             <div class="hero-actions">
-              <a class="button button-primary" href="#work">Jelajahi karya <span class="button-arrow">↘</span></a>
+              <a class="button button-primary" href="#work"><span data-i18n="hero.cta">Jelajahi karya</span> <span class="button-arrow">↘</span></a>
               <a class="button button-secondary" href="https://github.com/SamuelPhe" target="_blank" rel="noopener noreferrer">GitHub <span class="button-arrow">↗</span></a>
             </div>
           </div>
 
-          <aside class="profile-index" aria-label="Ringkasan profil">
+          <aside class="profile-index" aria-label="Ringkasan profil" data-i18n-aria="profile.label">
             <div class="profile-index-top">
-              <h2>RINGKASAN PROFIL</h2>
+              <h2 data-i18n="profile.title"></h2>3952
               <span class="profile-seal" aria-hidden="true">S</span>
             </div>
             <div class="landscape-art" aria-hidden="true">
@@ -81,21 +86,21 @@
               <span class="landscape-caption">PONTIANAK · INDONESIA</span>
             </div>
             <div class="profile-focus">
-              <span>BIDANG YANG SAYA TEKUNI</span>
-              <strong>Software &amp; sistem informasi.</strong>
-              <p>Mengembangkan kemampuan melalui proyek, pekerjaan, dan kolaborasi.</p>
+              <span data-i18n="profile.focusLabel"></span>5763
+              <strong data-i18n="profile.focusTitle"></strong>5826
+              <p data-i18n="profile.focusText"></p>5893
             </div>
             <dl>
-              <div><dt>Studi</dt><dd>Sistem dan Teknologi Informasi · ITBSS</dd></div>
-              <div><dt>Pekerjaan</dt><dd>Accounting Staff · PT Dangau Selaras</dd></div>
-              <div><dt>Lokasi</dt><dd>Pontianak, Indonesia</dd></div>
-              <div><dt>Minat</dt><dd>Software · Sistem · Data</dd></div>
+              <div><dt data-i18n="profile.studyLabel"></dt>5990<dd data-i18n="profile.studyValue"></dd>6034</div>
+              <div><dt data-i18n="profile.workLabel"></dt>6104<dd data-i18n="profile.workValue"></dd>6147</div>
+              <div><dt data-i18n="profile.locationLabel"></dt>6216<dd data-i18n="profile.locationValue"></dd>6263</div>
+              <div><dt data-i18n="profile.interestLabel"></dt>6336<dd data-i18n="profile.interestValue"></dd>6383</div>
             </dl>
           </aside>
         </div>
 
         <div class="hero-note">
-          <span>Belajar melalui proyek dan pengalaman nyata.</span>
+          <span data-i18n="hero.note"></span>6532
           <span>SOFTWARE · SYSTEMS · DATA</span>
         </div>
       </div>
@@ -106,10 +111,10 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">01 / KARYA PILIHAN</span>
-            <h2 id="work-title">Proyek pilihan</h2>
+            <span class="section-kicker" data-i18n="work.kicker"></span>6923
+            <h2 id="work-title" data-i18n="work.title"></h2>7000
           </div>
-          <p>Proyek personal, tugas tim, dan eksperimen akademik. Setiap entri menjelaskan konteks serta kontribusinya tanpa menyamakan proyek tim dengan pekerjaan individu.</p>
+          <p data-i18n="work.intro"></p>7080
         </div>
 
         <div class="project-list" id="project-list">
@@ -117,11 +122,11 @@
             <span class="project-index">01</span>
             <div class="project-name">
               <h3>ShiyeStore</h3>
-              <span class="project-type">Proyek personal</span>
-              <span class="project-status">Evaluasi bisnis · pengembangan dijeda</span>
+              <span class="project-type" data-i18n="project.type.personal"></span>7361
+              <span class="project-status" data-i18n="project.status.paused"></span>7448
             </div>
             <div class="project-content">
-              <p class="project-description">Toko digital dan layanan top-up berbasis Laravel. Pengembangan fitur dijeda untuk mengevaluasi kelayakan bisnis melalui harga pemasok, harga jual, biaya pembayaran, margin, dan ketersediaan produk.</p>
+              <p class="project-description" data-i18n="project.shiye.description"></p>7598
               <div class="project-meta">
                 <ul class="tech-list"><li>PHP</li><li>Laravel</li><li>Vue 3</li><li>Inertia</li><li>MySQL</li></ul>
               </div>
@@ -133,16 +138,16 @@
             <span class="project-index">02</span>
             <div class="project-name">
               <h3>BuktiScope</h3>
-              <span class="project-type">Riset personal</span>
-              <span class="project-status">Sedang dikembangkan</span>
+              <span class="project-type" data-i18n="project.type.personalResearch"></span>8162
+              <span class="project-status" data-i18n="project.status.development"></span>8257
             </div>
             <div class="project-content">
-              <p class="project-description">Eksperimen lokal untuk memeriksa gambar bukti transfer dan menampilkan sinyal yang perlu ditinjau manusia. Fokusnya membantu proses pemeriksaan, bukan memberi vonis otomatis bahwa bukti transfer palsu.</p>
+              <p class="project-description" data-i18n="project.bukti.description"></p>8412
               <div class="project-meta">
                 <ul class="tech-list"><li>Python</li><li>OCR</li><li>Analisis gambar</li><li>FastAPI</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://github.com/SamuelPhe/BuktiScope" target="_blank" rel="noopener noreferrer">Repository GitHub ↗</a>
+                <a class="text-link" href="https://github.com/SamuelPhe/BuktiScope" target="_blank" rel="noopener noreferrer" data-i18n="project.link.github"></a>8721
               </div>
             </div>
           </article>
@@ -151,17 +156,17 @@
             <span class="project-index">03</span>
             <div class="project-name">
               <h3>Neon Arcade</h3>
-              <span class="project-type">Proyek personal · pengembangan game</span>
-              <span class="project-status">Demo tersedia</span>
+              <span class="project-type" data-i18n="project.type.game"></span>9095
+              <span class="project-status" data-i18n="project.status.demo"></span>9178
             </div>
             <div class="project-content">
-              <p class="project-description">Arcade browser berisi tiga mini-game: endless runner, memory puzzle, dan reaction test. Dilengkapi skor personal, pencapaian, audio, serta dukungan offline melalui Progressive Web App.</p>
+              <p class="project-description" data-i18n="project.neon.description"></p>9326
               <div class="project-meta">
                 <ul class="tech-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PWA</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://samuelphe.github.io/neon-arcade/" target="_blank" rel="noopener noreferrer">Mainkan demo ↗</a>
-                <a class="text-link" href="https://github.com/SamuelPhe/neon-arcade" target="_blank" rel="noopener noreferrer">Repository GitHub ↗</a>
+                <a class="text-link" href="https://samuelphe.github.io/neon-arcade/" target="_blank" rel="noopener noreferrer" data-i18n="project.link.demo"></a>9640
+                <a class="text-link" href="https://github.com/SamuelPhe/neon-arcade" target="_blank" rel="noopener noreferrer" data-i18n="project.link.github"></a>9769
               </div>
             </div>
           </article>
@@ -170,16 +175,16 @@
             <span class="project-index">04</span>
             <div class="project-name">
               <h3>KRS Academic System</h3>
-              <span class="project-type">Proyek tim · semester 4</span>
-              <span class="project-status">Proyek akademik</span>
+              <span class="project-type" data-i18n="project.type.team4"></span>10152
+              <span class="project-status" data-i18n="project.status.academic"></span>10237
             </div>
             <div class="project-content">
-              <p class="project-description">Aplikasi desktop untuk pengajuan KRS, pemilihan jadwal, pemeriksaan bentrok, peninjauan Dosen PA, dan finalisasi oleh Kaprodi.</p>
+              <p class="project-description" data-i18n="project.krs.description"></p>10390
               <div class="project-meta">
                 <ul class="tech-list"><li>Java</li><li>Java Swing</li><li>MySQL</li><li>JDBC</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://github.com/SamuelPhe/krs_pbo2_semester4" target="_blank" rel="noopener noreferrer">Repository GitHub ↗</a>
+                <a class="text-link" href="https://github.com/SamuelPhe/krs_pbo2_semester4" target="_blank" rel="noopener noreferrer" data-i18n="project.link.github"></a>10690
               </div>
             </div>
           </article>
@@ -188,16 +193,16 @@
             <span class="project-index">05</span>
             <div class="project-name">
               <h3>Ventra Inventory</h3>
-              <span class="project-type">Proyek tim · semester 3</span>
-              <span class="project-status">Proyek akademik</span>
+              <span class="project-type" data-i18n="project.type.team3"></span>11114
+              <span class="project-status" data-i18n="project.status.academic"></span>11245
             </div>
             <div class="project-content">
-              <p class="project-description">Aplikasi inventaris desktop untuk pencatatan produk, penyesuaian stok, barang masuk dan keluar, serta informasi pengiriman.</p>
+              <p class="project-description" data-i18n="project.ventra.description"></p>11352
               <div class="project-meta">
                 <ul class="tech-list"><li>Java 17</li><li>Java Swing</li><li>MySQL</li><li>Maven</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://github.com/SamuelPhe/ventra-inventaris-pbo-semester3" target="_blank" rel="noopener noreferrer">Repository GitHub ↗</a>
+                <a class="text-link" href="https://github.com/SamuelPhe/ventra-inventaris-pbo-semester3" target="_blank" rel="noopener noreferrer" data-i18n="project.link.github"></a>11659
               </div>
             </div>
           </article>
@@ -206,16 +211,16 @@
             <span class="project-index">06</span>
             <div class="project-name">
               <h3>EduSched</h3>
-              <span class="project-type">Proyek tim · semester 3</span>
-              <span class="project-status">Proyek akademik</span>
+              <span class="project-type" data-i18n="project.type.team3"></span>12154
+              <span class="project-status" data-i18n="project.status.academic"></span>12259
             </div>
             <div class="project-content">
-              <p class="project-description">Aplikasi web penjadwalan ujian untuk mengelola jadwal, aktivitas guru, berkas soal, manajemen pengguna, dan laporan.</p>
+              <p class="project-description" data-i18n="project.edusched.description"></p>12326
               <div class="project-meta">
                 <ul class="tech-list"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://github.com/SamuelPhe/apsi-semester3" target="_blank" rel="noopener noreferrer">Repository GitHub ↗</a>
+                <a class="text-link" href="https://github.com/SamuelPhe/apsi-semester3" target="_blank" rel="noopener noreferrer" data-i18n="project.link.github"></a>12635
               </div>
             </div>
           </article>
@@ -224,16 +229,16 @@
             <span class="project-index">07</span>
             <div class="project-name">
               <h3>Point of Sale</h3>
-              <span class="project-type">Proyek kuliah · semester 2</span>
-              <span class="project-status">Proyek akademik</span>
+              <span class="project-type" data-i18n="project.type.course2"></span>13052
+              <span class="project-status" data-i18n="project.status.academic"></span>13257
             </div>
             <div class="project-content">
-              <p class="project-description">Aplikasi kasir berbasis web dengan area admin dan kasir, manajemen produk dan stok, transaksi penjualan, serta riwayat transaksi.</p>
+              <p class="project-description" data-i18n="project.pos.description"></p>13292
               <div class="project-meta">
                 <ul class="tech-list"><li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://github.com/SamuelPhe/POS-pwd-semester2" target="_blank" rel="noopener noreferrer">Repository GitHub ↗</a>
+                <a class="text-link" href="https://github.com/SamuelPhe/POS-pwd-semester2" target="_blank" rel="noopener noreferrer" data-i18n="project.link.github"></a>13603
               </div>
             </div>
           </article>
@@ -242,23 +247,79 @@
             <span class="project-index">08</span>
             <div class="project-name">
               <h3>ROC–TOPSIS Decision Support</h3>
-              <span class="project-type">Penelitian kolaboratif</span>
-              <span class="project-status">Dipublikasikan</span>
+              <span class="project-type" data-i18n="project.type.collaborative"></span>14037
+              <span class="project-status" data-i18n="project.status.published"></span>14130
             </div>
             <div class="project-content">
-              <p class="project-description">Penelitian kolaboratif untuk mengevaluasi alternatif layanan penyimpanan cloud bagi mahasiswa IT melalui pembobotan Rank Order Centroid (ROC) dan pemeringkatan TOPSIS.</p>
+              <p class="project-description" data-i18n="project.roc.description"></p>14284
               <div class="project-meta">
                 <ul class="tech-list"><li>Riset</li><li>ROC</li><li>TOPSIS</li></ul>
               </div>
               <div class="project-links">
-                <a class="text-link" href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer">Baca publikasi ↗</a>
+                <a class="text-link" href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer" data-i18n="project.link.publication"></a>14692
               </div>
             </div>
           </article>
+
+          <article class="project-row project-row-extra" data-project-extra>
+            <span class="project-index">09</span>
+            <div class="project-name">
+              <h3>Karya Tulis Ilmiah</h3>
+              <span class="project-type" data-i18n="project.type.school">Proyek sekolah</span>
+            </div>
+            <div class="project-content">
+              <p class="project-description" data-i18n="project.karyaTulis.description"></p>15290
+            </div>
+          </article>
+
+          <article class="project-row project-row-extra" data-project-extra>
+            <span class="project-index">10</span>
+            <div class="project-name">
+              <h3>Desain Kartu Tanda Mahasiswa</h3>
+              <span class="project-type" data-i18n="project.type.design1">Tugas desain · semester 1</span>
+            </div>
+            <div class="project-content">
+              <p class="project-description" data-i18n="project.ktm.description"></p>15815
+            </div>
+          </article>
+
+          <article class="project-row project-row-extra" data-project-extra>
+            <span class="project-index">11</span>
+            <div class="project-name">
+              <h3>Poster Bertema Cyber Security</h3>
+              <span class="project-type" data-i18n="project.type.design1">Tugas desain · semester 1</span>
+            </div>
+            <div class="project-content">
+              <p class="project-description" data-i18n="project.cyberPoster.description"></p>16334
+            </div>
+          </article>
+
+          <article class="project-row project-row-extra" data-project-extra>
+            <span class="project-index">12</span>
+            <div class="project-name">
+              <h3>Aplikasi CRUD Berbasis Web</h3>
+              <span class="project-type" data-i18n="project.type.course2">Latihan akademik · semester 2</span>
+            </div>
+            <div class="project-content">
+              <p class="project-description" data-i18n="project.crud.description"></p>16862
+            </div>
+          </article>
+
+          <article class="project-row project-row-extra" data-project-extra>
+            <span class="project-index">13</span>
+            <div class="project-name">
+              <h3>Filter TikTok Bertema PMB ITBSS</h3>
+              <span class="project-type" data-i18n="project.type.digital">Kreasi digital · semester 3</span>
+            </div>
+            <div class="project-content">
+              <p class="project-description" data-i18n="project.tiktok.description"></p>17386
+            </div>
+          </article>
+
         </div>
         <div class="project-more-wrap">
           <button class="project-more-button" type="button" data-project-more aria-controls="project-list" aria-expanded="false" aria-label="Tampilkan proyek lainnya" hidden>
-            <span data-more-label>More</span>
+            <span data-more-label data-i18n="project.more">Lihat lainnya</span>
             <span class="project-more-arrow" aria-hidden="true">↓</span>
           </button>
         </div>
@@ -270,48 +331,48 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">02 / PENGALAMAN</span>
-            <h2 id="experience-title">Pengalaman kerja</h2>
+            <span class="section-kicker" data-i18n="experience.kicker"></span>15632
+            <h2 id="experience-title" data-i18n="experience.title"></h2>15716
           </div>
-          <p>Pengalaman operasional membantu saya memahami kebutuhan administrasi, pengelolaan data, ketelitian, dan koordinasi antarbagian.</p>
+          <p data-i18n="experience.intro"></p>15809
         </div>
 
         <div class="experience-grid">
           <div class="role-card">
-            <span class="meta-label">PERAN SAAT INI</span>
-            <h3>Accounting Staff<br>(Accounts Receivable)</h3>
-            <p>PT Dangau Selaras · Industri perhotelan</p>
+            <span class="meta-label" data-i18n="experience.roleLabel"></span>15951
+            <h3 data-i18n="experience.role">Accounting Staff</h3>
+            <p data-i18n="experience.company"></p>16097
             <span class="role-period">MEI 2024 — SEKARANG</span>
-            <p class="role-summary">Kubu Raya, Kalimantan Barat. Menangani pekerjaan administrasi keuangan dan operasional yang berkaitan dengan data, dokumen, dan tindak lanjut pembayaran.</p>
+            <p class="role-summary" data-i18n="experience.summary"></p>16218
           </div>
 
           <div class="responsibility-list">
             <article class="responsibility">
               <span class="responsibility-number">01</span>
               <div>
-                <h3>Keuangan dan perbankan</h3>
-                <p>Menyusun rekap penggajian berdasarkan hari kerja dan potongan dari HRD, menyiapkan berkas pembayaran melalui Qlola atau teller, memeriksa saldo dan transaksi rekening, serta mengunduh rekening koran. Sesekali melakukan input transaksi sebagai Maker sesuai hak akses.</p>
+                <h3 data-i18n="experience.finance.title"></h3>16486
+                <p data-i18n="experience.finance.description"></p>16554
               </div>
             </article>
             <article class="responsibility">
               <span class="responsibility-number">02</span>
               <div>
-                <h3>Accounts receivable</h3>
-                <p>Mencatat dan memantau piutang, berkoordinasi dengan Marketing untuk tindak lanjut pembayaran tamu instansi, memeriksa bukti pembayaran, dan menyampaikan invoice kepada pihak terkait.</p>
+                <h3 data-i18n="experience.ar.title"></h3>16795
+                <p data-i18n="experience.ar.description"></p>16858
               </div>
             </article>
             <article class="responsibility">
               <span class="responsibility-number">03</span>
               <div>
-                <h3>Pengadaan dan INAPROC</h3>
-                <p>Mengelola daftar produk, memproses pembelian, dan mengunggah dokumen pendukung melalui e-Katalog v6 / INAPROC. Juga mengurus pembelian Tanda Tangan Elektronik (TTE) dan e-Meterai.</p>
+                <h3 data-i18n="experience.procurement.title"></h3>17094
+                <p data-i18n="experience.procurement.description"></p>17166
               </div>
             </article>
             <article class="responsibility">
               <span class="responsibility-number">04</span>
               <div>
-                <h3>Administrasi BPJS</h3>
-                <p>Mengurus pendaftaran dan penonaktifan karyawan, pembaruan data dan gaji, administrasi iuran, serta pemeriksaan status BPJS Ketenagakerjaan melalui SIPP dan BPJS Kesehatan melalui EDABU.</p>
+                <h3 data-i18n="experience.bpjs.title"></h3>17411
+                <p data-i18n="experience.bpjs.description"></p>17476
               </div>
             </article>
           </div>
@@ -324,20 +385,20 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">03 / PROFIL</span>
-            <h2 id="about-title">Tentang saya</h2>
+            <span class="section-kicker" data-i18n="about.kicker"></span>17877
+            <h2 id="about-title" data-i18n="about.title"></h2>17956
           </div>
-          <p>Di luar pekerjaan dan proyek, saya sedang membangun fondasi di bidang teknologi informasi melalui perkuliahan, latihan, dan kolaborasi.</p>
+          <p data-i18n="about.intro"></p>18039
         </div>
 
         <div class="about-grid">
-          <p class="about-copy">Saya mahasiswa Sistem dan Teknologi Informasi di Institut Teknologi dan Bisnis Sabda Setia (ITBSS). Saya tertarik memahami bagaimana aplikasi dirancang, bagaimana data disimpan dan digunakan, serta bagaimana proses bisnis dapat didukung oleh sistem yang tepat. Saya masih mengembangkan kemampuan teknis, sehingga saya berusaha menjelaskan pengalaman dan kontribusi setiap proyek secara proporsional.</p>
+          <p class="about-copy" data-i18n="about.copy"></p>18135
 
           <dl class="about-facts">
-            <div><dt>Program studi</dt><dd>Sistem dan Teknologi Informasi</dd></div>
-            <div><dt>Kampus</dt><dd>Institut Teknologi dan Bisnis Sabda Setia</dd></div>
-            <div><dt>Lokasi</dt><dd>Pontianak, Kalimantan Barat</dd></div>
-            <div><dt>Bahasa Inggris</dt><dd>B1+ · Pearson 3 Skills</dd></div>
+            <div><dt data-i18n="about.programLabel"></dt>18243<dd data-i18n="about.programValue"></dd>18288</div>
+            <div><dt data-i18n="about.campusLabel"></dt>18357<dd data-i18n="about.campusValue"></dd>18401</div>
+            <div><dt data-i18n="profile.locationLabel"></dt>20025<dd data-i18n="about.locationValue"></dd>18517</div>
+            <div><dt data-i18n="about.englishLabel"></dt>18587<dd data-i18n="about.englishValue"></dd>18632</div>
           </dl>
         </div>
 
@@ -345,12 +406,12 @@
           <article class="education-item">
             <span>2024 — 2028</span>
             <h3>Institut Teknologi dan Bisnis Sabda Setia</h3>
-            <p>Sistem dan Teknologi Informasi · Perkiraan selesai September 2028</p>
+            <p data-i18n="education.itbss"></p>18908
           </article>
           <article class="education-item">
             <span>2021 — 2024</span>
             <h3>SMAS Gembala Baik · Pontianak</h3>
-            <p>Ilmu Pengetahuan Sosial (IPS)</p>
+            <p data-i18n="education.highschool"></p>19113
           </article>
         </div>
       </div>
@@ -361,35 +422,35 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">04 / TEKNOLOGI</span>
-            <h2 id="toolkit-title">Tools yang pernah digunakan</h2>
+            <span class="section-kicker" data-i18n="toolkit.kicker"></span>19488
+            <h2 id="toolkit-title" data-i18n="toolkit.title"></h2>19569
           </div>
-          <p>Teknologi dan aplikasi yang pernah saya gunakan dalam tugas kuliah, proyek, penelitian, dan pekerjaan. Tingkat pengalaman tiap alat berbeda.</p>
+          <p data-i18n="toolkit.intro"></p>19656
         </div>
 
         <div class="toolkit-grid">
           <div class="toolkit-group">
-            <h3>Pengembangan web</h3>
+            <h3 data-i18n="toolkit.web"></h3>19796
             <div class="tool-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Laravel</span><span>Vue 3</span><span>Inertia.js</span><span>Bootstrap</span><span>Tailwind CSS</span></div>
           </div>
           <div class="toolkit-group">
-            <h3>Pemrograman</h3>
+            <h3 data-i18n="toolkit.programming"></h3>20124
             <div class="tool-tags"><span>Java</span><span>Python</span><span>C++</span><span>Java Swing</span><span>OOP</span></div>
           </div>
           <div class="toolkit-group">
-            <h3>Basis data &amp; perangkat</h3>
+            <h3 data-i18n="toolkit.database"></h3>20371
             <div class="tool-tags"><span>MySQL</span><span>SQL</span><span>JDBC</span><span>SQLyog</span><span>Git</span><span>GitHub</span><span>VS Code</span></div>
           </div>
           <div class="toolkit-group">
-            <h3>Perkantoran &amp; riset</h3>
+            <h3 data-i18n="toolkit.office"></h3>20649
             <div class="tool-tags"><span>Microsoft Excel</span><span>Google Sheets</span><span>Word</span><span>PowerPoint</span><span>SPSS</span><span>Mendeley</span></div>
           </div>
           <div class="toolkit-group">
-            <h3>Kreatif &amp; pengembangan game</h3>
+            <h3 data-i18n="toolkit.creative"></h3>20932
             <div class="tool-tags"><span>Unity</span><span>Blender</span><span>Scratch</span></div>
           </div>
         </div>
-        <p class="toolkit-note">Daftar ini menunjukkan tools yang pernah digunakan, bukan klaim penguasaan profesional pada setiap teknologi.</p>
+        <p class="toolkit-note" data-i18n="toolkit.note"></p>21116
       </div>
     </section>
 
@@ -398,20 +459,20 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">05 / PUBLIKASI</span>
-            <h2 id="research-title">Publikasi</h2>
+            <span class="section-kicker" data-i18n="research.kicker"></span>21444
+            <h2 id="research-title" data-i18n="research.title"></h2>21526
           </div>
-          <p>Pengalaman kolaborasi penelitian dalam topik sistem pendukung keputusan.</p>
+          <p data-i18n="research.intro"></p>21615
         </div>
 
         <article class="publication">
           <span class="publication-label">TECHBUS<br>VOL. 4 NO. 1</span>
           <div>
-            <h3>Sistem Pendukung Keputusan Pemilihan Metode Penyimpanan File Tugas Mahasiswa IT Menggunakan Metode TOPSIS</h3>
-            <p>Penelitian bersama mengenai pemilihan layanan penyimpanan cloud untuk mahasiswa IT dengan pembobotan Rank Order Centroid (ROC) dan pemeringkatan TOPSIS.</p>
-            <p class="publication-authors">Penulis bersama: Davent Gravando, Marsha Marthalina, Samuel, dan Wendy Lo.</p>
+            <h3 data-i18n="research.paperTitle"></h3>21810
+            <p data-i18n="research.summary"></p>21869
+            <p class="publication-authors" data-i18n="research.authors"></p>21923
             <div class="project-links">
-              <a class="text-link" href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer">Buka publikasi / DOI ↗</a>
+              <a class="text-link" href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer" data-i18n="research.link"></a>22047
             </div>
           </div>
         </article>
@@ -422,14 +483,14 @@
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div>
-          <span class="section-kicker">06 / KONTAK</span>
-          <h2 id="contact-title">Mari terhubung.</h2>
-          <p>Terbuka untuk bertukar ide, belajar bersama, dan berkolaborasi dalam proyek teknologi.</p>
+          <span class="section-kicker" data-i18n="contact.kicker"></span>22506
+          <h2 id="contact-title" data-i18n="contact.title"></h2>22585
+          <p data-i18n="contact.intro"></p>22655
           <div class="contact-actions">
-            <a class="button button-primary" href="mailto:samuelptk2006@gmail.com">Kirim email <span class="button-arrow">↗</span></a>
+            <a class="button button-primary" href="mailto:samuelptk2006@gmail.com"><span data-i18n="contact.cta">Kirim email</span> <span class="button-arrow">↗</span></a>
           </div>
         </div>
-        <nav class="contact-links" aria-label="Profil eksternal">
+        <nav class="contact-links" aria-label="Profil eksternal" data-i18n-aria="contact.linksLabel">
           <a href="https://github.com/SamuelPhe" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           <a href="https://www.linkedin.com/in/samuelphang06" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a href="https://www.researchgate.net/profile/Samuel-Samuel-35" target="_blank" rel="noopener noreferrer">ResearchGate ↗</a>
@@ -441,7 +502,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span class="footer-mark">S.</span>
-      <p>Dibangun dengan rasa ingin tahu.</p>
+      <p data-i18n="footer.note"></p>23572
       <span>© <span id="copyright-year">2026</span> SAMUEL</span>
     </div>
   </footer>
