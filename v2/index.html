@@ -21,12 +21,13 @@
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Lewati navigasi</a>
   <div class="page-noise" aria-hidden="true"></div>
+  <div class="pixel-companion" aria-hidden="true"><img src="assets/images/pixel-companion.svg" width="120" height="150" alt=""></div>
 
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="Samuel, kembali ke atas">
         <span class="brand-mark">S<span>.</span></span>
-        <span class="brand-name">SAMUEL<small>PROFIL &amp; PORTOFOLIO <b>·</b> 2026</small></span>
+        <span class="brand-name">SAMUEL<small><span data-i18n="brand.subtitle">PROFIL &amp; PORTOFOLIO</span> <b>·</b> 2026</small></span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Buka navigasi">
@@ -34,11 +35,11 @@
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
-        <a href="#quests"><span data-i18n="nav.quests">Proyek</span></a>
+        <a href="#projects"><span data-i18n="nav.quests">Proyek</span></a>
         <a href="#experience"><span data-i18n="nav.experience">Experience</span></a>
-        <a href="#character"><span data-i18n="nav.character">Profil &amp; Pendidikan</span></a>
-        <a href="#inventory"><span data-i18n="nav.inventory">Teknologi</span></a>
-        <a href="#research"><span data-i18n="nav.research">Publikasi</span></a>
+        <a href="#profile"><span data-i18n="nav.character">Profil &amp; Pendidikan</span></a>
+        <a href="#skills"><span data-i18n="nav.inventory">Teknologi</span></a>
+        <a href="#publication"><span data-i18n="nav.research">Publikasi</span></a>
         <a href="#certificates"><span data-i18n="nav.certificates">Sertifikat</span></a>
         <a class="nav-contact" href="#contact"><span data-i18n="nav.contact">Contact ↗</span></a>
       </nav>
@@ -61,7 +62,7 @@
           <h1><span data-i18n="hero.line1">Mempelajari sistem informasi,</span><br><span class="accent-text" data-i18n="hero.line2">software, dan pengolahan data.</span></h1>
           <p class="hero-intro" data-i18n="hero.intro">Saya Samuel, mahasiswa Program Studi Sistem dan Teknologi Informasi di Institut Teknologi dan Bisnis Sabda Setia (ITBSS). Saya bekerja sebagai Accounting Staff di PT Dangau Selaras (Dangau Hotel Kubu Raya). Minat saya mencakup pengembangan software, sistem informasi, dan pengolahan data.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#quests"><span data-i18n="hero.cta">Lihat proyek</span><span aria-hidden="true">↘</span></a>
+            <a class="button button-primary" href="#projects"><span data-i18n="hero.cta">Lihat proyek</span><span aria-hidden="true">↘</span></a>
             <a class="button button-quiet" href="https://github.com/SamuelPhe" target="_blank" rel="noopener noreferrer">GitHub · @SamuelPhe <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-footnote"><span class="tiny-square"></span><span data-i18n="hero.note">Profil akademik, pengalaman kerja, dan proyek yang pernah saya ikuti.</span></div>
@@ -110,7 +111,7 @@
       </div>
     </section>
 
-    <section class="section-shell section-block" id="quests" aria-labelledby="quests-title">
+    <section class="section-shell section-block" id="projects" aria-labelledby="quests-title">
       <div class="shell">
         <div class="section-heading">
           <div><p class="section-kicker">01 / <span data-i18n="quests.kicker">PROYEK PILIHAN</span></p><h2 id="quests-title"><span data-i18n="quests.title">Proyek Pilihan</span><span class="heading-cursor">_</span></h2></div>
@@ -128,7 +129,7 @@
         <p class="portfolio-note" data-i18n="quests.disclaimer">Catatan: Proyek pemrograman akademik merupakan bagian dari proses pembelajaran. Dalam pengerjaan, saya menggunakan bantuan AI, tutorial, atau arahan dosen. Daftar ini menunjukkan pengalaman mengikuti dan mengerjakan proyek, bukan klaim penguasaan mandiri seluruh teknologi.</p>
         <div class="quest-grid" id="project-list" aria-live="polite">
 <article class="quest-card quest-featured" data-category="personal">
-            <div class="quest-top"><span class="quest-index">PROJECT_001</span><span class="quest-state state-paused" data-i18n="state.paused">EVALUASI BISNIS</span></div>
+            <div class="quest-top"><span class="quest-index">PROJECT_011</span><span class="quest-state state-paused" data-i18n="state.paused">EVALUASI BISNIS</span></div>
             <div class="quest-icon icon-store" aria-hidden="true"><span>▦</span></div>
             <h3>ShiyeStore</h3>
             <p class="quest-type" data-i18n="type.personal">Proyek personal</p>
@@ -137,7 +138,7 @@
             <p class="repository-name"><span data-i18n="label.repository">Repository GitHub</span>: <code>ShiyeStore</code> <span data-i18n="label.private">(privat)</span></p><p class="private-note" data-i18n="project.private">Demo publik belum tersedia.</p>
           </article>
 <article class="quest-card" data-category="personal">
-            <div class="quest-top"><span class="quest-index">PROJECT_002</span><span class="quest-state state-progress" data-i18n="state.progress">DALAM PENGEMBANGAN</span></div>
+            <div class="quest-top"><span class="quest-index">PROJECT_012</span><span class="quest-state state-progress" data-i18n="state.progress">DALAM PENGEMBANGAN</span></div>
             <div class="quest-icon icon-scan" aria-hidden="true"><span>⌗</span></div>
             <h3>BuktiScope</h3>
             <p class="quest-type" data-i18n="type.personalResearch">Eksperimen personal</p>
@@ -147,7 +148,7 @@
             <div class="quest-links"><a href="https://github.com/SamuelPhe/BuktiScope" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="projects/buktiscope/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
 <article class="quest-card" data-category="personal">
-            <div class="quest-top"><span class="quest-index">PROJECT_003</span><span class="quest-state state-demo" data-i18n="state.demo">DEMO TERSEDIA</span></div>
+            <div class="quest-top"><span class="quest-index">PROJECT_013</span><span class="quest-state state-demo" data-i18n="state.demo">DEMO TERSEDIA</span></div>
             <div class="quest-icon icon-arcade" aria-hidden="true"><span>✦</span></div>
             <h3>Neon Arcade</h3>
             <p class="quest-type" data-i18n="type.game">Proyek personal · pengembangan game</p>
@@ -157,7 +158,7 @@
             <div class="quest-links"><a href="https://samuelphe.github.io/neon-arcade/" target="_blank" rel="noopener noreferrer" data-i18n="link.demo">Mainkan demo ↗</a><a href="https://github.com/SamuelPhe/neon-arcade" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="projects/neon-arcade/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
 <article class="quest-card" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_004</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
+            <div class="quest-top"><span class="quest-index">PROJECT_009</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
             <div class="quest-icon icon-krs" aria-hidden="true"><span>▤</span></div>
             <h3>Aplikasi Pengelolaan Kartu Rencana Studi (KRS)</h3>
             <p class="quest-type" data-i18n="type.team4">Proyek tim · semester 4</p>
@@ -167,7 +168,7 @@
             <div class="quest-links"><a href="https://github.com/SamuelPhe/krs_pbo2_semester4" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="projects/krs-system/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
 <article class="quest-card" data-category="academic">
-            <div class="quest-top"><span class="quest-index">PROJECT_005</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
+            <div class="quest-top"><span class="quest-index">PROJECT_007</span><span class="quest-state state-done" data-i18n="state.academic">PROYEK AKADEMIK</span></div>
             <div class="quest-icon icon-box" aria-hidden="true"><span>▧</span></div>
             <h3>Aplikasi Inventaris — Ventra</h3>
             <p class="quest-type" data-i18n="type.team3">Proyek tim · semester 3</p>
@@ -236,7 +237,7 @@
       </div>
     </section>
 
-    <section class="section-shell section-block" id="character" aria-labelledby="character-title">
+    <section class="section-shell section-block" id="profile" aria-labelledby="character-title">
       <div class="shell">
         <div class="section-heading">
           <div><p class="section-kicker">03 / <span data-i18n="character.kicker">PROFIL &amp; PENDIDIKAN</span></p><h2 id="character-title"><span data-i18n="character.title">Profil &amp; Pendidikan</span><span class="heading-cursor">_</span></h2></div>
@@ -277,8 +278,8 @@
               </dl>
             </article>
             <article class="data-panel education-panel">
-              <div class="panel-heading"><span data-i18n="character.education">EDUCATION</span><span>02</span></div>
-              <div class="education-entry"><span class="education-year">Agustus 2024 — September 2028</span><div><h4 data-i18n="about.campusValue">Institut Teknologi &amp; Bisnis Sabda Setia (ITBSS), Pontianak</h4><p data-i18n="education.itbss">Program Sarjana (S1) · Gelar setelah lulus: Sarjana Komputer (S.Kom.) · Perkiraan selesai September 2028</p></div></div>
+              <div class="panel-heading education-program-heading"><span data-i18n="education.programName">SISTEM DAN TEKNOLOGI INFORMASI</span><span data-i18n="education.programLevel">PROGRAM SARJANA (S1)</span></div>
+              <div class="education-entry"><span class="education-year">Agustus 2024 — September 2028</span><div><h4 data-i18n="about.campusValue">Institut Teknologi &amp; Bisnis Sabda Setia (ITBSS), Pontianak</h4><p data-i18n="education.itbss">Mahasiswa aktif · Perkiraan selesai September 2028</p></div></div>
               <div class="education-entry"><span class="education-year">Juli 2021 — Mei 2024</span><div><h4>SMAS Gembala Baik, Pontianak</h4><p data-i18n="education.highschool">Ilmu Pengetahuan Sosial (IPS) · Nilai akhir: 84,92</p></div></div>
             </article>
           </div>
@@ -286,7 +287,7 @@
       </div>
     </section>
 
-    <section class="section-shell section-block section-alt" id="inventory" aria-labelledby="inventory-title">
+    <section class="section-shell section-block section-alt" id="skills" aria-labelledby="inventory-title">
       <div class="shell">
         <div class="section-heading">
           <div><p class="section-kicker">04 / <span data-i18n="inventory.kicker">TOOLS &amp; KOMPETENSI</span></p><h2 id="inventory-title"><span data-i18n="inventory.title">Teknologi &amp; Aplikasi</span><span class="heading-cursor">_</span></h2></div>
@@ -341,7 +342,7 @@
       </div>
     </section>
 
-    <section class="section-shell section-block" id="research" aria-labelledby="research-title">
+    <section class="section-shell section-block" id="publication" aria-labelledby="research-title">
       <div class="shell">
         <div class="section-heading">
           <div><p class="section-kicker">05 / <span data-i18n="research.kicker">PUBLIKASI ILMIAH</span></p><h2 id="research-title"><span data-i18n="research.title">Publikasi</span><span class="heading-cursor">_</span></h2></div>
