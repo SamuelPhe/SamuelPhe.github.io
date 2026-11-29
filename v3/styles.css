@@ -371,3 +371,96 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Additional content styles for clearer project provenance and professional details. */
+.repository-name {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: baseline;
+  margin: 0 0 12px;
+  color: #91a49b;
+  font-size: 9px;
+  line-height: 1.7;
+}
+.repository-name code {
+  color: var(--amber);
+  font: 9px var(--pixel);
+  overflow-wrap: anywhere;
+}
+.repository-name span:last-child { color: var(--coral); }
+.portfolio-note {
+  margin: -8px 0 18px;
+  padding: 13px 15px;
+  border-left: 3px solid var(--amber);
+  background: rgba(242, 200, 121, .07);
+  color: #b6c4bc;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.slot-description {
+  margin: 0 0 13px;
+  color: #b3c1b9;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.experience-level {
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+  color: var(--green);
+  font-size: 10px;
+  line-height: 1.7;
+}
+.publication-details {
+  color: #92a49b !important;
+  font-size: 10px !important;
+}
+.publication-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.certificate-card {
+  padding: 22px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, .16);
+}
+.certificate-issuer {
+  margin: 0 0 14px;
+  color: var(--amber);
+  font: 7px var(--pixel);
+  line-height: 1.8;
+}
+.certificate-card h3 {
+  margin: 0;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.45;
+}
+.certificate-card > p:not(.certificate-issuer) {
+  margin: 9px 0 15px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.certificate-card > a {
+  display: inline-flex;
+  padding-top: 11px;
+  border-top: 1px solid var(--line-soft);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 700;
+}
+.certificate-card > a:hover { color: var(--amber); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 540px) {
+  .certificate-grid { grid-template-columns: 1fr; }
+  .publication-actions { display: grid; grid-template-columns: 1fr; }
+  .publication-actions .button { width: 100%; }
+}
