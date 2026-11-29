@@ -143,7 +143,9 @@ function setLanguage(language) {
     button.setAttribute("aria-pressed", String(button.dataset.language === selected));
   });
   updateMenuLabel(selected);
-  document.title = selected === "en" ? "Samuel Phe — Profile & Portfolio" : "Samuel Phe — Profil & Portofolio";
+  const titleElement = document.querySelector("title");
+  const localizedTitle = selected === "en" ? titleElement?.dataset.titleEn : titleElement?.dataset.titleId;
+  document.title = localizedTitle || (selected === "en" ? "Samuel Phe — Profile & Portfolio" : "Samuel Phe — Profil & Portofolio");
   document.querySelector(".skip-link")?.setAttribute("href", "#main");
   updateProjectCount();
   try { localStorage.setItem("portfolio-language-v3", selected); } catch (_) { /* Preferensi bahasa opsional. */ }
