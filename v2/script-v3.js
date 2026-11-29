@@ -173,6 +173,7 @@ const english = {
   "experience.intro": "Operational experience has helped me understand administrative needs, data management, accuracy, and cross-functional coordination.",
   "experience.roleLabel": "CURRENT ROLE",
   "experience.role": "Accounting Staff",
+  "experience.period": "MAY 2024 — PRESENT",
   "experience.company": "PT Dangau Selaras · Hospitality industry",
   "experience.summary": "Kubu Raya, West Kalimantan. Handling finance administration and operational tasks involving data, documents, and payment follow-ups.",
   "experience.finance.title": "Finance and banking",
@@ -220,6 +221,7 @@ const english = {
 };
 
 const englishAria = {
+  "language.switch": "Choose language",
   "nav.label": "Main navigation",
   "profile.label": "Profile summary",
   "contact.linksLabel": "External profiles"
