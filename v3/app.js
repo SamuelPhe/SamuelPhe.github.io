@@ -47,7 +47,7 @@ const translations = {
     "about.copy": "I am studying in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). My coursework has introduced me to programming fundamentals, databases, systems analysis and design, UI/UX, computer networks, statistics, and research methods. I also work as an Accounting Staff at PT Dangau Selaras. I continue to develop my technical skills through coursework, guided practice, and projects; the entries here describe my experience and involvement in context.",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
     "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.englishLabel": "English proficiency", "about.englishValue": "B1+ · Pearson 3 Skills",
-    "education.itbss": "Information Systems and Technology program · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS)",
+    "education.itbss": "Information Systems and Technology program · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
     "inventory.kicker": "TECHNOLOGIES & SKILLS", "inventory.title": "Technologies & Applications",
     "inventory.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",
     "inventory.web": "Programming & web development", "inventory.code": "Programming", "inventory.database": "Databases, systems analysis & networking",
@@ -77,8 +77,8 @@ const translations = {
     "inventory.research": "Research & data processing",
     "inventory.researchDescription": "Experience includes descriptive statistics, tables and charts, introductory regression exercises, finding academic references, and preparing research reports.",
     "inventory.researchLevel": "Basic practice; interpretation of regression results is still being developed.",
-    "inventory.design": "Digital design & development tools",
-    "inventory.designDescription": "Used Figma for design exercises and user questionnaires; other tools have been used for practice and exploration.",
+    "inventory.design": "Digital design & creative tools",
+    "inventory.designDescription": "Used Figma for design exercises and gathered user input through questionnaires. CorelDRAW, Blender, Unity, and Scratch have also been used for practice or exploration.",
     "inventory.designLevel": "Basic and guided practice.",
     "research.details": "TECHBUS (Technology Business and Entrepreneurship), Vol. 4, No. 1 (2026), pp. 48–62. Published June 29, 2026.",
     "certificates.kicker": "CERTIFICATES",
@@ -95,6 +95,9 @@ const translations = {
     "inventory.workSystems": "Work administration systems",
     "link.projectFile": "View project file ↗",
     "research.journal": "View journal page ↗",
+    "inventory.devtools": "Development tools",
+    "inventory.devtoolsDescription": "Tools used to open, run, and manage projects and repositories.",
+    "inventory.devtoolsLevel": "Hands-on practice while working on projects.",
   }
 };
 
