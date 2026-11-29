@@ -18,10 +18,10 @@ const translations = {
     "project.private": "Private repository · no public demo available.",
     "project.bukti": "A local experiment that examines transfer-receipt images and surfaces signals for human review. It supports the review process rather than automatically declaring a receipt fake.",
     "project.neon": "A browser arcade with three mini-games: an endless runner, a memory puzzle, and a reaction test. It includes personal scores, achievements, audio, and offline support through a Progressive Web App.",
-    "project.krs": "A desktop application for course-registration submissions, schedule selection, timetable conflict checks, academic-advisor review, and final approval by the program head.",
-    "project.ventra": "A desktop inventory application for recording products, adjusting stock, tracking incoming and outgoing goods, and viewing delivery information.",
-    "project.edusched": "A web-based exam scheduling application for managing schedules, teacher activity, question files, user accounts, and reports.",
-    "project.pos": "A web-based point-of-sale application with admin and cashier areas, product and stock management, sales transactions, and transaction history.",
+    "project.krs": "A desktop application supporting student course-registration administration, from submissions and schedule selection to lecturer review, finalization, and KRS archiving.",
+    "project.ventra": "An application project supporting the recording and management of inventory data.",
+    "project.edusched": "A web application for managing exam schedules, question files, activity history, and PDF reports with admin and teacher roles.",
+    "project.pos": "A cashier application project completed as part of web application development practice.",
     "project.roc": "Collaborative research evaluating cloud-storage services for IT students using Rank Order Centroid (ROC) weighting and TOPSIS ranking.",
     "project.karyaTulis": "A group project for an Indonesian language course involving team coordination, data recording and processing, and preparation of research findings.",
     "project.ktm": "An academic design assignment to create a student identity card concept.",
@@ -55,7 +55,7 @@ const translations = {
     "inventory.note": "This list reflects tools I have used. Experience varies by technology, and much of my academic practice is still at a basic or guided level.",
     "research.kicker": "SCIENTIFIC PUBLICATION", "research.title": "Publication", "research.intro": "A collaborative research publication with co-authors from ITBSS.",
     "research.label": "COLLABORATIVE PUBLICATION",
-    "research.paperTitle": "Decision Support System for Selecting File Storage Methods for IT Student Assignments Using the TOPSIS Method",
+    "research.paperTitle": "Sistem Pendukung Keputusan Pemilihan Metode Penyimpanan File Tugas Mahasiswa IT Menggunakan Metode TOPSIS",
     "research.summary": "The article discusses the selection of cloud-storage services for IT students using Rank Order Centroid (ROC) to weight criteria and TOPSIS to rank alternatives.",
     "research.authors": "Co-authors: Davent Gravando, Marsha Marthalina, Samuel, and Wendy Lo.", "research.link": "Open publication / DOI",
     "contact.kicker": "CONTACT", "contact.title": "Contact",
@@ -86,11 +86,15 @@ const translations = {
     "certificates.intro": "Certificates previously listed in my original portfolio.",
     "certificates.english": "English Level Test (3 Skills)",
     "certificates.englishNote": "English test result: B1+.",
-    "certificates.talk": "Talk Show: “Happiness, Choice or Destiny?”",
+    "certificates.talk": "Talk Show: “Kebahagiaan, Pilihan atau Takdir?”",
     "certificates.talkNote": "Talk show participation certificate.",
     "certificates.open": "View certificate ↗",
     "label.repository": "GitHub repository",
     "label.private": "(private)",
+    "skip": "Skip navigation",
+    "inventory.workSystems": "Work administration systems",
+    "link.projectFile": "View project file ↗",
+    "research.journal": "View journal page ↗",
   }
 };
 
@@ -136,7 +140,7 @@ function setLanguage(language) {
     button.setAttribute("aria-pressed", String(button.dataset.language === selected));
   });
   updateMenuLabel(selected);
-  document.title = selected === "en" ? "SAMUEL — Pixel Portfolio" : "SAMUEL — Portofolio Pixel";
+  document.title = selected === "en" ? "Samuel Phe — Profile & Portfolio" : "Samuel Phe — Profil & Portofolio";
   document.querySelector(".skip-link")?.setAttribute("href", "#main");
   updateProjectCount();
   try { localStorage.setItem("portfolio-language-v3", selected); } catch (_) { /* Preferensi bahasa opsional. */ }
