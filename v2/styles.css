@@ -1548,3 +1548,26 @@ body{background:var(--lab-paper);color:var(--ink)}
 @media(max-width:780px){.systems-hero{grid-template-columns:minmax(0,1fr);gap:42px;min-height:auto;padding:82px 7vw 80px;background-position:64% center}.systems-hero::before{background:linear-gradient(90deg,rgba(10,18,31,.94),rgba(10,18,31,.55))}.systems-hero .hero-content{max-width:680px}.systems-hero .lab-console{max-width:min(100%,490px);justify-self:start}.systems-hero .hero-bottomline{margin-top:48px}}
 @media(max-width:560px){.systems-hero{gap:34px;padding:66px 22px 66px;background-position:69% center}.systems-hero h1{font-size:clamp(49px,12vw,66px)}.systems-hero .hero-copy{font-size:13px}.systems-hero .hero-bottomline{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:42px}.systems-hero .hero-index{right:20px;bottom:17px;font-size:7px}.lab-console{max-width:100%}.console-body{padding:18px 18px 0}.lab-display{min-height:218px;padding-top:24px}.intro-strip{gap:12px}.intro-strip p{max-width:44%;line-height:1.5;text-align:center}}
 @media(prefers-reduced-motion:reduce){.systems-hero .button,.lab-mode,.brand-mark{transition:none}}
+
+
+/* Final contrast and font refinement for the Xianxia theme. */
+:root { --serif: "Playfair Display", Georgia, serif; }
+.operations-section { color:#302628; background:#f5f0e9; }
+.operations-section .section-topline { border-bottom-color:rgba(48,38,40,.18); }
+.operations-section .section-index { color:var(--lab-red); }
+.operations-section .section-side-note { color:#554744; }
+.operations-section .operations-layout h2 { color:#21191b; }
+.operations-section .operations-layout h2 em { color:var(--lab-red); }
+.operations-section .operations-intro { color:#514340; }
+.operations-section .experience-period { border-color:rgba(86,125,109,.35); color:var(--lab-red); background:rgba(86,125,109,.045); }
+.operations-section .experience-role { border-top-color:rgba(48,38,40,.2); }
+.operations-section .experience-role b { color:#21191b; }
+.operations-section .experience-role span { color:var(--lab-red); }
+.operations-section .experience-role small { color:#554744; }
+.operations-section .operations-list { border-top-color:rgba(48,38,40,.2); }
+.operations-section .operations-list > div { border-bottom-color:rgba(48,38,40,.18); }
+.operations-section .operations-list > div > span,
+.operations-section .operations-list > div > i { color:var(--lab-red); }
+.operations-section .operations-list b { color:#21191b; }
+.operations-section .operations-list small { color:#514340; }
+@media (max-width:1050px) { .main-nav { background:#111b2b; } }

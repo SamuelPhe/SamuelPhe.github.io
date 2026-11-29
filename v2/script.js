@@ -1002,13 +1002,11 @@ function applyLanguage(language) {
   }
   if (commandInput?.value) commandInput.dispatchEvent(new Event("input"));
 
-  document.title = currentLanguage === "en"
-    ? "Samuel Phe — Personal Systems Lab"
-    : "Samuel Phe — Personal Systems Lab";
+  document.title = "Samuel Phe — The Wayfarer’s Archive";
   const description = document.querySelector('meta[name="description"]');
   if (description) description.content = currentLanguage === "en"
-    ? "Samuel Phe's Personal Systems Lab, an Information Systems and Technology student portfolio. Explore software projects, system maps, experiments, and research."
-    : "Personal Systems Lab milik Samuel Phe, mahasiswa Sistem dan Teknologi Informasi. Jelajahi proyek software, system map, eksperimen, dan riset.";
+    ? "The Wayfarer’s Archive — Samuel Phe’s portfolio of software projects, information systems, learning, and research."
+    : "The Wayfarer’s Archive — portofolio Samuel Phe berisi proyek software, sistem informasi, perjalanan belajar, dan riset.";
 
   try { localStorage.setItem("portfolio-language", currentLanguage); } catch { /* Storage can be unavailable in private browsing. */ }
 }
