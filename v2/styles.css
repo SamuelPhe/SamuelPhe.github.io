@@ -202,3 +202,125 @@ dialog::backdrop{background:rgba(13,15,25,.68);backdrop-filter:blur(5px)}.projec
   .flow-workspace-top{flex-direction:column}.contact-email{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Final consistency pass: one palette and a complete component vocabulary. */
+:root{
+  --paper:#efeee8;
+  --soft:#f8f7f2;
+  --deep:#e3e1d8;
+  --ink:#16171b;
+  --muted:#66676e;
+  --line:rgba(22,23,27,.16);
+  --line-strong:rgba(22,23,27,.34);
+  --blue:#3446f2;
+  --orange:#ff7552;
+  --lime:#dcff6a;
+  --night:#161923;
+}
+
+/* Keep section backgrounds related; only the final contact panel stays dark. */
+.system-map-section,
+.operations-section{
+  background:transparent;
+  border-top:1px solid var(--line);
+}
+.work-section,
+.about-section,
+.toolkit-section,
+.notes-section{background:transparent}
+
+/* Project previews use the same visual grammar instead of eight unrelated themes. */
+.project-visual{
+  background:#e2e4ee!important;
+  color:var(--ink);
+}
+.project-visual:before{
+  border-color:rgba(52,70,242,.28)!important;
+  box-shadow:0 0 0 30px rgba(52,70,242,.035),0 0 0 60px rgba(52,70,242,.025)!important;
+}
+.project-visual:after{
+  color:var(--ink)!important;
+  text-shadow:none!important;
+}
+.visual-bukti:after,
+.visual-edusched:after,
+.visual-research:after{
+  color:var(--blue)!important;
+  font-family:var(--serif);
+  font-style:italic;
+  font-weight:500;
+}
+.visual-neon:after{color:var(--blue)!important}
+.project-visual .visual-label{
+  color:var(--muted)!important;
+}
+
+/* Status labels and grouped links are explicit components, not browser-default text. */
+.status{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 7px;
+  border:1px solid var(--line);
+  color:var(--muted);
+  font:8px var(--mono);
+  letter-spacing:.05em;
+  line-height:1.3;
+}
+.status i{
+  display:inline-block;
+  width:5px;
+  height:5px;
+  border-radius:50%;
+  background:var(--blue);
+}
+.status-review i{background:var(--orange)}
+.status-progress i{background:#9a8a34}
+.status-live i{background:#48845a}
+.status-academic i{background:#7b7d88}
+.project-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:0 22px;
+}
+.project-links .project-link{margin-right:0}
+.project-details .project-explore{margin-top:14px}
+
+/* Footer controls should align with the same restrained index system. */
+.site-footer{
+  flex-wrap:wrap;
+  min-height:72px;
+}
+.site-footer p{
+  margin:0;
+  font:8px var(--mono);
+  letter-spacing:.04em;
+}
+.back-top{
+  display:grid;
+  place-items:center;
+  width:30px;
+  height:30px;
+  border:1px solid var(--line-strong);
+  color:var(--ink);
+  font-size:16px;
+}
+.back-top:hover{
+  border-color:var(--blue);
+  background:var(--blue);
+  color:white;
+}
+
+/* Do not leave invisible legacy widgets occupying layout space. */
+.quest-board-ribbon,
+.world-map-banner,
+.character-crest,
+.about-seal,
+.journey-route,
+.inventory-case,
+.codex-caption,
+.guild-emblem,
+.hero-index,
+.contact-decoration{display:none!important}
