@@ -150,7 +150,7 @@ function setLanguage(language) {
   document.title = localizedTitle || (selected === "en" ? "Samuel — Profile & Portfolio" : "Samuel — Profil & Portofolio");
   document.querySelector(".skip-link")?.setAttribute("href", "#main");
   updateProjectCount();
-  try { localStorage.setItem("portfolio-language-v3", selected); } catch (_) { /* Preferensi bahasa opsional. */ }
+  try { localStorage.setItem("portfolio-language-v2", selected); } catch (_) { /* Preferensi bahasa opsional. */ }
 }
 
 if (menuToggle && siteHeader) {
@@ -248,7 +248,7 @@ if (year) year.textContent = String(new Date().getFullYear());
 // Ambil preferensi bahasa terakhir; jika belum ada, gunakan Bahasa Indonesia.
 let savedLanguage = "id";
 try {
-  const preference = localStorage.getItem("portfolio-language-v3");
+  const preference = localStorage.getItem("portfolio-language-v2") || localStorage.getItem("portfolio-language-v3");
   if (preference === "en") savedLanguage = "en";
 } catch (_) { /* Penyimpanan dapat dinonaktifkan browser. */ }
 setLanguage(savedLanguage);

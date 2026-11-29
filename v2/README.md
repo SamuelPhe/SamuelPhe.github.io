@@ -1,11 +1,11 @@
-# Portofolio V3 — Profil & Portofolio
+# Portofolio V2 — Profil & Portofolio
 
-V3 menggunakan pendekatan **hybrid portfolio**: halaman utama menjadi ringkasan satu halaman, arsip proyek dipisahkan, dan beberapa proyek pilihan mempunyai halaman studi kasus tersendiri.
+V2 menggunakan pendekatan **hybrid portfolio**: halaman utama menjadi ringkasan satu halaman, arsip proyek dipisahkan, dan beberapa proyek pilihan mempunyai halaman studi kasus tersendiri.
 
 ## Struktur direktori
 
 ```text
-v3/
+v2/
 ├── index.html
 ├── assets/
 │   ├── css/
@@ -42,7 +42,7 @@ v3/
 
 ## Menjalankan secara lokal
 
-Jalankan server statis dari folder `v3/`:
+Jalankan server statis dari folder `v2/`:
 
 ```bash
 python -m http.server 8000
@@ -58,7 +58,7 @@ Halaman utama, arsip, dan halaman studi kasus mendukung Bahasa Indonesia dan Ing
 
 ## Deployment
 
-GitHub Pages melayani V3 di:
-https://samuelphe.github.io/v3/
+GitHub Pages melayani V2 di:
+https://samuelphe.github.io/v2/
 
-V3 merupakan versi portofolio aktif. Halaman V1 di root repository tetap dipertahankan sebagai versi lama.
+V2 merupakan versi portofolio aktif. Halaman V1 di root repository tetap dipertahankan sebagai versi lama.

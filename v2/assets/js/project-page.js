@@ -14,7 +14,7 @@
    const open=menuToggle.getAttribute("aria-expanded")==="true";
    menuToggle.setAttribute("aria-label",selected==="en"?(open?"Close navigation":"Open navigation"):(open?"Tutup navigasi":"Buka navigasi"));
   }
-  try{localStorage.setItem("portfolio-language-v3",selected);}catch(_){/* Bahasa tetap bisa diganti tanpa penyimpanan. */}
+  try{localStorage.setItem("portfolio-language-v2",selected);}catch(_){/* Bahasa tetap bisa diganti tanpa penyimpanan. */}
  }
  if(menuToggle&&header){
   menuToggle.addEventListener("click",()=>{
@@ -31,6 +31,6 @@
  }
  languageButtons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.language)));
  const year=document.querySelector("#copyright-year");if(year)year.textContent=String(new Date().getFullYear());
- let language="id";try{if(localStorage.getItem("portfolio-language-v3")==="en")language="en";}catch(_){/* Fallback ke Bahasa Indonesia. */}
+ let language="id";try{const preference=localStorage.getItem("portfolio-language-v2") || localStorage.getItem("portfolio-language-v3");if(preference==="en")language="en";}catch(_){/* Fallback ke Bahasa Indonesia. */}
  setLanguage(language);
 })();
