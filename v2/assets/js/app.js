@@ -1,7 +1,7 @@
 // Interaksi ringan: bahasa, navigasi mobile, filter proyek, dan penanda bagian aktif.
 const translations = {
   en: {
-    skip: "Skip navigation",
+    skip: "Skip navigation", "brand.subtitle": "PROFILE & PORTFOLIO",
     "nav.quests": "Projects", "nav.experience": "Experience", "nav.character": "Profile & Education", "nav.inventory": "Technologies", "nav.research": "Publication", "nav.contact": "Contact ↗",
     "hero.kicker": "ACADEMIC & PROFESSIONAL PROFILE", "hero.line1": "Exploring information systems,", "hero.line2": "software, and data.",
     "hero.intro": "I am Samuel, a student in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). I work as an Accounting Staff at PT Dangau Selaras (Dangau Hotel Kubu Raya). My interests include software development, information systems, and data processing.",
@@ -50,7 +50,7 @@ const translations = {
     "about.githubLabel": "GitHub username",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
     "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.languagesLabel": "Languages", "about.indonesianLanguage": "Indonesian · Native or bilingual proficiency", "about.englishLanguage": "English · B1+ (Pearson 3 Skills)",
-    "education.itbss": "Bachelor’s program (S1) · Expected degree: Sarjana Komputer (S.Kom.) · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
+    "education.programName": "INFORMATION SYSTEMS & TECHNOLOGY", "education.programLevel": "BACHELOR’S DEGREE PROGRAM (S1)", "education.itbss": "Current student · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
     "inventory.kicker": "TECHNOLOGIES & SKILLS", "inventory.title": "Technologies & Applications",
     "inventory.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",
     "inventory.web": "Programming & web development", "inventory.code": "Programming", "inventory.database": "Databases, systems analysis & networking",
