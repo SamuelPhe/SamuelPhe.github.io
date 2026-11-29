@@ -28,11 +28,8 @@ v3/
 
 ## Identitas nama
 
-- **Samuel Phe** — nama tampilan/profesional yang digunakan pada portofolio.
-- **Samuel** — nama yang tercantum pada publikasi dan kredit proyek tim; ejaan ini dipertahankan agar sesuai dengan sumber aslinya.
-- **@SamuelPhe** — username akun GitHub, bukan format nama tampilan.
-
-Portofolio menggunakan `Samuel Phe` sebagai nama identitas utama dan menampilkan `@SamuelPhe` khusus ketika merujuk ke akun GitHub.
+- **Samuel** — nama tampilan utama yang digunakan pada profil, portofolio, publikasi, dan kredit proyek.
+- **@SamuelPhe** — username akun GitHub, digunakan khusus saat merujuk ke akun tersebut.
 
 ## Pembagian halaman
 
@@ -64,4 +61,4 @@ Halaman utama, arsip, dan halaman studi kasus mendukung Bahasa Indonesia dan Ing
 GitHub Pages melayani V3 di:
 https://samuelphe.github.io/v3/
 
-V1 dan V2 tetap berada di direktori masing-masing dan tidak diubah oleh perubahan V3 ini.
+V3 merupakan versi portofolio aktif. Halaman V1 di root repository tetap dipertahankan sebagai versi lama.

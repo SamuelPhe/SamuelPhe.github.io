@@ -4,7 +4,7 @@ const translations = {
     skip: "Skip navigation",
     "nav.quests": "Projects", "nav.experience": "Experience", "nav.character": "Profile & Education", "nav.inventory": "Technologies", "nav.research": "Publication", "nav.contact": "Contact ↗",
     "hero.kicker": "ACADEMIC & PROFESSIONAL PROFILE", "hero.line1": "Exploring information systems,", "hero.line2": "software, and data.",
-    "hero.intro": "I am Samuel Phe, a student in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). I work as an Accounting Staff at PT Dangau Selaras (Dangau Hotel Kubu Raya). My interests include software development, information systems, and data processing.",
+    "hero.intro": "I am Samuel, a student in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). I work as an Accounting Staff at PT Dangau Selaras (Dangau Hotel Kubu Raya). My interests include software development, information systems, and data processing.",
     "hero.cta": "View projects", "hero.note": "Academic background, work experience, and projects I have taken part in.", "hero.window": "PROFILE SUMMARY", "hero.console": "SUMMARY", "hero.online": "PROFILE",
     "hero.role": "Information Systems and Technology student", "hero.class": "ROLE", "hero.classValue": "STUDENT", "hero.location": "LOCATION", "hero.status": "EMPLOYMENT", "hero.statusValue": "ACCOUNTING STAFF",
     "stats.projects": "Portfolio entries", "stats.english": "English · Pearson 3 Skills", "stats.study": "Started at ITBSS in August 2024", "stats.caption": "ACADEMIC & PROFESSIONAL INFORMATION",
@@ -45,8 +45,7 @@ const translations = {
     "character.sheet": "PROFILE SUMMARY", "character.role": "Information Systems and Technology student · ITBSS",
     "character.quote": "Studying Information Systems and Technology while working as an Accounting Staff.", "character.about": "PROFILE", "character.education": "EDUCATION",
     "about.copy": "I am studying in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). My coursework has introduced me to programming fundamentals, databases, systems analysis and design, UI/UX, computer networks, statistics, and research methods. I also work as an Accounting Staff at PT Dangau Selaras. I continue to develop my technical skills through coursework, guided practice, and projects; the entries here describe my experience and involvement in context.",
-    "about.profileNameLabel": "Portfolio display name", "about.profileNameValue": "Samuel Phe",
-    "about.creditedNameLabel": "Name in publication/team credits", "about.creditedNameValue": "Samuel",
+    "about.profileNameLabel": "Primary name", "about.profileNameValue": "Samuel",
     "about.githubLabel": "GitHub username",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
     "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.englishLabel": "English proficiency", "about.englishValue": "B1+ · Pearson 3 Skills",
@@ -64,7 +63,7 @@ const translations = {
     "contact.kicker": "CONTACT", "contact.title": "Contact",
     "contact.intro": "Please contact me by email or visit my professional profiles and GitHub repositories.",
     "contact.email": "Send an email", "contact.links": "EXTERNAL PROFILES", "contact.version1": "Portfolio V1",
-    "footer.note": "Academic and professional portfolio of Samuel Phe.",
+    "footer.note": "Academic and professional portfolio of Samuel.",
     "nav.certificates": "Certificates",
     "quests.disclaimer": "Note: Academic programming projects are part of my learning process. I used AI assistance, tutorials, or lecturer guidance while writing and modifying code. This list reflects project experience and participation, not independent mastery of every technology.",
     "experience.bankTitle": "Banking operations",
@@ -148,7 +147,7 @@ function setLanguage(language) {
   updateMenuLabel(selected);
   const titleElement = document.querySelector("title");
   const localizedTitle = selected === "en" ? titleElement?.dataset.titleEn : titleElement?.dataset.titleId;
-  document.title = localizedTitle || (selected === "en" ? "Samuel Phe — Profile & Portfolio" : "Samuel Phe — Profil & Portofolio");
+  document.title = localizedTitle || (selected === "en" ? "Samuel — Profile & Portfolio" : "Samuel — Profil & Portofolio");
   document.querySelector(".skip-link")?.setAttribute("href", "#main");
   updateProjectCount();
   try { localStorage.setItem("portfolio-language-v3", selected); } catch (_) { /* Preferensi bahasa opsional. */ }
