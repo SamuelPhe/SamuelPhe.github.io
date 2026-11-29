@@ -1,5 +1,5 @@
-/* Samuel Phe portfolio — clean technical layout
-   One type family, one accent colour, and a consistent spacing system. */
+/* Portofolio Samuel Phe — tata letak teknis yang sederhana.
+   Gunakan satu keluarga font, satu warna aksen, dan jarak yang konsisten. */
 :root {
   color-scheme: light;
   --page: #f7f8f6;
@@ -43,7 +43,7 @@ button:focus-visible, a:focus-visible {
 }
 .skip-link:focus { transform: translateY(0); }
 
-/* Header stays compact so the work remains the visual priority. */
+/* Header dibuat ringkas agar proyek tetap menjadi fokus utama. */
 .site-header {
   position: sticky;
   z-index: 100;
@@ -113,7 +113,7 @@ button:focus-visible, a:focus-visible {
   clip-path: inset(50%);
 }
 
-/* Intro: a clear statement beside a short, factual profile index. */
+/* Perkenalan utama dipasangkan dengan ringkasan profil yang faktual. */
 .hero { padding: clamp(76px, 10vw, 132px) 0 76px; }
 .hero-grid {
   display: grid;
@@ -197,7 +197,7 @@ button:focus-visible, a:focus-visible {
   text-transform: uppercase;
 }
 
-/* Shared section heading and separators keep the page rhythm predictable. */
+/* Judul dan garis pemisah tiap bagian menjaga ritme halaman tetap konsisten. */
 .section { padding: 88px 0; border-top: 1px solid var(--line); }
 .section-heading {
   display: flex;
@@ -222,7 +222,7 @@ button:focus-visible, a:focus-visible {
 }
 .section-kicker { color: var(--accent); }
 
-/* Projects use plain rows instead of decorative mockups or repeated cards. */
+/* Proyek ditampilkan sebagai baris sederhana, bukan mockup dekoratif atau kartu berulang. */
 .project-list { border-top: 1px solid var(--line); }
 .project-row {
   display: grid;
@@ -277,7 +277,7 @@ button:focus-visible, a:focus-visible {
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .private-note { color: var(--muted); font-size: 11px; }
 
-/* Experience is presented as four responsibilities, not dashboard widgets. */
+/* Pengalaman kerja diringkas menjadi empat kelompok tanggung jawab. */
 .experience-grid {
   display: grid;
   grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr);
@@ -300,7 +300,7 @@ button:focus-visible, a:focus-visible {
 .responsibility h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
 .responsibility p { max-width: 660px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
 
-/* About and education share a single quiet two-column structure. */
+/* Profil dan pendidikan memakai tata letak dua kolom yang sederhana. */
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(230px, .85fr);
@@ -322,7 +322,7 @@ button:focus-visible, a:focus-visible {
 .education-item h3 { margin: 9px 0 4px; font-size: 15px; }
 .education-item p { margin: 0; color: var(--muted); font-size: 12px; }
 
-/* Tool names are grouped as compact text lists; no proficiency claims. */
+/* Nama tools dikelompokkan sebagai daftar ringkas tanpa klaim tingkat kemahiran. */
 .toolkit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 55px; border-top: 1px solid var(--line); }
 .toolkit-group {
   display: grid;
@@ -343,7 +343,7 @@ button:focus-visible, a:focus-visible {
 }
 .toolkit-note { margin: 18px 0 0; color: var(--muted); font-size: 11px; }
 
-/* Publication gets a single clear citation and a direct DOI link. */
+/* Publikasi ditampilkan dengan ringkasan dan tautan DOI langsung. */
 .publication {
   display: grid;
   grid-template-columns: 130px minmax(0, 1fr);
@@ -357,7 +357,7 @@ button:focus-visible, a:focus-visible {
 .publication p { max-width: 760px; margin: 12px 0 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .publication-authors { color: #556159; font-size: 11px !important; }
 
-/* The dark contact area marks one deliberate visual ending. */
+/* Area kontak berwarna gelap menjadi penutup visual halaman. */
 .contact-section { padding: 76px 0; background: #17221c; color: #f4f7f4; }
 .contact-grid { display: flex; align-items: end; justify-content: space-between; gap: 42px; }
 .contact-section .section-kicker { color: #a8d2b7; }
@@ -380,7 +380,7 @@ button:focus-visible, a:focus-visible {
 .footer-inner p { margin: 0; }
 .footer-mark { color: #a8d2b7; font: 11px var(--mono); }
 
-/* Responsive layouts keep the same order and remove the sticky role column. */
+/* Tata letak responsif mempertahankan urutan konten dan menghilangkan kolom peran yang lengket. */
 @media (max-width: 820px) {
   .header-inner { gap: 16px; }
   .site-nav { gap: 15px; }
