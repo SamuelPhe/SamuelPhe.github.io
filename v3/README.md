@@ -1,6 +1,6 @@
-# Portfolio V3 — Pixel World
+# Portofolio V3 — Profil & Portofolio
 
-V3 adalah versi mandiri dari portofolio Samuel dengan pendekatan visual pixel-art / RPG.
+V3 adalah versi mandiri dari portofolio Samuel dengan gaya visual retro pixel-art. Struktur informasi, judul bagian, dan deskripsi menggunakan istilah akademik serta profesional.
 
 ## Struktur
 - \`index.html\` — konten dan metadata.
