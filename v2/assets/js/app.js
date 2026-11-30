@@ -126,6 +126,24 @@ function updateMenuLabel(language) {
     : (isOpen ? "Tutup navigasi" : "Buka navigasi"));
 }
 
+// Format month/year labels using the currently selected interface language.
+function updateLocalizedDates(language) {
+  const formatter = new Intl.DateTimeFormat(language === "en" ? "en" : "id", {
+    month: "long", year: "numeric", timeZone: "UTC"
+  });
+
+  document.querySelectorAll("[data-date-start][data-date-end]").forEach((element) => {
+    const formatMonth = (value) => {
+      const match = /^(\\d{4})-(0[1-9]|1[0-2])$/.exec(value || "");
+      if (!match) return null;
+      return formatter.format(new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, 1)));
+    };
+    const start = formatMonth(element.dataset.dateStart);
+    const end = formatMonth(element.dataset.dateEnd);
+    if (start && end) element.textContent = `${start} — ${end}`;
+  });
+}
+
 function setLanguage(language) {
   const selected = language === "en" ? "en" : "id";
   const dictionary = translations[selected] || {};
@@ -142,6 +160,7 @@ function setLanguage(language) {
 
 
   document.documentElement.lang = selected;
+  updateLocalizedDates(selected);
   languageButtons.forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === selected));
   });
