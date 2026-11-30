@@ -33,17 +33,17 @@ body {
   overflow-x: hidden;
 }
 
-/* Large decorative pixel-art character behind all portfolio content. */
+/* Large fixed Vodyanitsa pixel-art sprite behind all portfolio content. */
 body::before {
   content: "";
   position: fixed;
   z-index: 0;
   top: 0;
-  right: -3vw;
-  width: min(78vw, 1040px);
-  height: 120vh;
-  background: url("../images/portfolio-background-character.svg") right center / auto 100% no-repeat;
-  opacity: .42;
+  right: -2vw;
+  width: min(62vw, 940px);
+  height: 112vh;
+  background: url("../images/vodyanitsa-pixel-art.png") right center / auto 108vh no-repeat;
+  opacity: .29;
   pointer-events: none;
 }
 
@@ -608,19 +608,21 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 
 @media (max-width: 980px) {
   body::before {
-    right: -10vw;
-    width: 88vw;
-    height: 108vh;
-    opacity: .32;
+    right: -11vw;
+    width: 86vw;
+    height: 98vh;
+    background-size: auto 98vh;
+    opacity: .22;
   }
 }
 @media (max-width: 760px) {
   body::before {
-    top: 66px;
-    right: -23vw;
-    width: 110vw;
+    top: 68px;
+    right: -18vw;
+    width: 112vw;
     height: 76vh;
-    opacity: .19;
+    background-size: auto 76vh;
     background-position: right top;
+    opacity: .13;
   }
 }
