@@ -50,7 +50,7 @@ const translations = {
     "about.githubLabel": "GitHub username",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
     "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.languagesLabel": "Languages", "about.indonesianLanguage": "Indonesian · Native or bilingual proficiency", "about.englishLanguage": "English · B1+ (Pearson 3 Skills)",
-    "education.programName": "INFORMATION SYSTEMS & TECHNOLOGY STUDY PROGRAM", "education.programLevel": "BACHELOR’S DEGREE PROGRAM (S1)", "education.itbss": "Current student · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
+    "education.programName": "Information Systems and Technology Study Program", "education.programLevel": "Bachelor’s Degree Program (S1)", "education.itbss": "Current student · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
     "skills.kicker": "TECHNOLOGIES & SKILLS", "skills.title": "Technologies & Applications",
     "skills.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",
     "skills.web": "Programming & web development", "skills.code": "Programming", "skills.database": "Databases, systems analysis & networking",

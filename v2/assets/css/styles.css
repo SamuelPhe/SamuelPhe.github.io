@@ -583,14 +583,28 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 }
 
 
-/* Keep the study program and degree level readable on narrow screens. */
-.education-program-heading {
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 6px 14px;
+/* Education records: separate institution, study program, degree level, and status. */
+.education-panel .panel-heading { margin-bottom: 2px; }
+.education-entry-current { padding-top: 16px; }
+.education-program {
+  margin: 7px 0 0 !important;
+  color: var(--green) !important;
+  font-size: 11px !important;
+  font-weight: 700;
+  line-height: 1.55 !important;
 }
-.education-program-heading span:first-child { flex: 1 1 190px; }
-.education-program-heading span:last-child { text-align: right; }
+.education-level {
+  display: inline-block;
+  width: fit-content;
+  margin: 7px 0 0 !important;
+  padding: 5px 8px;
+  border: 1px solid rgba(242, 200, 121, .3);
+  background: rgba(242, 200, 121, .07);
+  color: var(--amber) !important;
+  font: 7px var(--pixel) !important;
+  line-height: 1.8 !important;
+}
+.education-level + p { margin-top: 8px !important; }
 
 @media (max-width: 980px) {
   body::before {
