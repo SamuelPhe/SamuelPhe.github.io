@@ -134,7 +134,7 @@ function updateLocalizedDates(language) {
 
   document.querySelectorAll("[data-date-start][data-date-end]").forEach((element) => {
     const formatMonth = (value) => {
-      const match = /^(\\d{4})-(0[1-9]|1[0-2])$/.exec(value || "");
+      const match = /^(\d{4})-(0[1-9]|1[0-2])$/.exec(value || "");
       if (!match) return null;
       return formatter.format(new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, 1)));
     };
