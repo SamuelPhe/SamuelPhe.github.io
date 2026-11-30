@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css?v=3">
-  <script src="assets/js/app.js?v=2" defer></script>
+  <script src="assets/js/app.js?v=3" defer></script>
   <title data-title-id="Samuel — Profil &amp; Portofolio" data-title-en="Samuel — Profile &amp; Portfolio">Samuel — Profil &amp; Portofolio</title>
 </head>
 <body>
@@ -34,11 +34,11 @@
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
-        <a href="#projects"><span data-i18n="nav.quests">Proyek</span></a>
+        <a href="#projects"><span data-i18n="nav.projects">Proyek</span></a>
         <a href="#experience"><span data-i18n="nav.experience">Experience</span></a>
-        <a href="#profile"><span data-i18n="nav.character">Profil &amp; Pendidikan</span></a>
-        <a href="#skills"><span data-i18n="nav.inventory">Teknologi</span></a>
-        <a href="#publication"><span data-i18n="nav.research">Publikasi</span></a>
+        <a href="#profile"><span data-i18n="nav.profile">Profil &amp; Pendidikan</span></a>
+        <a href="#skills"><span data-i18n="nav.skills">Teknologi</span></a>
+        <a href="#publication"><span data-i18n="nav.publication">Publikasi</span></a>
         <a href="#certificates"><span data-i18n="nav.certificates">Sertifikat</span></a>
         <a class="nav-contact" href="#contact"><span data-i18n="nav.contact">Contact ↗</span></a>
       </nav>
@@ -110,22 +110,22 @@
       </div>
     </section>
 
-    <section class="section-shell section-block" id="projects" aria-labelledby="quests-title">
+    <section class="section-shell section-block" id="projects" aria-labelledby="projects-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="section-kicker">01 / <span data-i18n="quests.kicker">PROYEK PILIHAN</span></p><h2 id="quests-title"><span data-i18n="quests.title">Proyek Pilihan</span><span class="heading-cursor">_</span></h2></div>
-          <p class="section-intro" data-i18n="quests.intro">Pilihan proyek personal dan akademik yang mewakili pengalaman pengembangan software saya. Halaman detail menjelaskan konteks, fitur, teknologi, kontribusi, dan batasan masing-masing proyek.</p>
+          <div><p class="section-kicker">01 / <span data-i18n="projects.kicker">PROYEK PILIHAN</span></p><h2 id="projects-title"><span data-i18n="projects.title">Proyek Pilihan</span><span class="heading-cursor">_</span></h2></div>
+          <p class="section-intro" data-i18n="projects.intro">Pilihan proyek personal dan akademik yang mewakili pengalaman pengembangan software saya. Halaman detail menjelaskan konteks, fitur, teknologi, kontribusi, dan batasan masing-masing proyek.</p>
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter proyek">
-          <span data-i18n="quests.filterLabel">KATEGORI :</span>
+          <span data-i18n="projects.filterLabel">KATEGORI :</span>
           <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">Semua</button>
           <button class="filter-button" type="button" data-filter="personal" aria-pressed="false" data-i18n="filter.personal">Personal</button>
           <button class="filter-button" type="button" data-filter="academic" aria-pressed="false" data-i18n="filter.academic">Akademik</button>
           <span class="filter-count" id="project-count" data-total="13" aria-live="polite">06 / 13 PROYEK</span>
         </div>
 
-        <p class="portfolio-note" data-i18n="quests.disclaimer">Catatan: Proyek pemrograman akademik merupakan bagian dari proses pembelajaran. Dalam pengerjaan, saya menggunakan bantuan AI, tutorial, atau arahan dosen. Daftar ini menunjukkan pengalaman mengikuti dan mengerjakan proyek, bukan klaim penguasaan mandiri seluruh teknologi.</p>
+        <p class="portfolio-note" data-i18n="projects.disclaimer">Catatan: Proyek pemrograman akademik merupakan bagian dari proses pembelajaran. Dalam pengerjaan, saya menggunakan bantuan AI, tutorial, atau arahan dosen. Daftar ini menunjukkan pengalaman mengikuti dan mengerjakan proyek, bukan klaim penguasaan mandiri seluruh teknologi.</p>
         <div class="quest-grid" id="project-list" aria-live="polite">
 <article class="quest-card quest-featured" data-category="personal">
             <div class="quest-top"><span class="quest-index">PROJECT_011</span><span class="quest-state state-paused" data-i18n="state.paused">EVALUASI BISNIS</span></div>
@@ -187,8 +187,8 @@
             <div class="quest-links"><a href="https://github.com/SamuelPhe/apsi-semester3" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Repository GitHub ↗</a><a href="https://drive.google.com/file/d/12k5oAw-Hfx-GoEvq64MJ_nYcnfkRVBD5/view?usp=sharing" target="_blank" rel="noopener noreferrer" data-i18n="link.projectFile">Lihat file proyek ↗</a><a href="projects/edusched/" data-i18n="link.detail">Detail proyek ↗</a></div>
           </article>
         </div>
-        <p class="empty-state" id="empty-state" hidden data-i18n="quests.empty">Tidak ada proyek pada kategori ini.</p>
-        <div class="project-archive-action"><a class="button button-quiet" href="projects/" data-i18n="quests.archive">Lihat seluruh proyek ↗</a></div>
+        <p class="empty-state" id="empty-state" hidden data-i18n="projects.empty">Tidak ada proyek pada kategori ini.</p>
+        <div class="project-archive-action"><a class="button button-quiet" href="projects/" data-i18n="projects.archive">Lihat seluruh proyek ↗</a></div>
       </div>
     </section>
 
@@ -236,30 +236,30 @@
       </div>
     </section>
 
-    <section class="section-shell section-block" id="profile" aria-labelledby="character-title">
+    <section class="section-shell section-block" id="profile" aria-labelledby="profile-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="section-kicker">03 / <span data-i18n="character.kicker">PROFIL &amp; PENDIDIKAN</span></p><h2 id="character-title"><span data-i18n="character.title">Profil &amp; Pendidikan</span><span class="heading-cursor">_</span></h2></div>
-          <p class="section-intro" data-i18n="character.intro">Latar belakang pendidikan, bidang pembelajaran, dan ringkasan profil. Tingkat pengalaman pada setiap bidang dijelaskan sesuai praktik yang pernah dilakukan.</p>
+          <div><p class="section-kicker">03 / <span data-i18n="profile.kicker">PROFIL &amp; PENDIDIKAN</span></p><h2 id="profile-title"><span data-i18n="profile.title">Profil &amp; Pendidikan</span><span class="heading-cursor">_</span></h2></div>
+          <p class="section-intro" data-i18n="profile.intro">Latar belakang pendidikan, bidang pembelajaran, dan ringkasan profil. Tingkat pengalaman pada setiap bidang dijelaskan sesuai praktik yang pernah dilakukan.</p>
         </div>
 
         <div class="character-layout">
           <div class="character-card">
-            <div class="character-card-top"><span data-i18n="character.sheet">PROFIL SINGKAT</span><span>NO. 001</span></div>
+            <div class="character-card-top"><span data-i18n="profile.sheet">PROFIL SINGKAT</span><span>NO. 001</span></div>
             <div class="character-avatar" aria-hidden="true">
               <div class="avatar-pixel">
                 <i class="avatar-hair"></i><i class="avatar-head"></i><i class="avatar-shirt"></i><i class="avatar-arm"></i>
               </div>
             </div>
             <h3>SAMUEL</h3>
-            <p data-i18n="character.role">Mahasiswa Sistem dan Teknologi Informasi · ITBSS</p>
+            <p data-i18n="profile.role">Mahasiswa Sistem dan Teknologi Informasi · ITBSS</p>
             <div class="character-tags"><span>MAHASISWA</span><span>ACCOUNTING STAFF</span><span>ITBSS</span></div>
-            <div class="character-quote" data-i18n="character.quote">Menempuh studi Sistem dan Teknologi Informasi sambil bekerja sebagai Accounting Staff.</div>
+            <div class="character-quote" data-i18n="profile.quote">Menempuh studi Sistem dan Teknologi Informasi sambil bekerja sebagai Accounting Staff.</div>
           </div>
 
           <div class="character-details">
             <article class="data-panel">
-              <div class="panel-heading"><span data-i18n="character.about">PROFIL</span><span>01</span></div>
+              <div class="panel-heading"><span data-i18n="profile.about">PROFIL</span><span>01</span></div>
               <p data-i18n="about.copy">Saya menempuh Program Studi Sistem dan Teknologi Informasi di Institut Teknologi dan Bisnis Sabda Setia (ITBSS). Dalam perkuliahan, saya mempelajari dasar pemrograman, basis data, analisis dan perancangan sistem informasi, UI/UX, jaringan komputer, statistika, serta metodologi penelitian. Di luar perkuliahan, saya bekerja sebagai Accounting Staff di PT Dangau Selaras. Saya masih mengembangkan kemampuan teknis melalui latihan terbimbing dan proyek; karena itu, pengalaman dan kontribusi setiap proyek saya jelaskan sesuai konteksnya.</p>
               <dl class="data-list">
                 <div><dt data-i18n="about.profileNameLabel">Nama</dt><dd data-i18n="about.profileNameValue">Samuel</dd></div>
@@ -277,7 +277,7 @@
               </dl>
             </article>
             <article class="data-panel education-panel">
-              <div class="panel-heading education-program-heading"><span data-i18n="education.programName">SISTEM DAN TEKNOLOGI INFORMASI</span><span data-i18n="education.programLevel">PROGRAM SARJANA (S1)</span></div>
+              <div class="panel-heading education-program-heading"><span data-i18n="education.programName">PROGRAM STUDI SISTEM DAN TEKNOLOGI INFORMASI</span><span data-i18n="education.programLevel">PROGRAM SARJANA (S1)</span></div>
               <div class="education-entry"><span class="education-year">Agustus 2024 — September 2028</span><div><h4 data-i18n="about.campusValue">Institut Teknologi &amp; Bisnis Sabda Setia (ITBSS), Pontianak</h4><p data-i18n="education.itbss">Mahasiswa aktif · Perkiraan selesai September 2028</p></div></div>
               <div class="education-entry"><span class="education-year">Juli 2021 — Mei 2024</span><div><h4>SMAS Gembala Baik, Pontianak</h4><p data-i18n="education.highschool">Ilmu Pengetahuan Sosial (IPS) · Nilai akhir: 84,92</p></div></div>
             </article>
@@ -286,76 +286,76 @@
       </div>
     </section>
 
-    <section class="section-shell section-block section-alt" id="skills" aria-labelledby="inventory-title">
+    <section class="section-shell section-block section-alt" id="skills" aria-labelledby="skills-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="section-kicker">04 / <span data-i18n="inventory.kicker">TOOLS &amp; KOMPETENSI</span></p><h2 id="inventory-title"><span data-i18n="inventory.title">Teknologi &amp; Aplikasi</span><span class="heading-cursor">_</span></h2></div>
-          <p class="section-intro" data-i18n="inventory.intro">Teknologi dan aplikasi yang pernah digunakan dalam pekerjaan, perkuliahan, serta proyek. Daftar ini juga membedakan pengalaman kerja langsung dari praktik akademik dan latihan terbimbing.</p>
+          <div><p class="section-kicker">04 / <span data-i18n="skills.kicker">TOOLS &amp; KOMPETENSI</span></p><h2 id="skills-title"><span data-i18n="skills.title">Teknologi &amp; Aplikasi</span><span class="heading-cursor">_</span></h2></div>
+          <p class="section-intro" data-i18n="skills.intro">Teknologi dan aplikasi yang pernah digunakan dalam pekerjaan, perkuliahan, serta proyek. Daftar ini juga membedakan pengalaman kerja langsung dari praktik akademik dan latihan terbimbing.</p>
         </div>
 
         <div class="inventory-grid">
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">01</span><h3 data-i18n="inventory.office">Aplikasi perkantoran &amp; administrasi</h3></div>
-            <p class="slot-description" data-i18n="inventory.officeDescription">Digunakan dalam pekerjaan administrasi dan pengolahan dokumen. Excel digunakan untuk rumus dasar seperti SUM, SUMIFS, IF, dan COUNTIF; Word untuk pemformatan dokumen yang kompleks; PowerPoint untuk presentasi dasar.</p>
+            <div class="slot-heading"><span class="slot-icon">01</span><h3 data-i18n="skills.office">Aplikasi perkantoran &amp; administrasi</h3></div>
+            <p class="slot-description" data-i18n="skills.officeDescription">Digunakan dalam pekerjaan administrasi dan pengolahan dokumen. Excel digunakan untuk rumus dasar seperti SUM, SUMIFS, IF, dan COUNTIF; Word untuk pemformatan dokumen yang kompleks; PowerPoint untuk presentasi dasar.</p>
             <div class="item-grid"><span>Microsoft Excel</span><span>Google Sheets</span><span>Microsoft Word</span><span>Google Docs</span><span>PowerPoint</span></div>
-            <p class="experience-level" data-i18n="inventory.officeLevel">Excel dan Google Docs digunakan secara mandiri dalam pekerjaan; pengalaman pada aplikasi lain berbeda.</p>
+            <p class="experience-level" data-i18n="skills.officeLevel">Excel dan Google Docs digunakan secara mandiri dalam pekerjaan; pengalaman pada aplikasi lain berbeda.</p>
           </article>
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">02</span><h3 data-i18n="inventory.workSystems">Sistem administrasi kerja</h3></div>
-            <p class="slot-description" data-i18n="inventory.workSystemsDescription">Sistem dan proses yang digunakan dalam tugas administrasi keuangan, pengadaan, dan kepesertaan BPJS.</p>
+            <div class="slot-heading"><span class="slot-icon">02</span><h3 data-i18n="skills.workSystems">Sistem administrasi kerja</h3></div>
+            <p class="slot-description" data-i18n="skills.workSystemsDescription">Sistem dan proses yang digunakan dalam tugas administrasi keuangan, pengadaan, dan kepesertaan BPJS.</p>
             <div class="item-grid"><span>Qlola</span><span>Internet Banking</span><span>INAPROC</span><span>e-Katalog v6</span><span>SIPP</span><span>EDABU</span><span>TTE</span><span>e-Meterai</span><span>Payroll Administration</span><span>Accounts Receivable</span><span>Invoice Processing</span></div>
-            <p class="experience-level" data-i18n="inventory.workSystemsLevel">Pengalaman penggunaan langsung dalam pekerjaan.</p>
+            <p class="experience-level" data-i18n="skills.workSystemsLevel">Pengalaman penggunaan langsung dalam pekerjaan.</p>
           </article>
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">03</span><h3 data-i18n="inventory.web">Pemrograman &amp; pengembangan web</h3></div>
-            <p class="slot-description" data-i18n="inventory.webDescription">Pernah digunakan dalam latihan dan proyek akademik. Penulisan serta perubahan kode banyak dibantu AI, tutorial, atau arahan dosen.</p>
+            <div class="slot-heading"><span class="slot-icon">03</span><h3 data-i18n="skills.web">Pemrograman &amp; pengembangan web</h3></div>
+            <p class="slot-description" data-i18n="skills.webDescription">Pernah digunakan dalam latihan dan proyek akademik. Penulisan serta perubahan kode banyak dibantu AI, tutorial, atau arahan dosen.</p>
             <div class="item-grid"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Laravel</span><span>Bootstrap</span><span>Python</span><span>C++</span><span>OOP</span></div>
-            <p class="experience-level" data-i18n="inventory.webLevel">Praktik akademik dengan bantuan.</p>
+            <p class="experience-level" data-i18n="skills.webLevel">Praktik akademik dengan bantuan.</p>
           </article>
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">04</span><h3 data-i18n="inventory.database">Basis data, analisis sistem &amp; jaringan</h3></div>
-            <p class="slot-description" data-i18n="inventory.databaseDescription">Latihan membuat basis data dan menjalankan query dasar, menyusun diagram sistem, serta melakukan simulasi jaringan dengan panduan.</p>
+            <div class="slot-heading"><span class="slot-icon">04</span><h3 data-i18n="skills.database">Basis data, analisis sistem &amp; jaringan</h3></div>
+            <p class="slot-description" data-i18n="skills.databaseDescription">Latihan membuat basis data dan menjalankan query dasar, menyusun diagram sistem, serta melakukan simulasi jaringan dengan panduan.</p>
             <div class="item-grid"><span>MySQL</span><span>SQL</span><span>SQLyog</span><span>CRUD Queries</span><span>Use Case Diagram</span><span>Activity Diagram</span><span>Sequence Diagram</span><span>Cisco Packet Tracer</span></div>
-            <p class="experience-level" data-i18n="inventory.databaseLevel">Praktik dasar dan terbimbing.</p>
+            <p class="experience-level" data-i18n="skills.databaseLevel">Praktik dasar dan terbimbing.</p>
           </article>
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">05</span><h3 data-i18n="inventory.research">Riset &amp; pengolahan data</h3></div>
-            <p class="slot-description" data-i18n="inventory.researchDescription">Pernah mengolah statistik deskriptif, membuat tabel dan grafik, menjalankan regresi, mencari referensi ilmiah, dan menyusun laporan penelitian.</p>
+            <div class="slot-heading"><span class="slot-icon">05</span><h3 data-i18n="skills.research">Riset &amp; pengolahan data</h3></div>
+            <p class="slot-description" data-i18n="skills.researchDescription">Pernah mengolah statistik deskriptif, membuat tabel dan grafik, menjalankan regresi, mencari referensi ilmiah, dan menyusun laporan penelitian.</p>
             <div class="item-grid"><span>IBM SPSS</span><span>Statistik deskriptif</span><span>Analisis kuantitatif</span><span>Regresi</span><span>Mendeley</span></div>
-            <p class="experience-level" data-i18n="inventory.researchLevel">Praktik dasar; interpretasi regresi masih dikembangkan.</p>
+            <p class="experience-level" data-i18n="skills.researchLevel">Praktik dasar; interpretasi regresi masih dikembangkan.</p>
           </article>
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">06</span><h3 data-i18n="inventory.design">Desain digital &amp; kreatif</h3></div>
-            <p class="slot-description" data-i18n="inventory.designDescription">Pernah membuat desain menggunakan Figma dan mengumpulkan data pengguna melalui kuesioner; tools lain digunakan untuk latihan dan eksplorasi.</p>
+            <div class="slot-heading"><span class="slot-icon">06</span><h3 data-i18n="skills.design">Desain digital &amp; kreatif</h3></div>
+            <p class="slot-description" data-i18n="skills.designDescription">Pernah membuat desain menggunakan Figma dan mengumpulkan data pengguna melalui kuesioner; tools lain digunakan untuk latihan dan eksplorasi.</p>
             <div class="item-grid"><span>Figma</span><span>UI/UX</span><span>User Research</span><span>CorelDRAW</span><span>Blender</span><span>Unity</span><span>Scratch</span></div>
-            <p class="experience-level" data-i18n="inventory.designLevel">Praktik dasar dan terbimbing.</p>
+            <p class="experience-level" data-i18n="skills.designLevel">Praktik dasar dan terbimbing.</p>
           </article>
           <article class="inventory-slot">
-            <div class="slot-heading"><span class="slot-icon">07</span><h3 data-i18n="inventory.devtools">Development tools</h3></div>
-            <p class="slot-description" data-i18n="inventory.devtoolsDescription">Tools yang pernah digunakan untuk membuka, menjalankan, dan mengelola proyek serta repository.</p>
+            <div class="slot-heading"><span class="slot-icon">07</span><h3 data-i18n="skills.devtools">Development tools</h3></div>
+            <p class="slot-description" data-i18n="skills.devtoolsDescription">Tools yang pernah digunakan untuk membuka, menjalankan, dan mengelola proyek serta repository.</p>
             <div class="item-grid"><span>Visual Studio Code</span><span>Git</span><span>GitHub</span></div>
-            <p class="experience-level" data-i18n="inventory.devtoolsLevel">Praktik langsung dalam pengerjaan proyek.</p>
+            <p class="experience-level" data-i18n="skills.devtoolsLevel">Praktik langsung dalam pengerjaan proyek.</p>
           </article>
         </div>
-        <p class="inventory-note"><span class="pixel-dot"></span><span data-i18n="inventory.note">Daftar ini mencerminkan tools yang pernah digunakan. Pengalaman pada setiap teknologi berbeda dan sebagian besar praktik akademik masih pada tahap dasar atau terbimbing.</span></p>
+        <p class="inventory-note"><span class="pixel-dot"></span><span data-i18n="skills.note">Daftar ini mencerminkan tools yang pernah digunakan. Pengalaman pada setiap teknologi berbeda dan sebagian besar praktik akademik masih pada tahap dasar atau terbimbing.</span></p>
       </div>
     </section>
 
-    <section class="section-shell section-block" id="publication" aria-labelledby="research-title">
+    <section class="section-shell section-block" id="publication" aria-labelledby="publication-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="section-kicker">05 / <span data-i18n="research.kicker">PUBLIKASI ILMIAH</span></p><h2 id="research-title"><span data-i18n="research.title">Publikasi</span><span class="heading-cursor">_</span></h2></div>
-          <p class="section-intro" data-i18n="research.intro">Publikasi penelitian kolaboratif yang melibatkan penulis bersama dari ITBSS.</p>
+          <div><p class="section-kicker">05 / <span data-i18n="publication."kicker">PUBLIKASI ILMIAH</span></p><h2 id="publication-title"><span data-i18n="publication."title">Publikasi</span><span class="heading-cursor">_</span></h2></div>
+          <p class="section-intro" data-i18n="publication."intro">Publikasi penelitian kolaboratif yang melibatkan penulis bersama dari ITBSS.</p>
         </div>
         <article class="publication-card">
           <div class="publication-stamp"><span>TECHBUS</span><strong>04</strong><small>VOL. 4 · NO. 1</small></div>
           <div class="publication-content">
-            <p class="publication-label" data-i18n="research.label">PUBLIKASI KOLABORATIF</p>
-            <h3 data-i18n="research.paperTitle">Sistem Pendukung Keputusan Pemilihan Metode Penyimpanan File Tugas Mahasiswa IT Menggunakan Metode TOPSIS</h3>
-            <p data-i18n="research.summary">Artikel ini membahas pemilihan layanan penyimpanan cloud bagi mahasiswa IT menggunakan metode Rank Order Centroid (ROC) untuk pembobotan kriteria dan TOPSIS untuk pemeringkatan alternatif.</p>
-            <p class="publication-authors" data-i18n="research.authors">Penulis bersama: Davent Gravando, Marsha Marthalina, Samuel, dan Wendy Lo.</p>
-            <p class="publication-details" data-i18n="research.details">TECHBUS (Technology Business and Entrepreneurship), Vol. 4, No. 1 (2026), hlm. 48–62. Diterbitkan 29 Juni 2026.</p>
-            <div class="publication-actions"><a class="button button-outline" href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer"><span data-i18n="research.link">Buka publikasi / DOI</span><span aria-hidden="true">↗</span></a><a class="button button-outline" href="https://ejournal.itbss.ac.id/index.php/techbus/article/view/88" target="_blank" rel="noopener noreferrer"><span data-i18n="research.journal">Lihat laman jurnal</span><span aria-hidden="true">↗</span></a></div>
+            <p class="publication-label" data-i18n="publication."label">PUBLIKASI KOLABORATIF</p>
+            <h3 data-i18n="publication."paperTitle">Sistem Pendukung Keputusan Pemilihan Metode Penyimpanan File Tugas Mahasiswa IT Menggunakan Metode TOPSIS</h3>
+            <p data-i18n="publication."summary">Artikel ini membahas pemilihan layanan penyimpanan cloud bagi mahasiswa IT menggunakan metode Rank Order Centroid (ROC) untuk pembobotan kriteria dan TOPSIS untuk pemeringkatan alternatif.</p>
+            <p class="publication-authors" data-i18n="publication."authors">Penulis bersama: Davent Gravando, Marsha Marthalina, Samuel, dan Wendy Lo.</p>
+            <p class="publication-details" data-i18n="publication."details">TECHBUS (Technology Business and Entrepreneurship), Vol. 4, No. 1 (2026), hlm. 48–62. Diterbitkan 29 Juni 2026.</p>
+            <div class="publication-actions"><a class="button button-outline" href="https://doi.org/10.61245/techbus.v4i1.88" target="_blank" rel="noopener noreferrer"><span data-i18n="publication."link">Buka publikasi / DOI</span><span aria-hidden="true">↗</span></a><a class="button button-outline" href="https://ejournal.itbss.ac.id/index.php/techbus/article/view/88" target="_blank" rel="noopener noreferrer"><span data-i18n="publication."journal">Lihat laman jurnal</span><span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
       </div>
