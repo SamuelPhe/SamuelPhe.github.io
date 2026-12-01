@@ -62,7 +62,9 @@ const translations = {
     "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.languagesLabel": "Languages", "about.indonesianLanguage": "Indonesian · Native or bilingual proficiency", "about.englishLanguage": "English · B1+ (Pearson 3 Skills)",
     "education.programName": "Information Systems and Technology Study Program", "education.programLevel": "Bachelor’s Degree Program (S1)", "education.itbss": "Current student · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
     "skills.kicker": "TECHNOLOGIES & SKILLS", "skills.title": "Technologies & Applications",
-    "skills.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",\n    "skills.workSectionTitle": "Direct work experience", "skills.workSectionIntro": "Tools and processes used in financial, administrative, and operational duties.",\n    "skills.academicSectionTitle": "Academic practice and exploration", "skills.academicSectionIntro": "Technologies used in coursework, research, and personal projects.",
+    "skills.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",
+       "skills.workSectionTitle": "Direct work experience", "skills.workSectionIntro": "Tools and processes used in financial, administrative, and operational duties.",
+       "skills.academicSectionTitle": "Academic practice and exploration", "skills.academicSectionIntro": "Technologies used in coursework, research, and personal projects.",
     "skills.web": "Programming & web development", "skills.code": "Programming", "skills.database": "Databases, systems analysis & networking",
     "skills.office": "Office applications & administration", "skills.creative": "Creative tools and game development", "krs.previewLabel": "UI DESIGN PREVIEW",
     "skills.note": "This list reflects tools I have used. Experience varies by technology, and much of my academic practice is still at a basic or guided level.",
@@ -273,7 +275,7 @@ filterButtons.forEach((button) => {
   });
 });
 
-// Sorot menu aktif dan identitas brand sesuai bagian halaman yang sedang dibaca.
+// Sorot menu aktif berdasarkan bagian yang sudah melewati garis baca di bawah header.
 const navLinks = Array.from(document.querySelectorAll('.site-nav a[href^="#"]'));
 const brandLink = document.querySelector('.brand[href="#top"]');
 const trackedLinks = brandLink ? [...navLinks,brandLink] : navLinks;
@@ -281,25 +283,35 @@ const observedSections = trackedLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
 
-if ("IntersectionObserver" in window && observedSections.length) {
-  const visibleSections = new Set();
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) visibleSections.add(entry.target);
-      else visibleSections.delete(entry.target);
-    });
-    const current = Array.from(visibleSections)
-      .sort((a,b) => a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];
-    if (!current) return;
-    trackedLinks.forEach((link) => {
-      const active = link.getAttribute("href") === "#"+current.id;
-      link.classList.toggle("is-active",active);
-      if (active) link.setAttribute("aria-current","location");
-      else link.removeAttribute("aria-current");
-    });
-  }, { rootMargin: "-25% 0px -65% 0px", threshold: 0 });
-  observedSections.forEach((section) => observer.observe(section));
+function updateActiveNavigation() {
+  if (!observedSections.length) return;
+
+  // Gunakan posisi piksel agar area deteksi tidak menjadi kosong pada layar desktop.
+  const readingLine = (siteHeader?.offsetHeight || 0) + 110;
+  const atPageBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+  let current = atPageBottom && navLinks.length
+    ? document.querySelector(navLinks[navLinks.length - 1].getAttribute("href"))
+    : null;
+
+  if (!current) {
+    const passedSections = observedSections
+      .map((section) => ({ section, top: section.getBoundingClientRect().top }))
+      .filter((item) => item.top <= readingLine)
+      .sort((a,b) => a.top - b.top);
+    current = passedSections[passedSections.length - 1]?.section || observedSections[0];
+  }
+
+  trackedLinks.forEach((link) => {
+    const active = link.getAttribute("href") === "#"+current.id;
+    link.classList.toggle("is-active",active);
+    if (active) link.setAttribute("aria-current","location");
+    else link.removeAttribute("aria-current");
+  });
 }
+
+window.addEventListener("scroll",updateActiveNavigation,{passive:true});
+window.addEventListener("resize",updateActiveNavigation);
+updateActiveNavigation();
 
 const year = document.querySelector("#copyright-year");
 if (year) year.textContent = String(new Date().getFullYear());
