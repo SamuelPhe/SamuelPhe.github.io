@@ -43,3 +43,69 @@
 .case-back-bottom{margin-top:7px}
 @media(max-width:850px){.case-layout{grid-template-columns:1fr;gap:26px}.case-sidebar{position:static;display:flex;flex-wrap:wrap;gap:4px 10px}.case-sidebar p{width:100%}.case-sidebar a{border:0;padding:6px 3px}}
 @media(max-width:600px){.case-hero{padding:38px 0 34px}.case-label-row{margin-top:25px}.case-meta-grid,.case-feature-grid,.case-link-list{grid-template-columns:1fr}.case-layout{padding-top:30px;padding-bottom:65px}.case-gallery{grid-template-columns:1fr}.case-gallery figure:first-child{grid-column:auto}}
+
+
+/* Highlight the section currently passing the reading position. */
+.case-sidebar a {
+  border-radius: 2px;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease;
+}
+.case-sidebar a.is-active {
+  color: var(--green);
+  background: rgba(144,201,160,.09);
+  border-bottom-color: var(--green);
+  font-weight: 700;
+}
+.case-team-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.case-team-list li {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+@media(max-width:850px) {
+  .case-sidebar {
+    flex-wrap: wrap;
+    gap: 5px 8px;
+    min-width: 0;
+  }
+  .case-sidebar p { flex: 0 0 100%; margin-bottom: 4px; }
+  .case-sidebar a {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .case-sidebar a.is-active {
+    border-color: rgba(168,214,160,.38);
+    box-shadow: inset 0 -2px 0 var(--green);
+  }
+}
+@media(max-width:600px) {
+  .case-hero { padding: 36px 0 30px; }
+  .case-hero h1 { font-size: clamp(30px, 9vw, 42px); line-height: 1.12; overflow-wrap: anywhere; }
+  .case-lead { font-size: 14px; line-height: 1.75; }
+  .case-label-row { gap: 8px; }
+  .case-meta-item { padding: 12px 13px; }
+  .case-layout { gap: 20px; padding-top: 24px; padding-bottom: 54px; }
+  .case-sidebar { padding: 10px; }
+  .case-section { margin-bottom: 28px; padding-bottom: 30px; scroll-margin-top: 88px; }
+  .case-section>p:not(.case-section-kicker) { font-size: 13px; line-height: 1.8; }
+  .case-feature { padding: 15px; }
+  .case-actions { display: grid; grid-template-columns: 1fr; }
+  .case-actions .case-link { width: 100%; }
+  .case-team-list { gap: 7px; }
+  .case-team-list li { padding: 9px 10px; font-size: 11px; }
+}

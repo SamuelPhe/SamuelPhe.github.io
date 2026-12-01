@@ -30,6 +30,36 @@
   });
  }
  languageButtons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.language)));
+
+ // Sorot tautan sidebar sesuai bagian yang sedang berada di area baca.
+ const sidebarLinks=Array.from(document.querySelectorAll(".case-sidebar a[href^='#']"));
+ const sidebarSections=sidebarLinks.map(link=>({
+  link,
+  section:document.getElementById(link.getAttribute("href").slice(1))
+ })).filter(item=>item.section);
+ function updateSidebar(){
+  if(!sidebarSections.length)return;
+  const readingLine=Math.min(170,window.innerHeight*0.3);
+  let active=sidebarSections[0];
+  sidebarSections.forEach(item=>{
+   if(item.section.getBoundingClientRect().top<=readingLine)active=item;
+  });
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4){
+   active=sidebarSections[sidebarSections.length-1];
+  }
+  sidebarSections.forEach(item=>{
+   const selected=item===active;
+   item.link.classList.toggle("is-active",selected);
+   if(selected)item.link.setAttribute("aria-current","location");
+   else item.link.removeAttribute("aria-current");
+  });
+ }
+ if(sidebarSections.length){
+  window.addEventListener("scroll",updateSidebar,{passive:true});
+  window.addEventListener("resize",updateSidebar);
+  sidebarLinks.forEach(link=>link.addEventListener("click",updateSidebar));
+  updateSidebar();
+ }
  const year=document.querySelector("#copyright-year");if(year)year.textContent=String(new Date().getFullYear());
  let language="id";try{const preference=localStorage.getItem("portfolio-language-v2") || localStorage.getItem("portfolio-language-v3");if(preference==="en")language="en";}catch(_){/* Fallback ke Bahasa Indonesia. */}
  setLanguage(language);
