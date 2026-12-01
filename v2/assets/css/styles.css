@@ -1014,3 +1014,50 @@ main,
     padding: 15px;
   }
 }
+
+
+/* Separate direct workplace experience from academic practice and exploration. */
+.inventory-group-heading {
+  grid-column: 1 / -1;
+  padding: 12px 2px 2px;
+  border-bottom: 1px solid var(--line);
+}
+.inventory-group-heading h3 {
+  margin: 0 0 4px;
+  color: var(--green);
+  font-size: 15px;
+  letter-spacing: -.02em;
+}
+.inventory-group-heading p {
+  margin: 0 0 9px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Authentic design assets from the KRS repository, not screenshots of a running app. */
+.quest-preview {
+  margin: 14px 0 0;
+  padding: 8px;
+  background: rgba(8, 17, 24, .55);
+  border: 1px solid var(--line);
+}
+.quest-preview-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+}
+.quest-preview-strip img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #0c1820;
+  border: 1px solid #344754;
+}
+.quest-preview-label {
+  margin-top: 7px;
+  color: var(--muted);
+  font: 6px var(--pixel);
+  line-height: 1.7;
+}
