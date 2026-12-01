@@ -354,7 +354,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 .character-card h3 { margin: 0; font: 13px var(--pixel); }
 .character-card > p { margin: 8px 0 13px; color: var(--muted); font-size: 11px; }
 .character-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; }
-.character-tags span { padding: 5px 6px; background: #263b42; color: var(--green); font: 6px var(--pixel); }
+.character-tags span { padding: 6px 8px; background: #263b42; color: var(--green); font: 8px/1.5 var(--pixel); }
 .character-quote { margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--line); color: #b7c7bd; font-size: 11px; font-style: italic; }
 .character-details { display: grid; gap: 13px; }
 .data-panel { padding: 20px; background: var(--panel); border: 1px solid var(--line); }
