@@ -74,14 +74,11 @@
 }
 @media(max-width:850px) {
   .case-sidebar {
-    flex-wrap: nowrap;
-    gap: 6px;
+    flex-wrap: wrap;
+    gap: 5px 8px;
     min-width: 0;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: thin;
   }
-  .case-sidebar p { flex: 0 0 100%; }
+  .case-sidebar p { flex: 0 0 100%; margin-bottom: 4px; }
   .case-sidebar a {
     flex: 0 0 auto;
     display: inline-flex;
