@@ -33,15 +33,30 @@ body {
   overflow-x: hidden;
 }
 
-/* Ambient water-toned light behind the shared Vodyanitsa pixel background. */
+/* Ambient water light and small pixel accents fill the quieter left side. */
 body::before {
   content: "";
   position: fixed;
   z-index: 0;
   inset: 0;
   background:
+    /* Soft water-coloured glows */
     radial-gradient(ellipse at 96% 72%, rgba(49, 155, 163, .12), transparent 34rem),
-    radial-gradient(ellipse at 8% 18%, rgba(40, 93, 122, .08), transparent 28rem);
+    radial-gradient(ellipse at 8% 18%, rgba(40, 93, 122, .10), transparent 28rem),
+    radial-gradient(ellipse at 7% 72%, rgba(49, 155, 163, .09), transparent 18rem),
+    /* Pixel sparkle near the upper-left margin */
+    linear-gradient(rgba(168, 214, 160, .30), rgba(168, 214, 160, .30)) 6.5% 27% / 4px 22px no-repeat,
+    linear-gradient(rgba(168, 214, 160, .30), rgba(168, 214, 160, .30)) 5.1% 30% / 20px 4px no-repeat,
+    linear-gradient(rgba(144, 201, 209, .28), rgba(144, 201, 209, .28)) 12% 21% / 5px 5px no-repeat,
+    linear-gradient(rgba(144, 201, 209, .23), rgba(144, 201, 209, .23)) 15% 34% / 4px 4px no-repeat,
+    /* Small square bubbles */
+    radial-gradient(circle, rgba(144, 201, 209, .25) 0 2px, transparent 2.7px) 8% 44% / 22px 22px no-repeat,
+    radial-gradient(circle, rgba(144, 201, 209, .20) 0 2px, transparent 2.7px) 13% 51% / 26px 26px no-repeat,
+    radial-gradient(circle, rgba(168, 214, 160, .20) 0 2px, transparent 2.7px) 4% 57% / 18px 18px no-repeat,
+    /* Layered pixel-wave traces along the lower-left edge */
+    linear-gradient(90deg, rgba(49, 155, 163, .22), rgba(49, 155, 163, .22)) 0 77% / 76px 3px no-repeat,
+    linear-gradient(90deg, rgba(49, 155, 163, .18), rgba(49, 155, 163, .18)) 0 78.5% / 48px 3px no-repeat,
+    linear-gradient(90deg, rgba(49, 155, 163, .14), rgba(49, 155, 163, .14)) 0 80% / 94px 3px no-repeat;
   pointer-events: none;
 }
 
