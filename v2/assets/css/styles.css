@@ -773,3 +773,71 @@ main,
     color: var(--amber);
   }
 }
+
+
+/* Reliable three-line hamburger and clear active states in the mobile menu. */
+@media (max-width: 820px) {
+  .menu-toggle {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 4px;
+    flex: 0 0 42px;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    min-height: 42px;
+    padding: 0;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
+  .menu-toggle span {
+    display: block !important;
+    width: 22px !important;
+    min-width: 22px;
+    height: 3px !important;
+    min-height: 3px;
+    margin: 0;
+    flex: 0 0 3px;
+    border: 0;
+    border-radius: 1px;
+    background-color: var(--green) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    line-height: 0;
+    font-size: 0;
+  }
+
+  .site-header.nav-open .site-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 11px;
+    border-left: 3px solid transparent;
+    border-bottom: 1px solid var(--line-soft);
+    border-radius: 2px;
+    color: var(--text);
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+  }
+
+  .site-header.nav-open .site-nav a.is-active,
+  .site-header.nav-open .site-nav a[aria-current="location"] {
+    border-left-color: var(--green);
+    background: rgba(168, 214, 160, .12);
+    color: var(--green);
+  }
+
+  .site-header.nav-open .site-nav a:active,
+  .site-header.nav-open .site-nav a:focus-visible {
+    border-left-color: var(--amber);
+    background: rgba(242, 200, 121, .10);
+    color: var(--text);
+  }
+
+  .site-header.nav-open .site-nav .nav-contact.is-active {
+    border-left-color: var(--amber);
+    background: rgba(242, 200, 121, .09);
+    color: var(--amber);
+  }
+}
