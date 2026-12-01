@@ -33,7 +33,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Ambient water-toned light; Vodyanitsa is a separate visible page element. */
+/* Ambient water-toned light behind the shared Vodyanitsa pixel background. */
 body::before {
   content: "";
   position: fixed;
@@ -51,7 +51,7 @@ main, .site-footer {
   z-index: 1;
 }
 
-/* Fixed companion: visible on every V2 page without blocking controls. */
+/* Alternate floating companion treatment, kept for future use. */
 .vodyanitsa-companion {
   position: fixed;
   z-index: 25;
