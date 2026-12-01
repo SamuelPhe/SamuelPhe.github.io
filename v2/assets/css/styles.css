@@ -353,8 +353,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 .avatar-arm { left: 4px; top: 63px; width: 10px; height: 40px; background: #d9a67d; box-shadow: 66px 0 0 #d9a67d; }
 .character-card h3 { margin: 0; font: 13px var(--pixel); }
 .character-card > p { margin: 8px 0 13px; color: var(--muted); font-size: 11px; }
-.character-tags { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
-.character-tags span { display: inline-flex; align-items: center; min-height: 26px; padding: 6px 11px; border: 1px solid rgba(168, 214, 160, .42); border-radius: 5px; background: rgba(78, 128, 104, .24); color: var(--green); font: 600 9px/1.2 "Space Grotesk", sans-serif; letter-spacing: .06em; }
+.character-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 5px; }
+.character-tags span { padding: 5px 6px; background: #263b42; color: var(--green); font: 6px var(--pixel); }
 .character-quote { margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--line); color: #b7c7bd; font-size: 11px; font-style: italic; }
 .character-details { display: grid; gap: 13px; }
 .data-panel { padding: 20px; background: var(--panel); border: 1px solid var(--line); }
