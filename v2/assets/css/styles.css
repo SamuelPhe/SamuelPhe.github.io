@@ -700,10 +700,13 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
   min-height: clamp(620px, calc(100svh - 190px), 790px);
   isolation: isolate;
 }
+.hero-grid.shell, .hero .quick-stats.shell {
+  width: min(1560px, calc(100% - 64px));
+}
 .hero-copy {
   position: relative;
   z-index: 2;
-  width: min(54%, 640px);
+  width: min(49%, 640px);
   padding: clamp(50px, 7vh, 88px) 0 50px;
 }
 .hero .eyebrow { color: rgba(255,255,255,.92); }
@@ -740,10 +743,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 }
 .hero-vodyanitsa img {
   position: absolute;
-  right: -20vw;
-  bottom: -15%;
+  right: -9vw;
+  bottom: -25%;
   width: auto;
-  height: min(112vh, 930px);
+  height: min(145vh, 1200px);
   max-width: none;
   object-fit: contain;
   object-position: bottom right;
@@ -763,10 +766,11 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 .hero .quick-stats .pixel-dot { background: #fff; box-shadow: none; }
 
 @media (max-width: 1100px) {
-  .hero-copy { width: min(56%, 590px); }
-  .hero-vodyanitsa img { right: -17vw; height: min(106vh, 850px); }
+  .hero-copy { width: min(54%, 590px); }
+  .hero-vodyanitsa img { right: -12vw; height: min(130vh, 1050px); }
 }
 @media (max-width: 820px) {
+  .hero-grid.shell, .hero .quick-stats.shell { width: min(100% - 32px, 600px); }
   .hero { padding: 35px 0 18px; }
   .hero-grid { min-height: 690px; }
   .hero-copy {
@@ -786,6 +790,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
   }
 }
 @media (max-width: 540px) {
+  .hero-grid.shell, .hero .quick-stats.shell { width: min(100% - 24px, 500px); }
   .hero { padding: 28px 0 16px; }
   .hero-grid { min-height: 730px; }
   .hero-copy { padding-top: 38px; padding-bottom: 285px; }
