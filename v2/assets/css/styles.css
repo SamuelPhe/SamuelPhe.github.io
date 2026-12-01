@@ -33,17 +33,18 @@ body {
   overflow-x: hidden;
 }
 
-/* Large decorative pixel-art character behind all portfolio content. */
+/* Vodyanitsa pixel companion: transparent sprite kept behind readable content. */
 body::before {
   content: "";
   position: fixed;
   z-index: 0;
   top: 0;
-  right: -3vw;
-  width: min(78vw, 1040px);
-  height: 120vh;
-  background: url("../images/portfolio-background-character.svg") right center / auto 100% no-repeat;
-  opacity: .42;
+  right: -1vw;
+  width: min(42vw, 520px);
+  height: 100vh;
+  background: url("../images/vodyanitsa-pixel-companion.png") right center / auto 88vh no-repeat;
+  image-rendering: pixelated;
+  opacity: .36;
   pointer-events: none;
 }
 
@@ -608,19 +609,21 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 
 @media (max-width: 980px) {
   body::before {
-    right: -10vw;
-    width: 88vw;
-    height: 108vh;
-    opacity: .32;
+    right: -5vw;
+    width: min(50vw, 390px);
+    height: 92vh;
+    background-size: auto 76vh;
+    opacity: .25;
   }
 }
 @media (max-width: 760px) {
   body::before {
     top: 66px;
-    right: -23vw;
-    width: 110vw;
-    height: 76vh;
-    opacity: .19;
+    right: -8vw;
+    width: 78vw;
+    height: 66vh;
+    background-size: auto 64vh;
+    opacity: .15;
     background-position: right top;
   }
 }
