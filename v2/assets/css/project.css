@@ -159,3 +159,126 @@
   .case-sidebar-list { gap:6px; }
   .case-sidebar-list a { min-height:38px; padding:7px 9px; font-size:10px; }
 }
+
+
+/* Small-screen project details: wrap long labels and keep every card within its column. */
+@media (max-width: 600px) {
+  .case-hero,
+  .case-layout,
+  .case-content,
+  .case-section,
+  .case-meta-item,
+  .case-feature,
+  .case-note {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .case-hero .shell,
+  .case-layout {
+    width: calc(100% - 28px);
+  }
+
+  .case-hero h1,
+  .case-lead,
+  .case-meta-item strong,
+  .case-feature h3,
+  .case-feature p,
+  .case-section p,
+  .case-limits li,
+  .case-team-list li,
+  .case-link,
+  .case-sidebar a {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .case-sidebar {
+    display: flex;
+    min-width: 0;
+    max-width: 100%;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .case-sidebar a {
+    min-width: 0;
+    max-width: 100%;
+    flex: 0 1 auto;
+    white-space: normal;
+  }
+
+  .case-actions,
+  .case-link-list {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
+  .case-actions .case-link,
+  .case-link-list .case-link {
+    min-width: 0;
+    width: 100%;
+    gap: 8px;
+    justify-content: space-between;
+  }
+
+  .case-link > span:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .case-tech-list,
+  .case-team-list {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .case-gallery,
+  .case-gallery figure {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .case-gallery img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 380px) {
+  .case-hero .shell,
+  .case-layout {
+    width: calc(100% - 24px);
+  }
+
+  .case-hero h1 {
+    font-size: clamp(27px, 8.5vw, 34px);
+  }
+
+  .case-hero {
+    padding-top: 30px;
+  }
+
+  .case-label-row {
+    align-items: flex-start;
+  }
+
+  .case-meta-item {
+    padding: 11px;
+  }
+
+  .case-sidebar {
+    padding: 8px;
+  }
+
+  .case-sidebar a {
+    min-height: 36px;
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  .case-section > p:not(.case-section-kicker) {
+    font-size: 12px;
+    line-height: 1.75;
+  }
+}
