@@ -67,6 +67,7 @@ V2 merupakan versi portofolio aktif. Halaman V1 di root repository tetap diperta
 
 ## Vodyanitsa visual direction
 
-- The active home-page treatment is a large right-aligned hero portrait, following the supplied reference composition.
-- The earlier fixed, floating companion treatment is preserved in the inert `#vodyanitsa-floating-concept` template and its `.vodyanitsa-companion` styles. It is not displayed while the hero portrait is active.
-- Both treatments reuse the current Vodyanitsa artwork source; the hero placement changes the composition, not the character identity.
+- The active treatment is a subtle, fixed pixelated watermark in the shared V2 page background, positioned on the right behind the content.
+- The existing Vodyanitsa artwork is downscaled to a small raster size and enlarged with pixelated rendering.
+- The original homepage hero remains unchanged, including its profile summary panel and pixel scene.
+- The earlier compact floating companion treatment is preserved in the inert `#vodyanitsa-floating-concept` template and the `.vodyanitsa-companion` styles; it is not currently displayed.
