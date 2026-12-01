@@ -109,3 +109,53 @@
   .case-team-list { gap: 7px; }
   .case-team-list li { padding: 9px 10px; font-size: 11px; }
 }
+
+
+/* Semantic list keeps the project-page links clearly separated. */
+.case-sidebar-list {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.case-sidebar-list a {
+  display: flex;
+  align-items: center;
+  min-height: 35px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-bottom-color: var(--line-soft);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.45;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease;
+}
+.case-sidebar-list a:hover,.case-sidebar-list a:focus-visible { color: var(--green); }
+.case-sidebar-list a.is-active {
+  color: var(--green);
+  border-color: rgba(168,214,160,.28);
+  background: rgba(144,201,160,.09);
+  font-weight: 700;
+}
+@media(max-width:850px) {
+  .case-sidebar-list { display:flex; flex-wrap:wrap; gap:8px; }
+  .case-sidebar-list li { flex:0 0 auto; }
+  .case-sidebar-list a {
+    display:inline-flex;
+    min-height:40px;
+    padding:8px 12px;
+    border:1px solid var(--line-soft);
+    border-radius:3px;
+    background:rgba(255,255,255,.025);
+    white-space:nowrap;
+  }
+  .case-sidebar-list a.is-active {
+    border-color:rgba(168,214,160,.42);
+    box-shadow:inset 0 -2px 0 var(--green);
+  }
+}
+@media(max-width:600px) {
+  .case-sidebar-list { gap:6px; }
+  .case-sidebar-list a { min-height:38px; padding:7px 9px; font-size:10px; }
+}
