@@ -22,7 +22,7 @@ const translations = {
     "project.krs": "A desktop application supporting student course-registration administration, from submissions and schedule selection to lecturer review, finalization, and KRS archiving.",
     "project.ventra": "An application project supporting the recording and management of inventory data.",
     "project.edusched": "A web application for managing exam schedules, question files, activity history, and PDF reports with admin and teacher roles.",
-    "project.pos": "A cashier application project completed as part of web application development practice.",
+    "project.pos": "A PHP/MySQL cashier application with administrator and cashier roles, product and stock management, checkout, payment and change calculation, and transaction history.",
     "project.roc": "Collaborative research evaluating cloud-storage services for IT students using Rank Order Centroid (ROC) weighting and TOPSIS ranking.",
     "project.karyaTulis": "A group project for an Indonesian language course involving team coordination, data recording and processing, and preparation of research findings.",
     "project.ktm": "An academic design assignment to create a student identity card concept.",
