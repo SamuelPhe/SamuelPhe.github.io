@@ -63,3 +63,10 @@ GitHub Pages melayani V2 di:
 https://samuelphe.github.io/v2/
 
 V2 merupakan versi portofolio aktif. Halaman V1 di root repository tetap dipertahankan sebagai versi lama.
+
+
+## Vodyanitsa visual direction
+
+- The active home-page treatment is a large right-aligned hero portrait, following the supplied reference composition.
+- The earlier fixed, floating companion treatment is preserved in the inert `#vodyanitsa-floating-concept` template and its `.vodyanitsa-companion` styles. It is not displayed while the hero portrait is active.
+- Both treatments reuse the current Vodyanitsa artwork source; the hero placement changes the composition, not the character identity.
