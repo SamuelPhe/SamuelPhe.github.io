@@ -841,3 +841,176 @@ main,
     color: var(--amber);
   }
 }
+
+
+/* Small-screen layout: keep grids, header controls, and long labels inside the viewport. */
+@media (max-width: 600px) {
+  .shell {
+    width: calc(100% - 28px);
+    max-width: 600px;
+  }
+
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 8px;
+    flex: 1 1 auto;
+  }
+
+  .brand-name {
+    min-width: 0;
+    font-size: 8px;
+  }
+
+  .brand-name small {
+    font-size: 5px;
+    letter-spacing: 0;
+  }
+
+  .header-tools {
+    flex: 0 0 auto;
+    gap: 6px;
+    margin-left: 0;
+  }
+
+  .language-switch {
+    flex: 0 0 auto;
+  }
+
+  .language-switch button {
+    padding-inline: 5px;
+  }
+
+  .menu-toggle {
+    flex: 0 0 42px;
+  }
+
+  .hero-grid,
+  .hero-copy,
+  .game-window,
+  .quest-card,
+  .work-card,
+  .character-card,
+  .publication-card,
+  .certificate-card,
+  .contact-console {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .quick-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .quick-stats div {
+    min-width: 0;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 4px 8px;
+  }
+
+  .quick-stats div span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .quest-grid,
+  .work-layout,
+  .responsibility-grid,
+  .character-layout,
+  .data-list,
+  .inventory-grid,
+  .certificate-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .filter-bar > *,
+  .sort-control,
+  .sort-control select {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .filter-count {
+    width: 100%;
+    margin-left: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .repository-name,
+  .repository-name code,
+  .tech-list li {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .publication-content,
+  .publication-details,
+  .section-heading,
+  .section-intro,
+  .data-list dd,
+  .education-entry > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  img,
+  iframe,
+  video {
+    max-width: 100%;
+  }
+
+  .footer-inner {
+    min-width: 0;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .shell {
+    width: calc(100% - 24px);
+  }
+
+  .header-inner {
+    gap: 6px;
+  }
+
+  .brand-name small {
+    font-size: 4.5px;
+  }
+
+  .language-switch button {
+    padding: 4px;
+    font-size: 8px;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 36px);
+  }
+
+  .hero-intro {
+    font-size: 13px;
+  }
+
+  .quick-stats strong {
+    font-size: 14px;
+  }
+
+  .quick-stats div span {
+    font-size: 10px;
+  }
+
+  .quest-card {
+    padding: 15px;
+  }
+}
