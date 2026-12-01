@@ -20,6 +20,7 @@ v2/
 │   ├── index.html
 │   ├── buktiscope/index.html
 │   ├── neon-arcade/index.html
+│   ├── pos-system/index.html
 │   ├── krs-system/index.html
 │   ├── edusched/index.html
 │   └── ventra/index.html
