@@ -54,7 +54,7 @@ const translations = {
     "profile.kicker": "PROFILE & EDUCATION", "profile.title": "Profile & Education",
     "profile.intro": "My education background and study areas. Experience levels are described according to the work and practice I have actually done.",
     "profile.sheet": "PROFILE SUMMARY", "profile.role": "Information Systems and Technology · ITBSS",
-    "profile.tagStudent": "STUDENT", "profile.tagAccounting": "ACCOUNTING",
+    "profile.tagStudent": "STUDENT", "profile.tagAccounting": "ACCOUNTING EXPERIENCE",
     "profile.quote": "Connecting information systems studies with experience in accounting.", "profile.about": "PROFILE", "profile.education": "EDUCATION",
     "about.copy": "I am studying in the Information Systems and Technology program at Institut Teknologi dan Bisnis Sabda Setia (ITBSS). My coursework has introduced me to programming fundamentals, databases, systems analysis and design, UI/UX, computer networks, statistics, and research methods. I also have previous work experience as an Accounting Staff member at PT Dangau Selaras. I continue to develop my technical skills through coursework, guided practice, and projects; the entries here describe my experience and involvement in context.",
     "about.profileNameLabel": "Name", "about.profileNameValue": "Samuel",
