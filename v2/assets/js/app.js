@@ -258,7 +258,7 @@ function updateProjectCount() {
     ? projectCards.length
     : projectCards.filter((card) => card.dataset.category === activeFilter).length);
   const unit = document.documentElement.lang === "en" ? "PROJECTS" : "PROYEK";
-  projectCount.textContent = `${String(visibleCount).padStart(2, "0")} / ${totalCount} ${unit}`;
+  projectCount.textContent = `${String(visibleCount).padStart(2, "0")} / ${String(totalCount).padStart(2, "0")} ${unit}`;
 }
 
 filterButtons.forEach((button) => {
