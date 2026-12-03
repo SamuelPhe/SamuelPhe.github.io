@@ -249,8 +249,14 @@ if (projectSort) {
 function updateProjectCount() {
   if (!projectCount) return;
   const visibleCount = projectCards.filter((card) => !card.hidden).length;
-  // Homepage renders selected cards only; data-total keeps the full catalogue denominator.
-  const totalCount = Number(projectCount.dataset.total) || projectCards.length;
+  const totalKey = activeFilter === "all"
+    ? "total"
+    : `total${activeFilter[0].toUpperCase()}${activeFilter.slice(1)}`;
+  const configuredTotal = Number(projectCount.dataset[totalKey]);
+  // Homepage totals describe the full category; archive totals fall back to its complete card list.
+  const totalCount = configuredTotal || (activeFilter === "all"
+    ? projectCards.length
+    : projectCards.filter((card) => card.dataset.category === activeFilter).length);
   const unit = document.documentElement.lang === "en" ? "PROJECTS" : "PROYEK";
   projectCount.textContent = `${String(visibleCount).padStart(2, "0")} / ${totalCount} ${unit}`;
 }
