@@ -256,7 +256,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 .online-status i, .work-led { display: inline-block; width: 6px; height: 6px; background: var(--green); box-shadow: 0 0 8px rgba(168,214,160,.65); }
 .player-name { margin-top: 10px; color: var(--text); font: 13px var(--pixel); }
 .player-role { margin-top: 6px; color: var(--muted); font-size: 11px; }
-.player-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; border-top: 1px solid var(--line); margin-top: 13px; padding-top: 11px; }
+.player-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border-top: 1px solid var(--line); margin-top: 13px; padding-top: 11px; }
 .player-stats div { min-width: 0; }
 .player-stats span { display: block; color: #81958f; font: 6px var(--pixel); }
 .player-stats b { display: block; margin-top: 6px; color: var(--amber); font-size: 9px; line-height: 1.4; overflow-wrap: anywhere; }
@@ -465,7 +465,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
   .data-list { grid-template-columns: 1fr; }
   .education-entry { grid-template-columns: 85px 1fr; }
   .player-stats { grid-template-columns: 1fr 1fr; }
-  .player-stats div:last-child { grid-column: 1 / -1; }
   .footer-inner { flex-wrap: wrap; }
   .footer-inner > span:last-child { width: 100%; margin: 4px 0 0 46px; }
 }
