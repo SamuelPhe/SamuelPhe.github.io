@@ -42,7 +42,7 @@ const translations = {
     "link.github": "GitHub repository ↗", "link.demo": "Play demo ↗", "link.publication": "Read publication ↗",
     "experience.kicker": "WORK EXPERIENCE", "experience.title": "Work Experience", "experience.intro": "This experience strengthened my skills in data and document handling, digital systems, transaction monitoring, and cross-team coordination to support business operations.",
     "experience.current": "PREVIOUS ROLE", "experience.role": "Operations & Administrative Support", "experience.company": "PT Dangau Selaras (Dangau Hotel Kubu Raya)", "experience.period": "MAY 2024 — DECEMBER 2026",
-    "experience.summary": "Kubu Raya, West Kalimantan. Supported business operations through data and document management, transaction monitoring, cross-team coordination, digital procurement, and employee administration.",
+    "experience.summary": "Formal title: Accounting Staff. Kubu Raya, West Kalimantan. Supported business operations through data and document management, transaction monitoring, cross-team coordination, digital procurement, and employee administration.",
     "experience.location": "KUBU RAYA · WEST KALIMANTAN", "experience.financeTitle": "Payroll Data & Documentation",
     "experience.finance": "Prepared payroll summaries using working-day and deduction information supplied by HR. Organized payroll files and supporting documents for salary payments through company internet banking (including Qlola) or bank tellers.",
     "experience.arTitle": "Payment Records & Coordination",
