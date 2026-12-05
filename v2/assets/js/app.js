@@ -39,7 +39,7 @@ const translations = {
     "project.cyberPoster": "A poster design assignment with a cybersecurity theme.",
     "project.crud": "A practice project to build a web application with basic Create, Read, Update, and Delete functions.",
     "project.tiktok": "A TikTok filter creation project themed around ITBSS student admissions.",
-    "link.github": "GitHub repository ↗", "link.demo": "Play demo ↗", "link.publication": "Read publication ↗",
+    "link.github": "GitHub repository ↗", "link.demo": "Play demo ↗", "link.publication": "Read publication ↗", "link.poster": "View poster ↗",
     "experience.kicker": "WORK EXPERIENCE", "experience.title": "Work Experience", "experience.intro": "This experience strengthened my skills in data and document handling, digital systems, transaction monitoring, and cross-team coordination to support business operations.",
     "experience.current": "PREVIOUS ROLE", "experience.role": "Accounting", "experience.company": "PT Dangau Selaras (Dangau Hotel Kubu Raya)", "experience.period": "MAY 2024 — DECEMBER 2026",
     "experience.summary": "Kubu Raya, West Kalimantan. Supported business operations through data and document management, transaction monitoring, cross-team coordination, digital procurement, and employee administration.",
