@@ -60,7 +60,7 @@ const translations = {
     "about.profileNameLabel": "Name", "about.profileNameValue": "Samuel",
     "about.githubLabel": "GitHub username",
     "about.programLabel": "Study program", "about.programValue": "Information Systems and Technology", "about.campusLabel": "Institution", "about.campusValue": "Institut Teknologi & Bisnis Sabda Setia (ITBSS), Pontianak",
-    "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.languagesLabel": "Languages", "about.indonesianLanguage": "Indonesian · Native or bilingual proficiency", "about.englishLanguage": "English · B1+ (Pearson 3 Skills)",
+    "about.locationLabel": "Location", "about.locationValue": "Sungai Raya, West Kalimantan", "about.languagesLabel": "Languages", "about.indonesianLanguage": "Indonesian · Native", "about.englishLanguage": "English · B1+ (Pearson 3 Skills) · Duolingo score: 80", "about.mandarinLanguage": "Mandarin Chinese · Beginner · Duolingo score: 20", "about.japaneseLanguage": "Japanese · Beginner · Duolingo score: 10", "about.languageScoreNote": "Duolingo scores indicate learning progress, not CEFR certification.",
     "education.programName": "Information Systems and Technology Study Program", "education.programLevel": "Bachelor’s Degree Program (S1)", "education.itbss": "Current student · Expected completion: September 2028", "education.highschool": "Social Sciences (IPS) · Final grade: 84.92",
     "skills.kicker": "TECHNOLOGIES & SKILLS", "skills.title": "Technologies & Applications",
     "skills.intro": "Technologies and applications I have used in work, coursework, and projects. This section distinguishes direct work experience from academic practice and guided exercises.",
