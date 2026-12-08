@@ -602,6 +602,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline
 /* Keep the two language entries readable in the profile data list. */
 .data-list .language-items span { display: block; }
 .data-list .language-items span + span { margin-top: 5px; }
+.data-list .language-note { display: block; margin-top: 8px; color: var(--muted); font-size: 10px; line-height: 1.5; }
 
 /* Project sorting control shares the archive filter bar. */
 .sort-control {
